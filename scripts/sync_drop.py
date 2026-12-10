@@ -35,7 +35,7 @@ def main():
     a = ap.parse_args()
     drop = pathlib.Path(a.drop)
     nc = drop / "new-cards"
-    act = (lambda msg, fn: print(f"would {msg}")) if a.dry_run else (lambda msg, fn: (fn(), print(msg)))
+    act = (lambda msg, fn: print(f"would {msg}")) if a.dry_run else (lambda msg, fn: (fn(), print(f"done: {msg}")))
 
     in_repo = {p.stem for p in (ROOT / "data" / "cards").glob("*.json")}
     missing = [i for i in a.integrated if i not in in_repo]
@@ -56,23 +56,23 @@ def main():
     for i in a.integrated:
         p = nc / f"{i}.json"
         if p.exists():
-            act(f"removed new-cards/{p.name}", p.unlink)
+            act(f"remove new-cards/{p.name}", p.unlink)
 
     remaining = [p for p in nc.glob("*.json") if not p.name.startswith("_")] if nc.is_dir() else []
     notes = nc / "NOTES.md"
     if notes.exists() and not remaining:
-        act("removed new-cards/NOTES.md (batch fully integrated)", notes.unlink)
+        act("remove new-cards/NOTES.md (batch fully integrated)", notes.unlink)
     elif remaining:
         print(f"still waiting in new-cards/: {sorted(p.stem for p in remaining)}")
 
     for src in (ROOT / "data" / "master_list.json", ROOT / "NIGHTLY_PROMPT.md"):
         dst = drop / src.name
         if not dst.exists() or not filecmp.cmp(src, dst, shallow=False):
-            act(f"synced {src.name} -> drop folder", lambda s=src, d=dst: shutil.copy2(s, d))
+            act(f"sync {src.name} -> drop folder", lambda s=src, d=dst: shutil.copy2(s, d))
 
     for d in sorted((p for p in drop.rglob("*") if p.is_dir()), key=lambda p: -len(p.parts)):
         if d != nc and not any(d.iterdir()):
-            act(f"removed empty dir {d.relative_to(drop)}", d.rmdir)
+            act(f"remove empty dir {d.relative_to(drop)}", d.rmdir)
 
     known = {"integrated.json", "master_list.json", "NIGHTLY_PROMPT.md", "INTEGRATE.md", "new-cards"}
     extra = sorted(p.name for p in drop.iterdir() if p.name not in known)
