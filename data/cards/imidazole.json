@@ -1,0 +1,32 @@
+{
+  "id": "imidazole",
+  "name": "Imidazole",
+  "synonyms": [
+    "1,3-diazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1c[nH]cn1",
+  "canonical_smiles": "c1c[nH]cn1",
+  "smarts": "c1cncn1",
+  "pronunciation": "ih-MID-uh-zole",
+  "what_it_is": "Aromatic 5-membered ring with two nitrogens separated by one carbon (1,3): one N-H (pyrrole-type) and one =N- (pyridine-type).",
+  "disambiguation": "Two N's at 1,3 (one carbon between on the short side) = imidazole. Two N's adjacent (1,2) = pyrazole. It is the histidine side-chain ring.",
+  "med_chem_notes": "Amphoteric: the pyridine-type N is a good H-bond acceptor and a weak base (pKaH ~7, often partly protonated in vivo); the N-H is a donor. The unhindered pyridine-type N coordinates CYP heme iron — the basis of the azole antifungals (ketoconazole) and a common CYP-inhibition (drug-interaction) liability.",
+  "example": {
+    "name": "Metronidazole",
+    "smiles": "Cc1ncc(n1CCO)[N+](=O)[O-]",
+    "canonical_smiles": "Cc1ncc([N+](=O)[O-])n1CCO"
+  },
+  "example_drugs": [
+    "Metronidazole",
+    "Ketoconazole",
+    "Cimetidine"
+  ],
+  "related_groups": [
+    "pyrazole",
+    "triazole-1-2-4",
+    "oxazole"
+  ],
+  "mnemonic": "Two N's at 1,3 = imidazole (histidine). Push them together and you get pyrazole.",
+  "needs_review": true
+}

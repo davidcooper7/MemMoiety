@@ -1,0 +1,34 @@
+{
+  "id": "urea",
+  "name": "Urea",
+  "synonyms": [
+    "urea",
+    "carbamide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*N(*)C(=O)N(*)*",
+  "canonical_smiles": "*N(*)C(=O)N(*)*",
+  "smarts": "[NX3][CX3](=O)[NX3]",
+  "pronunciation": "yoo-REE-uh",
+  "what_it_is": "A carbonyl flanked by two nitrogens: R2N-C(=O)-NR2.",
+  "disambiguation": "Two N's on the carbonyl distinguishes it from a carbamate (one O, one N) and an amide (one N). The critical contrast is guanidine, which looks similar but has C=N in place of C=O: urea is essentially non-basic, whereas guanidine is strongly basic (guanidinium pKaH ~13.6). Thiourea is the C=S analog.",
+  "med_chem_notes": "Planar, non-basic, and a strong bidentate H-bond module: two donor NH's plus an acceptor C=O. Metabolically stable. Common in kinase inhibitors for DFG/hinge hydrogen bonding (e.g. the diaryl urea of sorafenib). Can raise melting point/crystallinity and depress aqueous solubility.",
+  "example": {
+    "name": "Sorafenib",
+    "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",
+    "canonical_smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1"
+  },
+  "example_drugs": [
+    "Sorafenib",
+    "Regorafenib",
+    "Lenvatinib"
+  ],
+  "related_groups": [
+    "carbamate",
+    "guanidine",
+    "amidine",
+    "thioamide"
+  ],
+  "mnemonic": "Urea = two N's hugging one C=O (a di-amide); swap the O for =NH and it becomes basic guanidine.",
+  "needs_review": true
+}

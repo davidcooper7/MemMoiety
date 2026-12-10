@@ -4,7 +4,7 @@
   "synonyms": [
     "1,3-oxazole"
   ],
-  "class": "5-membered heteroaromatic (azole)",
+  "class": "5-membered heteroaromatic",
   "smiles": "c1ocnc1",
   "canonical_smiles": "c1cocn1",
   "smarts": "c1ocnc1",

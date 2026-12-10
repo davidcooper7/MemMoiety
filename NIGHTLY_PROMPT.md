@@ -1,63 +1,47 @@
-# MemMoiety nightly task prompt
+# MemMoiety nightly task prompt (cloud miner)
 
-This is the prompt the scheduled task runs each night. The task is for **mining
-only**: it researches functional groups and writes their information to the
-shared drop folder. Images, example molecules, validation and git all happen
-locally, in the repo.
+The nightly scheduled task runs in the cloud and is **mining only**. It reads and
+writes this OneDrive drop folder through the Microsoft 365 connector — no laptop,
+no git. Example molecules, SMARTS, images, validation and git all happen locally
+in the repo during integration.
 
----
+## Control files in this folder
+- `master_list.json` — the prioritized queue (keep in sync with the repo's copy).
+- `integrated.json` — ids already integrated into the repo; the local integration
+  step appends to it.
+- `new-cards/` — mined cards awaiting integration, plus `NOTES.md`.
 
-You are mining information about functional groups for the **MemMoiety**
-flashcard bank, which covers functional groups and heterocycles for medicinal
-chemists. Your only job is to produce accurate written information about each
-group. Do not render images, pick example drugs, run scripts, or touch git.
-
-1. Read these from the repo `davidcooper7/MemMoiety` (read only):
-   `data/master_list.json` and the ids of the existing cards in `data/cards/`.
-   If you can see the drop folder's `new-cards/`, read the ids there too. Those
-   cards are already mined and still waiting to be integrated.
-2. Select the **10 highest-priority** groups from the master list: lowest
-   `priority` number first, ties broken by list order. Skip any id that already
-   has a card in `data/cards/` or `new-cards/`.
-3. For each group, write `new-cards/<id>.json` in the drop folder with
-   **exactly these fields and no others**:
+## What the task does each night
+1. Read `master_list.json`, `integrated.json`, and the filenames in `new-cards/`.
+2. Pick the **10 highest-priority** groups (lowest `priority`, ties by list order)
+   whose id is NOT in `integrated.json` and NOT already a file in `new-cards/`.
+3. For each, write `new-cards/<id>.json` with **exactly these fields and no others**:
 
    ```json
    {
-     "id": "slug from master_list, e.g. thiazole",
+     "id": "slug from master_list",
      "name": "canonical display name",
      "synonyms": ["other accepted names"],
-     "class": "e.g. 5-membered heteroaromatic (azole)",
-     "smiles": "GENERIC group only. A bare ring for heteroaromatics; '*' attachment points for acyclic groups, e.g. *S(=O)(=O)N(*)*",
-     "pronunciation": "rough phonetic guide, e.g. THY-uh-zole",
+     "class": "EXACTLY the class string of this id's master_list entry, e.g. 5-membered heteroaromatic",
+     "smiles": "GENERIC group only. Bare ring for heteroaromatics; '*' attachment points for acyclic groups, e.g. *S(=O)(=O)N(*)*",
+     "pronunciation": "rough phonetic guide",
      "what_it_is": "one-line description of the structure",
-     "disambiguation": "how to tell it apart from its closest look-alikes (the most important field)",
+     "disambiguation": "closest look-alikes and the exact structural difference (most important field)",
      "med_chem_notes": "1-2 notes: pKa/basicity, H-bonding, metabolic liability, bioisostere role, tox flag",
-     "related_groups": ["ids from master_list worth reviewing alongside it"],
+     "related_groups": ["ids worth reviewing alongside it"],
      "mnemonic": "a memory hook for the name or regiochemistry, and nothing else",
      "needs_review": true
    }
    ```
 
-   Do **not** include `example`, `example_drugs`, `smarts`, `canonical_smiles`,
-   or any image or other fields.
-4. Write a short `new-cards/NOTES.md` that lists the 10 ids you mined and flags
-   anything you were unsure about, such as a pKa value, a disputed
-   characterization, or how a ring SMILES should be written. Leave it at that:
-   no integration steps, git commands or QC claims.
-5. Write nothing else to the drop folder. Don't copy the repo scaffold or
-   create empty directories.
+   No `example`, `example_drugs`, `smarts`, `canonical_smiles`, or image fields.
+4. Write `new-cards/NOTES.md` listing the ids mined and flagging anything uncertain.
+5. Write nothing else.
 
 ## Accuracy rules
-
-- **Accuracy beats volume.** If you can only confidently mine fewer than 10,
-  mine fewer and say why in `NOTES.md`.
-- Quantitative claims, such as pKa, must be well established. Give approximate
-  values with "~". If you aren't sure, leave the claim out.
-- Make `disambiguation` concrete: name the closest look-alike groups and the
-  exact structural difference, such as which atoms are adjacent and which are
-  1,3. Where it helps, include a property contrast too, for example "pyrazole
-  pKaH ~2.5 vs imidazole ~7".
-- Describe electronics accurately. For example, don't call a ring
-  "electron-rich" if it's π-deficient relative to its carbocyclic or
-  thiophene analog.
+- `class` must be copied verbatim from the id's `master_list.json` entry; no qualifiers such as "(azole)".
+- Bioisostere and pharmacophore claims must fit the numbers (an NH with pKa ~10 is not a carboxylic-acid mimic) and name the atom that actually binds.
+- Accuracy beats volume. Fewer than 10 is fine if that's all you're confident in — say why in NOTES.md.
+- Quantitative claims (e.g. pKa) must be well established; give approximate values with "~"; omit if unsure.
+- Make `disambiguation` concrete: name the closest look-alikes and the exact difference (which atoms adjacent, which 1,3), with a property contrast where it helps (e.g. "pyrazole pKaH ~2.5 vs imidazole ~7").
+- Describe electronics accurately (don't call a π-deficient ring "electron-rich").

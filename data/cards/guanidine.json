@@ -1,0 +1,33 @@
+{
+  "id": "guanidine",
+  "name": "Guanidine",
+  "synonyms": [
+    "guanidine",
+    "guanidino group"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*N=C(N(*)*)N(*)*",
+  "canonical_smiles": "*N=C(N(*)*)N(*)*",
+  "smarts": "[NX3][CX3](=[NX2])[NX3]",
+  "pronunciation": "GWAH-nih-deen",
+  "what_it_is": "A single carbon bonded to three nitrogens with one C=N double bond; the arginine side-chain group.",
+  "disambiguation": "Three N's on the central carbon set it apart from amidine, which has only two (R-C(=NH)-NH2). Urea has the same Y-shaped core but with C=O instead of C=N, and is non-basic. Basicity ranking: guanidine (guanidinium pKaH ~13.6) > amidine (~12) >> urea (non-basic). On protonation the positive charge is delocalized over all three N's.",
+  "med_chem_notes": "Very strong base — essentially fully protonated at physiological pH, so it is a permanent cation that mimics arginine and binds carboxylates/phosphates through a planar H-bond array. The charge usually hurts passive permeability and oral absorption. Acylation (acylguanidine, e.g. guanfacine) lowers the basicity substantially.",
+  "example": {
+    "name": "Zanamivir",
+    "smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1N=C(N)N",
+    "canonical_smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1N=C(N)N"
+  },
+  "example_drugs": [
+    "Zanamivir",
+    "Famotidine",
+    "Guanfacine"
+  ],
+  "related_groups": [
+    "amidine",
+    "urea",
+    "amidoxime"
+  ],
+  "mnemonic": "Guanidine = the tip of arginine: three N's on one C, resonance-stabilized cation, super-basic.",
+  "needs_review": true
+}

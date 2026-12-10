@@ -1,0 +1,33 @@
+{
+  "id": "sulfoxide",
+  "name": "Sulfoxide",
+  "synonyms": [
+    "sulfoxide",
+    "sulfinyl"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)*",
+  "canonical_smiles": "*S(*)=O",
+  "smarts": "[#6][SX3](=O)[#6]",
+  "pronunciation": "sul-FOX-ide",
+  "what_it_is": "A sulfur bearing a single S=O oxygen plus a lone pair, flanked by two carbons; pyramidal and stereogenic at S.",
+  "disambiguation": "One oxygen on sulfur, versus two for a sulfone and none for a sulfide/thioether. The retained lone pair makes the sulfur pyramidal, so a sulfoxide with two different substituents is chiral at sulfur - a sulfone is not. Replacing the lone pair with =NR gives a sulfoximine. The S=O is a strong H-bond acceptor but not a donor.",
+  "med_chem_notes": "Very polar, strong H-bond acceptor, non-basic; the stereogenic sulfur can be a defined single enantiomer in a drug. Metabolically interconverts - it can be oxidized up to the sulfone or reduced back to the sulfide - so it is more of a metabolic handle than a dead end.",
+  "example": {
+    "name": "Modafinil",
+    "smiles": "NC(=O)CS(=O)C(c1ccccc1)c1ccccc1",
+    "canonical_smiles": "NC(=O)CS(=O)C(c1ccccc1)c1ccccc1"
+  },
+  "example_drugs": [
+    "Modafinil",
+    "Esomeprazole",
+    "Sulindac"
+  ],
+  "related_groups": [
+    "sulfone",
+    "sulfoximine",
+    "sulfonamide"
+  ],
+  "mnemonic": "Sulfoxide = ONE oxide; the leftover lone pair makes S pyramidal and left/right-handed (chiral).",
+  "needs_review": true
+}

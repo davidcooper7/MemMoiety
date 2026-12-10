@@ -1,11 +1,174 @@
 [
   {
+    "id": "carbamate",
+    "name": "Carbamate",
+    "synonyms": [
+      "carbamate",
+      "urethane",
+      "carbamic acid ester"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*OC(=O)N(*)*",
+    "canonical_smiles": "*OC(=O)N(*)*",
+    "smarts": "[#6][OX2][CX3](=O)[NX3]",
+    "pronunciation": "KAR-buh-mate",
+    "what_it_is": "A carbonyl flanked by an ester oxygen on one side and an amide nitrogen on the other: -O-C(=O)-N<.",
+    "disambiguation": "It is the O/N hybrid: an ester is O-C(=O)-C (no N), an amide is N-C(=O)-C (no O), a urea is N-C(=O)-N (two N), and a carbonate is O-C(=O)-O (two O). So read the two atoms flanking the carbonyl: one O + one N = carbamate. The N lone pair is delocalized into the carbonyl, so unlike an amine the carbamate N is not basic.",
+    "med_chem_notes": "More hydrolytically stable than an ester but can still be cleaved by esterases; a tunable amide bioisostere with good membrane permeability. NH is an H-bond donor, the C=O and O acceptors; non-basic N. Ubiquitous as the Boc/Cbz amine-protecting groups. Shows restricted (syn/anti) rotamers like an amide.",
+    "example": {
+      "name": "Rivastigmine",
+      "smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1",
+      "canonical_smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1"
+    },
+    "example_drugs": [
+      "Rivastigmine",
+      "Felbamate",
+      "Methocarbamol"
+    ],
+    "related_groups": [
+      "urea",
+      "lactam",
+      "sulfamate",
+      "sulfonamide"
+    ],
+    "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
+    "needs_review": true
+  },
+  {
+    "id": "furazan",
+    "name": "Furazan (1,2,5-oxadiazole)",
+    "synonyms": [
+      "furazan",
+      "1,2,5-oxadiazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1cnon1",
+    "canonical_smiles": "c1cnon1",
+    "smarts": "c1cnon1",
+    "pronunciation": "FYOOR-uh-zan",
+    "what_it_is": "Aromatic five-membered ring with oxygen (position 1) flanked by two nitrogens (N at 2 and 5), the two carbons adjacent (3,4): a symmetric N-O-N motif.",
+    "disambiguation": "All three oxadiazoles have one O and two N, so locate them: furazan (1,2,5) is the symmetric N-O-N with a C-C bond; 1,2,4-oxadiazole is O1-N2-C3-N4-C5 (unsymmetric, O-N on one side); 1,3,4-oxadiazole is O1-C2-N3-N4-C5 (the two N's adjacent, O between two carbons). Isoxazole has just one N next to the O. The N-oxide of furazan is furoxan.",
+    "med_chem_notes": "π-deficient (electron-poor), with weakly basic ring N's that are only weak H-bond acceptors. Rare in marketed drugs. Its N-oxide, furoxan, is a thiol-triggered nitric-oxide donor, so furazan/furoxan motifs are explored for NO release but warrant a reactivity/safety check.",
+    "example": {
+      "name": "Furazabol",
+      "smiles": "C[C@]12Cc3nonc3C[C@@H]1CC[C@@H]1[C@@H]2CC[C@@]2(C)[C@H]1CC[C@]2(C)O",
+      "canonical_smiles": "C[C@]12Cc3nonc3C[C@@H]1CC[C@@H]1[C@@H]2CC[C@@]2(C)[C@H]1CC[C@]2(C)O"
+    },
+    "example_drugs": [
+      "Furazabol"
+    ],
+    "related_groups": [
+      "oxadiazole-1-2-4",
+      "oxadiazole-1-3-4",
+      "isoxazole"
+    ],
+    "mnemonic": "FurAZAn: oxygen in the middle with a nitrogen on each side (N-O-N), perfectly symmetric.",
+    "needs_review": true
+  },
+  {
+    "id": "guanidine",
+    "name": "Guanidine",
+    "synonyms": [
+      "guanidine",
+      "guanidino group"
+    ],
+    "class": "nitrogen functional group",
+    "smiles": "*N=C(N(*)*)N(*)*",
+    "canonical_smiles": "*N=C(N(*)*)N(*)*",
+    "smarts": "[NX3][CX3](=[NX2])[NX3]",
+    "pronunciation": "GWAH-nih-deen",
+    "what_it_is": "A single carbon bonded to three nitrogens with one C=N double bond; the arginine side-chain group.",
+    "disambiguation": "Three N's on the central carbon set it apart from amidine, which has only two (R-C(=NH)-NH2). Urea has the same Y-shaped core but with C=O instead of C=N, and is non-basic. Basicity ranking: guanidine (guanidinium pKaH ~13.6) > amidine (~12) >> urea (non-basic). On protonation the positive charge is delocalized over all three N's.",
+    "med_chem_notes": "Very strong base — essentially fully protonated at physiological pH, so it is a permanent cation that mimics arginine and binds carboxylates/phosphates through a planar H-bond array. The charge usually hurts passive permeability and oral absorption. Acylation (acylguanidine, e.g. guanfacine) lowers the basicity substantially.",
+    "example": {
+      "name": "Zanamivir",
+      "smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1N=C(N)N",
+      "canonical_smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1N=C(N)N"
+    },
+    "example_drugs": [
+      "Zanamivir",
+      "Famotidine",
+      "Guanfacine"
+    ],
+    "related_groups": [
+      "amidine",
+      "urea",
+      "amidoxime"
+    ],
+    "mnemonic": "Guanidine = the tip of arginine: three N's on one C, resonance-stabilized cation, super-basic.",
+    "needs_review": true
+  },
+  {
+    "id": "imidazole",
+    "name": "Imidazole",
+    "synonyms": [
+      "1,3-diazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1c[nH]cn1",
+    "canonical_smiles": "c1c[nH]cn1",
+    "smarts": "c1cncn1",
+    "pronunciation": "ih-MID-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with two nitrogens separated by one carbon (1,3): one N-H (pyrrole-type) and one =N- (pyridine-type).",
+    "disambiguation": "Two N's at 1,3 (one carbon between on the short side) = imidazole. Two N's adjacent (1,2) = pyrazole. It is the histidine side-chain ring.",
+    "med_chem_notes": "Amphoteric: the pyridine-type N is a good H-bond acceptor and a weak base (pKaH ~7, often partly protonated in vivo); the N-H is a donor. The unhindered pyridine-type N coordinates CYP heme iron — the basis of the azole antifungals (ketoconazole) and a common CYP-inhibition (drug-interaction) liability.",
+    "example": {
+      "name": "Metronidazole",
+      "smiles": "Cc1ncc(n1CCO)[N+](=O)[O-]",
+      "canonical_smiles": "Cc1ncc([N+](=O)[O-])n1CCO"
+    },
+    "example_drugs": [
+      "Metronidazole",
+      "Ketoconazole",
+      "Cimetidine"
+    ],
+    "related_groups": [
+      "pyrazole",
+      "triazole-1-2-4",
+      "oxazole"
+    ],
+    "mnemonic": "Two N's at 1,3 = imidazole (histidine). Push them together and you get pyrazole.",
+    "needs_review": true
+  },
+  {
+    "id": "isothiazole",
+    "name": "Isothiazole",
+    "synonyms": [
+      "1,2-thiazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1ccsn1",
+    "canonical_smiles": "c1cnsc1",
+    "smarts": "c1ccsn1",
+    "pronunciation": "eye-so-THY-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with a sulfur and a nitrogen directly bonded to each other (1,2).",
+    "disambiguation": "S and N ADJACENT = isothiazole. S and N separated by a carbon (1,3) = thiazole. In drugs it most often appears benzo-fused as a benzisothiazole.",
+    "med_chem_notes": "Rare as a bare ring in marketed drugs; usually the benzisothiazole seen in several antipsychotics. The S-N bond is the defining feature.",
+    "example": {
+      "name": "Ziprasidone",
+      "smiles": "O=C1Cc2cc(CCN3CCN(CC3)c3nsc4ccccc34)c(Cl)cc2N1",
+      "canonical_smiles": "O=C1Cc2cc(CCN3CCN(c4nsc5ccccc45)CC3)c(Cl)cc2N1"
+    },
+    "example_drugs": [
+      "Ziprasidone",
+      "Lurasidone",
+      "Perospirone"
+    ],
+    "related_groups": [
+      "thiazole",
+      "isoxazole",
+      "pyrazole"
+    ],
+    "mnemonic": "ISO = S and N sitting together (1,2) — isoxazole with S for O.",
+    "needs_review": true
+  },
+  {
     "id": "isoxazole",
     "name": "Isoxazole",
     "synonyms": [
       "1,2-oxazole"
     ],
-    "class": "5-membered heteroaromatic (azole)",
+    "class": "5-membered heteroaromatic",
     "smiles": "c1ccno1",
     "canonical_smiles": "c1cnoc1",
     "smarts": "c1ccno1",
@@ -38,11 +201,11 @@
       "1,2,4-oxadiazole",
       "azoxime"
     ],
-    "class": "5-membered heteroaromatic (azole)",
+    "class": "5-membered heteroaromatic",
     "smiles": "o1ncnc1",
     "canonical_smiles": "c1ncon1",
     "smarts": "o1ncnc1",
-    "pronunciation": "ox-uh-DYE-uh-zole",
+    "pronunciation": "one-two-four ox-uh-DYE-uh-zole",
     "what_it_is": "Aromatic 5-membered ring with one oxygen and two nitrogens at positions 1, 2 and 4 (ring sequence O-N-C-N-C).",
     "disambiguation": "1,2,4 has the O next to one N, with the second N across the ring (O-N-C-N-C). 1,3,4-oxadiazole puts the O between the two carbons with the N-N together (O-C-N-N-C). 1,2,5 (furazan) has the two N's flanking the O.",
     "med_chem_notes": "Widely used as a hydrolytically stable bioisostere for esters and amides. Mildly electron-poor; contributes little basicity.",
@@ -64,12 +227,43 @@
     "needs_review": true
   },
   {
+    "id": "oxadiazole-1-3-4",
+    "name": "1,3,4-Oxadiazole",
+    "synonyms": [
+      "1,3,4-oxadiazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1nnco1",
+    "canonical_smiles": "c1nnco1",
+    "smarts": "c1nnco1",
+    "pronunciation": "one-three-four ox-uh-DYE-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with one oxygen between the two carbons and the two nitrogens adjacent (ring sequence O-C-N-N-C).",
+    "disambiguation": "1,3,4 keeps the two N's TOGETHER, O between the carbons (O-C-N-N-C). 1,2,4-oxadiazole spreads them (O-N-C-N-C). Both serve as ester/amide bioisosteres.",
+    "med_chem_notes": "Hydrolytically stable amide/ester bioisostere like its 1,2,4 cousin; flat and electron-poor, a weak H-bond acceptor.",
+    "example": {
+      "name": "Raltegravir",
+      "smiles": "Cc1nnc(o1)C(=O)NC(C)(C)c1nc(C(=O)NCc2ccc(F)cc2)c(O)c(=O)n1C",
+      "canonical_smiles": "Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1"
+    },
+    "example_drugs": [
+      "Raltegravir",
+      "Zibotentan"
+    ],
+    "related_groups": [
+      "oxadiazole-1-2-4",
+      "thiadiazole-1-3-4",
+      "furazan"
+    ],
+    "mnemonic": "N-N together = the 3,4 nitrogens; the O sits at 1, between the two carbons.",
+    "needs_review": true
+  },
+  {
     "id": "oxazole",
     "name": "Oxazole",
     "synonyms": [
       "1,3-oxazole"
     ],
-    "class": "5-membered heteroaromatic (azole)",
+    "class": "5-membered heteroaromatic",
     "smiles": "c1ocnc1",
     "canonical_smiles": "c1cocn1",
     "smarts": "c1ocnc1",
@@ -92,6 +286,71 @@
       "imidazole"
     ],
     "mnemonic": "No 'iso' prefix = the hetero atoms are NOT together; the lone carbon sits between O and N.",
+    "needs_review": true
+  },
+  {
+    "id": "pyrazole",
+    "name": "Pyrazole",
+    "synonyms": [
+      "1,2-diazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1cc[nH]n1",
+    "canonical_smiles": "c1cn[nH]c1",
+    "smarts": "c1ccnn1",
+    "pronunciation": "PEER-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with two directly bonded nitrogens (1,2), one of them N-H.",
+    "disambiguation": "Two N's ADJACENT (1,2) = pyrazole. Two N's separated by a carbon (1,3) = imidazole. Pyrazole is far less basic: pKaH ~2.5 vs ~7 for imidazole.",
+    "med_chem_notes": "Weakly basic (pKaH ~2.5). The N-H donor and the adjacent pyridine-type N acceptor form a donor/acceptor pair often used for kinase hinge binding. A frequent core in COX-2 and kinase inhibitors.",
+    "example": {
+      "name": "Celecoxib",
+      "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
+      "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+    },
+    "example_drugs": [
+      "Celecoxib",
+      "Rimonabant",
+      "Crizotinib"
+    ],
+    "related_groups": [
+      "imidazole",
+      "triazole-1-2-3",
+      "isoxazole"
+    ],
+    "mnemonic": "PYRAzole: the two N's are a PAIR, side by side (1,2).",
+    "needs_review": true
+  },
+  {
+    "id": "pyrrole",
+    "name": "Pyrrole",
+    "synonyms": [
+      "1H-pyrrole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1cc[nH]c1",
+    "canonical_smiles": "c1cc[nH]c1",
+    "smarts": "[nX3]1cccc1",
+    "pronunciation": "PIRR-ohl",
+    "what_it_is": "Aromatic five-membered ring with a single NH whose lone pair is donated into the ring, making it electron-rich.",
+    "disambiguation": "Unlike pyridine (a six-membered ring with a basic, in-plane N lone pair), pyrrole's N lone pair is in the aromatic sextet, so the ring N is NOT basic and the NH is instead weakly acidic (pKa ~17 in water). Swapping NH for O gives furan, for S gives thiophene. Adding a second N at position 3 gives imidazole (which, having a pyridine-type N, is basic); an N-N pair gives pyrazole.",
+    "med_chem_notes": "pi-excessive (electron-rich), so it undergoes electrophilic substitution readily and is prone to oxidative metabolism and reactive-metabolite formation - a tox flag for unsubstituted/electron-rich pyrroles. Offers an H-bond-donor NH but a non-basic N; lipophilic. Appears in drugs such as atorvastatin and sunitinib.",
+    "example": {
+      "name": "Tolmetin",
+      "smiles": "Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1",
+      "canonical_smiles": "Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1"
+    },
+    "example_drugs": [
+      "Tolmetin",
+      "Atorvastatin",
+      "Sunitinib"
+    ],
+    "related_groups": [
+      "furan",
+      "thiophene",
+      "pyrazole",
+      "imidazole"
+    ],
+    "mnemonic": "Pyrrole's N shares its lone pair with the ring: it has an N-H but is not basic, and the ring is electron-rich.",
     "needs_review": true
   },
   {
@@ -129,12 +388,78 @@
     "needs_review": true
   },
   {
+    "id": "sulfone",
+    "name": "Sulfone",
+    "synonyms": [
+      "sulfone",
+      "sulfonyl"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*S(=O)(=O)*",
+    "canonical_smiles": "*S(*)(=O)=O",
+    "smarts": "[#6][SX4](=O)(=O)[#6]",
+    "pronunciation": "SUL-fone",
+    "what_it_is": "A sulfur bearing two S=O oxygens and flanked by two carbons: C-S(=O)2-C.",
+    "disambiguation": "Count the oxygens on sulfur: sulfone has two, a sulfoxide has one, a thioether/sulfide has none. If an N replaces one of the flanking carbons it is a sulfonamide (C-S(=O)2-N), and if an O replaces it a sulfonate ester. With two symmetric S=O bonds the sulfur is not stereogenic (unlike the one-oxygen sulfoxide). Despite the '-one' name there are two oxygens.",
+    "med_chem_notes": "Highly polar yet neutral; not an H-bond donor and only a modest acceptor. Non-basic and metabolically a dead end (it is the oxidation terminus of sulfide/sulfoxide), so it improves metabolic stability. Often used to boost solubility and to lock conformation; e.g. the methylsulfone of etoricoxib, and dapsone.",
+    "example": {
+      "name": "Dapsone",
+      "smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1",
+      "canonical_smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1"
+    },
+    "example_drugs": [
+      "Dapsone",
+      "Etoricoxib",
+      "Bicalutamide"
+    ],
+    "related_groups": [
+      "sulfoxide",
+      "sulfonamide",
+      "sulfoximine"
+    ],
+    "mnemonic": "Sulf-ONE sounds like one, but it carries TWO oxygens (one more than the sulfoxide).",
+    "needs_review": true
+  },
+  {
+    "id": "sulfoxide",
+    "name": "Sulfoxide",
+    "synonyms": [
+      "sulfoxide",
+      "sulfinyl"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*S(=O)*",
+    "canonical_smiles": "*S(*)=O",
+    "smarts": "[#6][SX3](=O)[#6]",
+    "pronunciation": "sul-FOX-ide",
+    "what_it_is": "A sulfur bearing a single S=O oxygen plus a lone pair, flanked by two carbons; pyramidal and stereogenic at S.",
+    "disambiguation": "One oxygen on sulfur, versus two for a sulfone and none for a sulfide/thioether. The retained lone pair makes the sulfur pyramidal, so a sulfoxide with two different substituents is chiral at sulfur - a sulfone is not. Replacing the lone pair with =NR gives a sulfoximine. The S=O is a strong H-bond acceptor but not a donor.",
+    "med_chem_notes": "Very polar, strong H-bond acceptor, non-basic; the stereogenic sulfur can be a defined single enantiomer in a drug. Metabolically interconverts - it can be oxidized up to the sulfone or reduced back to the sulfide - so it is more of a metabolic handle than a dead end.",
+    "example": {
+      "name": "Modafinil",
+      "smiles": "NC(=O)CS(=O)C(c1ccccc1)c1ccccc1",
+      "canonical_smiles": "NC(=O)CS(=O)C(c1ccccc1)c1ccccc1"
+    },
+    "example_drugs": [
+      "Modafinil",
+      "Esomeprazole",
+      "Sulindac"
+    ],
+    "related_groups": [
+      "sulfone",
+      "sulfoximine",
+      "sulfonamide"
+    ],
+    "mnemonic": "Sulfoxide = ONE oxide; the leftover lone pair makes S pyramidal and left/right-handed (chiral).",
+    "needs_review": true
+  },
+  {
     "id": "tetrazole",
     "name": "Tetrazole",
     "synonyms": [
       "1H-tetrazole"
     ],
-    "class": "5-membered heteroaromatic (azole)",
+    "class": "5-membered heteroaromatic",
     "smiles": "c1nnn[nH]1",
     "canonical_smiles": "c1nnn[nH]1",
     "smarts": "c1nnnn1",
@@ -158,6 +483,172 @@
       "imidazole"
     ],
     "mnemonic": "TETRA = four nitrogens. Think 'the acid that isn't an acid' — it mimics COOH.",
+    "needs_review": true
+  },
+  {
+    "id": "thiadiazole-1-3-4",
+    "name": "1,3,4-Thiadiazole",
+    "synonyms": [
+      "1,3,4-thiadiazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1nncs1",
+    "canonical_smiles": "c1nncs1",
+    "smarts": "c1nncs1",
+    "pronunciation": "THY-uh-DY-uh-zole",
+    "what_it_is": "Aromatic five-membered ring with sulfur at position 1 and two adjacent nitrogens (N-N at 3,4); carbons at 2 and 5.",
+    "disambiguation": "Key feature is the N-N bond (at 3,4) with sulfur sitting 1,3 to each nitrogen. 1,2,4-thiadiazole instead has its two N's non-adjacent (S1-N2-C3-N4-C5, no N-N bond). Replacing the ring S with O gives 1,3,4-oxadiazole (same N-N layout, less lipophilic, more H-bond-accepting). Thiazole has only one ring N. 1,3,4-thiadiazole is essentially non-basic, unlike imidazole (pKaH ~7).",
+    "med_chem_notes": "Non-basic and π-deficient (electron-poor) relative to thiophene; the ring N's are weak H-bond acceptors. More lipophilic than the 1,3,4-oxadiazole analog; used as an amide/ester or pyrimidine bioisostere, usually substituted at C2/C5. Carrying a primary sulfonamide it is the classic carbonic-anhydrase scaffold (acetazolamide) — the sulfonamide, not the ring, binds the active-site zinc.",
+    "example": {
+      "name": "Acetazolamide",
+      "smiles": "CC(=O)Nc1nnc(S(N)(=O)=O)s1",
+      "canonical_smiles": "CC(=O)Nc1nnc(S(N)(=O)=O)s1"
+    },
+    "example_drugs": [
+      "Acetazolamide",
+      "Sulfamethizole",
+      "Cefazolin"
+    ],
+    "related_groups": [
+      "oxadiazole-1-3-4",
+      "thiazole",
+      "oxadiazole-1-2-4",
+      "tetrazole"
+    ],
+    "mnemonic": "1,3,4 = the two N's hold hands (adjacent at 3,4); the S sits alone across the ring at 1.",
+    "needs_review": true
+  },
+  {
+    "id": "thiazole",
+    "name": "Thiazole",
+    "synonyms": [
+      "1,3-thiazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1cscn1",
+    "canonical_smiles": "c1cscn1",
+    "smarts": "c1cscn1",
+    "pronunciation": "THY-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with a sulfur and a nitrogen separated by one carbon (1,3).",
+    "disambiguation": "S and N separated by a carbon (1,3) = thiazole. S and N adjacent (1,2) = isothiazole. Swap the S for O and it's oxazole.",
+    "med_chem_notes": "π-deficient relative to thiophene (the pyridine-type N withdraws electron density) and only weakly basic (pKaH ~2.5); the ring N is an H-bond acceptor. C2-H is the most acidic ring position. Common in kinase inhibitors and antimicrobials; 2-aminothiazoles are a known reactive-metabolite (tox) flag.",
+    "example": {
+      "name": "Febuxostat",
+      "smiles": "Cc1nc(-c2ccc(OCC(C)C)c(C#N)c2)sc1C(=O)O",
+      "canonical_smiles": "Cc1nc(-c2ccc(OCC(C)C)c(C#N)c2)sc1C(=O)O"
+    },
+    "example_drugs": [
+      "Febuxostat",
+      "Ritonavir",
+      "Meloxicam"
+    ],
+    "related_groups": [
+      "isothiazole",
+      "oxazole",
+      "imidazole"
+    ],
+    "mnemonic": "THIO (sulfur) azole; oxazole with S in place of O — hetero atoms 1,3.",
+    "needs_review": true
+  },
+  {
+    "id": "triazole-1-2-3",
+    "name": "1,2,3-Triazole",
+    "synonyms": [
+      "1,2,3-triazole",
+      "v-triazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "[nH]1nncc1",
+    "canonical_smiles": "c1c[nH]nn1",
+    "smarts": "c1cnnn1",
+    "pronunciation": "one-two-three TRY-uh-zole",
+    "what_it_is": "Aromatic five-membered ring with three contiguous nitrogens (N1-N2-N3) and two adjacent carbons (C4-C5).",
+    "disambiguation": "Diagnostic: three nitrogens in a row. 1,2,4-triazole has only two adjacent N's (1,2) plus a lone N at 4 separated by carbons. Tetrazole adds a fourth N (four in a row). Versus the diazoles: pyrazole has an N-N pair (1,2) and imidazole has 1,3-N's, each with one fewer nitrogen. The 1,4-disubstituted 1,2,3-triazole is the CuAAC 'click' product.",
+    "med_chem_notes": "Aromatic, robust, and metabolically stable; weakly basic (pKaH ~1.2) with a large dipole (~5 D). N2/N3 are H-bond acceptors and the NH (pKa ~9) a donor. Widely used as an amide bioisostere and as a rigid, non-cleavable linker from click chemistry.",
+    "example": {
+      "name": "Rufinamide",
+      "smiles": "NC(=O)c1cn(Cc2c(F)cccc2F)nn1",
+      "canonical_smiles": "NC(=O)c1cn(Cc2c(F)cccc2F)nn1"
+    },
+    "example_drugs": [
+      "Rufinamide",
+      "Tazobactam",
+      "Cefatrizine"
+    ],
+    "related_groups": [
+      "triazole-1-2-4",
+      "tetrazole",
+      "pyrazole",
+      "imidazole"
+    ],
+    "mnemonic": "1-2-3: just count the nitrogens lined up in a row.",
+    "needs_review": true
+  },
+  {
+    "id": "triazole-1-2-4",
+    "name": "1,2,4-Triazole",
+    "synonyms": [
+      "1,2,4-triazole",
+      "s-triazole"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "[nH]1ncnc1",
+    "canonical_smiles": "c1nc[nH]n1",
+    "smarts": "c1ncnn1",
+    "pronunciation": "one-two-four TRY-uh-zole",
+    "what_it_is": "Aromatic five-membered ring with nitrogens at 1,2,4 (an N-N pair at 1,2 plus a lone N at 4) and carbons at 3 and 5.",
+    "disambiguation": "Has one N-N bond (1,2) and a separate N at 4 split off by carbons; contrast 1,2,3-triazole, which has all three N's contiguous. Versus imidazole (N at 1,3): the 1,2,4-triazole carries an extra ring N and the N-N bond. It is amphoteric: weakly acidic NH (pKa ~10) and weakly basic ring (pKaH ~2.4), vs imidazole's much more basic pKaH ~7.",
+    "med_chem_notes": "Amphoteric but neutral at physiological pH: the NH is only weakly acidic (pKa ~10) and the ring weakly basic (pKaH ~2.4). Ring N's are good H-bond acceptors and the ring is metabolically stable. In N1-substituted triazoles, N4 coordinates the CYP heme iron — the basis of the azole antifungals (fluconazole) and the aromatase inhibitors (letrozole, anastrozole).",
+    "example": {
+      "name": "Fluconazole",
+      "smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",
+      "canonical_smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F"
+    },
+    "example_drugs": [
+      "Fluconazole",
+      "Letrozole",
+      "Anastrozole"
+    ],
+    "related_groups": [
+      "triazole-1-2-3",
+      "imidazole",
+      "tetrazole"
+    ],
+    "mnemonic": "1,2,4 - two N's together, then the lone N wanders off to position 4 (the antifungal triazole).",
+    "needs_review": true
+  },
+  {
+    "id": "urea",
+    "name": "Urea",
+    "synonyms": [
+      "urea",
+      "carbamide"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*N(*)C(=O)N(*)*",
+    "canonical_smiles": "*N(*)C(=O)N(*)*",
+    "smarts": "[NX3][CX3](=O)[NX3]",
+    "pronunciation": "yoo-REE-uh",
+    "what_it_is": "A carbonyl flanked by two nitrogens: R2N-C(=O)-NR2.",
+    "disambiguation": "Two N's on the carbonyl distinguishes it from a carbamate (one O, one N) and an amide (one N). The critical contrast is guanidine, which looks similar but has C=N in place of C=O: urea is essentially non-basic, whereas guanidine is strongly basic (guanidinium pKaH ~13.6). Thiourea is the C=S analog.",
+    "med_chem_notes": "Planar, non-basic, and a strong bidentate H-bond module: two donor NH's plus an acceptor C=O. Metabolically stable. Common in kinase inhibitors for DFG/hinge hydrogen bonding (e.g. the diaryl urea of sorafenib). Can raise melting point/crystallinity and depress aqueous solubility.",
+    "example": {
+      "name": "Sorafenib",
+      "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",
+      "canonical_smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1"
+    },
+    "example_drugs": [
+      "Sorafenib",
+      "Regorafenib",
+      "Lenvatinib"
+    ],
+    "related_groups": [
+      "carbamate",
+      "guanidine",
+      "amidine",
+      "thioamide"
+    ],
+    "mnemonic": "Urea = two N's hugging one C=O (a di-amide); swap the O for =NH and it becomes basic guanidine.",
     "needs_review": true
   }
 ]

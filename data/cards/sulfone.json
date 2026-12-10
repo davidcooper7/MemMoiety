@@ -1,0 +1,33 @@
+{
+  "id": "sulfone",
+  "name": "Sulfone",
+  "synonyms": [
+    "sulfone",
+    "sulfonyl"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)*",
+  "canonical_smiles": "*S(*)(=O)=O",
+  "smarts": "[#6][SX4](=O)(=O)[#6]",
+  "pronunciation": "SUL-fone",
+  "what_it_is": "A sulfur bearing two S=O oxygens and flanked by two carbons: C-S(=O)2-C.",
+  "disambiguation": "Count the oxygens on sulfur: sulfone has two, a sulfoxide has one, a thioether/sulfide has none. If an N replaces one of the flanking carbons it is a sulfonamide (C-S(=O)2-N), and if an O replaces it a sulfonate ester. With two symmetric S=O bonds the sulfur is not stereogenic (unlike the one-oxygen sulfoxide). Despite the '-one' name there are two oxygens.",
+  "med_chem_notes": "Highly polar yet neutral; not an H-bond donor and only a modest acceptor. Non-basic and metabolically a dead end (it is the oxidation terminus of sulfide/sulfoxide), so it improves metabolic stability. Often used to boost solubility and to lock conformation; e.g. the methylsulfone of etoricoxib, and dapsone.",
+  "example": {
+    "name": "Dapsone",
+    "smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1",
+    "canonical_smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1"
+  },
+  "example_drugs": [
+    "Dapsone",
+    "Etoricoxib",
+    "Bicalutamide"
+  ],
+  "related_groups": [
+    "sulfoxide",
+    "sulfonamide",
+    "sulfoximine"
+  ],
+  "mnemonic": "Sulf-ONE sounds like one, but it carries TWO oxygens (one more than the sulfoxide).",
+  "needs_review": true
+}

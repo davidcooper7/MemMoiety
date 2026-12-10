@@ -1,0 +1,32 @@
+{
+  "id": "pyrazole",
+  "name": "Pyrazole",
+  "synonyms": [
+    "1,2-diazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1cc[nH]n1",
+  "canonical_smiles": "c1cn[nH]c1",
+  "smarts": "c1ccnn1",
+  "pronunciation": "PEER-uh-zole",
+  "what_it_is": "Aromatic 5-membered ring with two directly bonded nitrogens (1,2), one of them N-H.",
+  "disambiguation": "Two N's ADJACENT (1,2) = pyrazole. Two N's separated by a carbon (1,3) = imidazole. Pyrazole is far less basic: pKaH ~2.5 vs ~7 for imidazole.",
+  "med_chem_notes": "Weakly basic (pKaH ~2.5). The N-H donor and the adjacent pyridine-type N acceptor form a donor/acceptor pair often used for kinase hinge binding. A frequent core in COX-2 and kinase inhibitors.",
+  "example": {
+    "name": "Celecoxib",
+    "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
+    "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+  },
+  "example_drugs": [
+    "Celecoxib",
+    "Rimonabant",
+    "Crizotinib"
+  ],
+  "related_groups": [
+    "imidazole",
+    "triazole-1-2-3",
+    "isoxazole"
+  ],
+  "mnemonic": "PYRAzole: the two N's are a PAIR, side by side (1,2).",
+  "needs_review": true
+}

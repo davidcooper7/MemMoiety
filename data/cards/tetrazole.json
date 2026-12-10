@@ -4,7 +4,7 @@
   "synonyms": [
     "1H-tetrazole"
   ],
-  "class": "5-membered heteroaromatic (azole)",
+  "class": "5-membered heteroaromatic",
   "smiles": "c1nnn[nH]1",
   "canonical_smiles": "c1nnn[nH]1",
   "smarts": "c1nnnn1",

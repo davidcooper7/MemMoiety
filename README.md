@@ -27,10 +27,12 @@ human before it ships.
 
 ## The nightly task
 
-A cloud scheduled task runs `NIGHTLY_PROMPT.md` each night. It **mines** the
-next 10 groups from the master list and writes their information, without
-examples or images, as JSON to a shared drop folder. Example drugs, rendering,
-validation and the commit all happen locally.
+A cloud scheduled task runs `NIGHTLY_PROMPT.md`. It **mines** up to 10 groups
+per run from the queue and writes their information, without examples or images,
+as JSON to a shared OneDrive drop folder. Whenever you like, the Claude Code
+`integrate-cards` skill pulls in whatever has arrived. It repairs the text, adds
+example drugs checked against PubChem, renders and validates, pushes, and updates
+the drop folder's ledger.
 
 ## Run it locally
 

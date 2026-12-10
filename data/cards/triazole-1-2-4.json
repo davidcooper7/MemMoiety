@@ -1,0 +1,33 @@
+{
+  "id": "triazole-1-2-4",
+  "name": "1,2,4-Triazole",
+  "synonyms": [
+    "1,2,4-triazole",
+    "s-triazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "[nH]1ncnc1",
+  "canonical_smiles": "c1nc[nH]n1",
+  "smarts": "c1ncnn1",
+  "pronunciation": "one-two-four TRY-uh-zole",
+  "what_it_is": "Aromatic five-membered ring with nitrogens at 1,2,4 (an N-N pair at 1,2 plus a lone N at 4) and carbons at 3 and 5.",
+  "disambiguation": "Has one N-N bond (1,2) and a separate N at 4 split off by carbons; contrast 1,2,3-triazole, which has all three N's contiguous. Versus imidazole (N at 1,3): the 1,2,4-triazole carries an extra ring N and the N-N bond. It is amphoteric: weakly acidic NH (pKa ~10) and weakly basic ring (pKaH ~2.4), vs imidazole's much more basic pKaH ~7.",
+  "med_chem_notes": "Amphoteric but neutral at physiological pH: the NH is only weakly acidic (pKa ~10) and the ring weakly basic (pKaH ~2.4). Ring N's are good H-bond acceptors and the ring is metabolically stable. In N1-substituted triazoles, N4 coordinates the CYP heme iron — the basis of the azole antifungals (fluconazole) and the aromatase inhibitors (letrozole, anastrozole).",
+  "example": {
+    "name": "Fluconazole",
+    "smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",
+    "canonical_smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F"
+  },
+  "example_drugs": [
+    "Fluconazole",
+    "Letrozole",
+    "Anastrozole"
+  ],
+  "related_groups": [
+    "triazole-1-2-3",
+    "imidazole",
+    "tetrazole"
+  ],
+  "mnemonic": "1,2,4 - two N's together, then the lone N wanders off to position 4 (the antifungal triazole).",
+  "needs_review": true
+}

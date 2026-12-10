@@ -1,0 +1,31 @@
+{
+  "id": "oxadiazole-1-3-4",
+  "name": "1,3,4-Oxadiazole",
+  "synonyms": [
+    "1,3,4-oxadiazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1nnco1",
+  "canonical_smiles": "c1nnco1",
+  "smarts": "c1nnco1",
+  "pronunciation": "one-three-four ox-uh-DYE-uh-zole",
+  "what_it_is": "Aromatic 5-membered ring with one oxygen between the two carbons and the two nitrogens adjacent (ring sequence O-C-N-N-C).",
+  "disambiguation": "1,3,4 keeps the two N's TOGETHER, O between the carbons (O-C-N-N-C). 1,2,4-oxadiazole spreads them (O-N-C-N-C). Both serve as ester/amide bioisosteres.",
+  "med_chem_notes": "Hydrolytically stable amide/ester bioisostere like its 1,2,4 cousin; flat and electron-poor, a weak H-bond acceptor.",
+  "example": {
+    "name": "Raltegravir",
+    "smiles": "Cc1nnc(o1)C(=O)NC(C)(C)c1nc(C(=O)NCc2ccc(F)cc2)c(O)c(=O)n1C",
+    "canonical_smiles": "Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1"
+  },
+  "example_drugs": [
+    "Raltegravir",
+    "Zibotentan"
+  ],
+  "related_groups": [
+    "oxadiazole-1-2-4",
+    "thiadiazole-1-3-4",
+    "furazan"
+  ],
+  "mnemonic": "N-N together = the 3,4 nitrogens; the O sits at 1, between the two carbons.",
+  "needs_review": true
+}

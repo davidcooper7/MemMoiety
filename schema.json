@@ -4,7 +4,7 @@
     "id": "slug, lowercase, hyphenated; matches the filename and the rendered SVG names",
     "name": "canonical display name",
     "synonyms": "array of other accepted names",
-    "class": "grouping, e.g. '5-membered heteroaromatic (azole)', 'sulfur functional group'",
+    "class": "exactly the class string of this id's entry in data/master_list.json (no qualifiers), e.g. '5-membered heteroaromatic', 'sulfur functional group'",
     "smiles": "GENERIC group depiction. Use '*' dummy atoms for R-group attachment points on acyclic groups (e.g. '*S(=O)(=O)N(*)*'); a bare ring for heteroaromatics (the ring itself is the generic form). The renderer labels dummy atoms R1, R2, ...",
     "canonical_smiles": "null in the source card; RDKit fills it during validate_render.py",
     "smarts": "substructure pattern used to find and highlight the group inside the example molecule (e.g. 'S(=O)(=O)N', 'c1ccno1')",
@@ -25,8 +25,10 @@
   "example_card": {
     "id": "isoxazole",
     "name": "Isoxazole",
-    "synonyms": ["1,2-oxazole"],
-    "class": "5-membered heteroaromatic (azole)",
+    "synonyms": [
+      "1,2-oxazole"
+    ],
+    "class": "5-membered heteroaromatic",
     "smiles": "c1ccno1",
     "canonical_smiles": null,
     "smarts": "c1ccno1",
@@ -34,9 +36,21 @@
     "what_it_is": "Aromatic 5-membered ring with an oxygen and a nitrogen adjacent to each other (1,2).",
     "disambiguation": "O and N ADJACENT = isoxazole. O and N separated by one carbon (1,3) = oxazole.",
     "med_chem_notes": "The weak N-O bond is a known metabolic soft spot (reductive ring cleavage). Weakly basic.",
-    "example": {"name": "Leflunomide", "smiles": "CC1=C(C=NO1)C(=O)Nc1ccc(cc1)C(F)(F)F", "canonical_smiles": null},
-    "example_drugs": ["Leflunomide", "Valdecoxib", "Sulfamethoxazole"],
-    "related_groups": ["oxazole", "isothiazole", "pyrazole"],
+    "example": {
+      "name": "Leflunomide",
+      "smiles": "CC1=C(C=NO1)C(=O)Nc1ccc(cc1)C(F)(F)F",
+      "canonical_smiles": null
+    },
+    "example_drugs": [
+      "Leflunomide",
+      "Valdecoxib",
+      "Sulfamethoxazole"
+    ],
+    "related_groups": [
+      "oxazole",
+      "isothiazole",
+      "pyrazole"
+    ],
     "mnemonic": "ISO = the O and N are together (iso = 'same place', sitting at 1,2).",
     "needs_review": true
   }

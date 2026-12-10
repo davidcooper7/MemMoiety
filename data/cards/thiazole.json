@@ -1,0 +1,32 @@
+{
+  "id": "thiazole",
+  "name": "Thiazole",
+  "synonyms": [
+    "1,3-thiazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1cscn1",
+  "canonical_smiles": "c1cscn1",
+  "smarts": "c1cscn1",
+  "pronunciation": "THY-uh-zole",
+  "what_it_is": "Aromatic 5-membered ring with a sulfur and a nitrogen separated by one carbon (1,3).",
+  "disambiguation": "S and N separated by a carbon (1,3) = thiazole. S and N adjacent (1,2) = isothiazole. Swap the S for O and it's oxazole.",
+  "med_chem_notes": "π-deficient relative to thiophene (the pyridine-type N withdraws electron density) and only weakly basic (pKaH ~2.5); the ring N is an H-bond acceptor. C2-H is the most acidic ring position. Common in kinase inhibitors and antimicrobials; 2-aminothiazoles are a known reactive-metabolite (tox) flag.",
+  "example": {
+    "name": "Febuxostat",
+    "smiles": "Cc1nc(-c2ccc(OCC(C)C)c(C#N)c2)sc1C(=O)O",
+    "canonical_smiles": "Cc1nc(-c2ccc(OCC(C)C)c(C#N)c2)sc1C(=O)O"
+  },
+  "example_drugs": [
+    "Febuxostat",
+    "Ritonavir",
+    "Meloxicam"
+  ],
+  "related_groups": [
+    "isothiazole",
+    "oxazole",
+    "imidazole"
+  ],
+  "mnemonic": "THIO (sulfur) azole; oxazole with S in place of O — hetero atoms 1,3.",
+  "needs_review": true
+}

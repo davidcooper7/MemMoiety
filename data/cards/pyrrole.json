@@ -1,0 +1,33 @@
+{
+  "id": "pyrrole",
+  "name": "Pyrrole",
+  "synonyms": [
+    "1H-pyrrole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1cc[nH]c1",
+  "canonical_smiles": "c1cc[nH]c1",
+  "smarts": "[nX3]1cccc1",
+  "pronunciation": "PIRR-ohl",
+  "what_it_is": "Aromatic five-membered ring with a single NH whose lone pair is donated into the ring, making it electron-rich.",
+  "disambiguation": "Unlike pyridine (a six-membered ring with a basic, in-plane N lone pair), pyrrole's N lone pair is in the aromatic sextet, so the ring N is NOT basic and the NH is instead weakly acidic (pKa ~17 in water). Swapping NH for O gives furan, for S gives thiophene. Adding a second N at position 3 gives imidazole (which, having a pyridine-type N, is basic); an N-N pair gives pyrazole.",
+  "med_chem_notes": "pi-excessive (electron-rich), so it undergoes electrophilic substitution readily and is prone to oxidative metabolism and reactive-metabolite formation - a tox flag for unsubstituted/electron-rich pyrroles. Offers an H-bond-donor NH but a non-basic N; lipophilic. Appears in drugs such as atorvastatin and sunitinib.",
+  "example": {
+    "name": "Tolmetin",
+    "smiles": "Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1",
+    "canonical_smiles": "Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1"
+  },
+  "example_drugs": [
+    "Tolmetin",
+    "Atorvastatin",
+    "Sunitinib"
+  ],
+  "related_groups": [
+    "furan",
+    "thiophene",
+    "pyrazole",
+    "imidazole"
+  ],
+  "mnemonic": "Pyrrole's N shares its lone pair with the ring: it has an N-H but is not basic, and the ring is electron-rich.",
+  "needs_review": true
+}

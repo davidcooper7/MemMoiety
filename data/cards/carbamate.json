@@ -1,0 +1,35 @@
+{
+  "id": "carbamate",
+  "name": "Carbamate",
+  "synonyms": [
+    "carbamate",
+    "urethane",
+    "carbamic acid ester"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*OC(=O)N(*)*",
+  "canonical_smiles": "*OC(=O)N(*)*",
+  "smarts": "[#6][OX2][CX3](=O)[NX3]",
+  "pronunciation": "KAR-buh-mate",
+  "what_it_is": "A carbonyl flanked by an ester oxygen on one side and an amide nitrogen on the other: -O-C(=O)-N<.",
+  "disambiguation": "It is the O/N hybrid: an ester is O-C(=O)-C (no N), an amide is N-C(=O)-C (no O), a urea is N-C(=O)-N (two N), and a carbonate is O-C(=O)-O (two O). So read the two atoms flanking the carbonyl: one O + one N = carbamate. The N lone pair is delocalized into the carbonyl, so unlike an amine the carbamate N is not basic.",
+  "med_chem_notes": "More hydrolytically stable than an ester but can still be cleaved by esterases; a tunable amide bioisostere with good membrane permeability. NH is an H-bond donor, the C=O and O acceptors; non-basic N. Ubiquitous as the Boc/Cbz amine-protecting groups. Shows restricted (syn/anti) rotamers like an amide.",
+  "example": {
+    "name": "Rivastigmine",
+    "smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1",
+    "canonical_smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1"
+  },
+  "example_drugs": [
+    "Rivastigmine",
+    "Felbamate",
+    "Methocarbamol"
+  ],
+  "related_groups": [
+    "urea",
+    "lactam",
+    "sulfamate",
+    "sulfonamide"
+  ],
+  "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
+  "needs_review": true
+}

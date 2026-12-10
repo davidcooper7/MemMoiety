@@ -1,0 +1,33 @@
+{
+  "id": "thiadiazole-1-3-4",
+  "name": "1,3,4-Thiadiazole",
+  "synonyms": [
+    "1,3,4-thiadiazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1nncs1",
+  "canonical_smiles": "c1nncs1",
+  "smarts": "c1nncs1",
+  "pronunciation": "THY-uh-DY-uh-zole",
+  "what_it_is": "Aromatic five-membered ring with sulfur at position 1 and two adjacent nitrogens (N-N at 3,4); carbons at 2 and 5.",
+  "disambiguation": "Key feature is the N-N bond (at 3,4) with sulfur sitting 1,3 to each nitrogen. 1,2,4-thiadiazole instead has its two N's non-adjacent (S1-N2-C3-N4-C5, no N-N bond). Replacing the ring S with O gives 1,3,4-oxadiazole (same N-N layout, less lipophilic, more H-bond-accepting). Thiazole has only one ring N. 1,3,4-thiadiazole is essentially non-basic, unlike imidazole (pKaH ~7).",
+  "med_chem_notes": "Non-basic and π-deficient (electron-poor) relative to thiophene; the ring N's are weak H-bond acceptors. More lipophilic than the 1,3,4-oxadiazole analog; used as an amide/ester or pyrimidine bioisostere, usually substituted at C2/C5. Carrying a primary sulfonamide it is the classic carbonic-anhydrase scaffold (acetazolamide) — the sulfonamide, not the ring, binds the active-site zinc.",
+  "example": {
+    "name": "Acetazolamide",
+    "smiles": "CC(=O)Nc1nnc(S(N)(=O)=O)s1",
+    "canonical_smiles": "CC(=O)Nc1nnc(S(N)(=O)=O)s1"
+  },
+  "example_drugs": [
+    "Acetazolamide",
+    "Sulfamethizole",
+    "Cefazolin"
+  ],
+  "related_groups": [
+    "oxadiazole-1-3-4",
+    "thiazole",
+    "oxadiazole-1-2-4",
+    "tetrazole"
+  ],
+  "mnemonic": "1,3,4 = the two N's hold hands (adjacent at 3,4); the S sits alone across the ring at 1.",
+  "needs_review": true
+}

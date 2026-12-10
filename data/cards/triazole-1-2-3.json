@@ -1,0 +1,34 @@
+{
+  "id": "triazole-1-2-3",
+  "name": "1,2,3-Triazole",
+  "synonyms": [
+    "1,2,3-triazole",
+    "v-triazole"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "[nH]1nncc1",
+  "canonical_smiles": "c1c[nH]nn1",
+  "smarts": "c1cnnn1",
+  "pronunciation": "one-two-three TRY-uh-zole",
+  "what_it_is": "Aromatic five-membered ring with three contiguous nitrogens (N1-N2-N3) and two adjacent carbons (C4-C5).",
+  "disambiguation": "Diagnostic: three nitrogens in a row. 1,2,4-triazole has only two adjacent N's (1,2) plus a lone N at 4 separated by carbons. Tetrazole adds a fourth N (four in a row). Versus the diazoles: pyrazole has an N-N pair (1,2) and imidazole has 1,3-N's, each with one fewer nitrogen. The 1,4-disubstituted 1,2,3-triazole is the CuAAC 'click' product.",
+  "med_chem_notes": "Aromatic, robust, and metabolically stable; weakly basic (pKaH ~1.2) with a large dipole (~5 D). N2/N3 are H-bond acceptors and the NH (pKa ~9) a donor. Widely used as an amide bioisostere and as a rigid, non-cleavable linker from click chemistry.",
+  "example": {
+    "name": "Rufinamide",
+    "smiles": "NC(=O)c1cn(Cc2c(F)cccc2F)nn1",
+    "canonical_smiles": "NC(=O)c1cn(Cc2c(F)cccc2F)nn1"
+  },
+  "example_drugs": [
+    "Rufinamide",
+    "Tazobactam",
+    "Cefatrizine"
+  ],
+  "related_groups": [
+    "triazole-1-2-4",
+    "tetrazole",
+    "pyrazole",
+    "imidazole"
+  ],
+  "mnemonic": "1-2-3: just count the nitrogens lined up in a row.",
+  "needs_review": true
+}
