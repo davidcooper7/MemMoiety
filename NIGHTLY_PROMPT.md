@@ -16,7 +16,7 @@ group. Do not render images, pick example drugs, run scripts, or touch git.
    `data/master_list.json` and the ids of the existing cards in `data/cards/`.
    If you can see the drop folder's `new-cards/`, read the ids there too. Those
    cards are already mined and still waiting to be integrated.
-2. Select the **5 highest-priority** groups from the master list: lowest
+2. Select the **10 highest-priority** groups from the master list: lowest
    `priority` number first, ties broken by list order. Skip any id that already
    has a card in `data/cards/` or `new-cards/`.
 3. For each group, write `new-cards/<id>.json` in the drop folder with
@@ -41,7 +41,7 @@ group. Do not render images, pick example drugs, run scripts, or touch git.
 
    Do **not** include `example`, `example_drugs`, `smarts`, `canonical_smiles`,
    or any image or other fields.
-4. Write a short `new-cards/NOTES.md` that lists the 5 ids you mined and flags
+4. Write a short `new-cards/NOTES.md` that lists the 10 ids you mined and flags
    anything you were unsure about, such as a pKa value, a disputed
    characterization, or how a ring SMILES should be written. Leave it at that:
    no integration steps, git commands or QC claims.
@@ -50,7 +50,7 @@ group. Do not render images, pick example drugs, run scripts, or touch git.
 
 ## Accuracy rules
 
-- **Accuracy beats volume.** If you can only confidently mine fewer than 5,
+- **Accuracy beats volume.** If you can only confidently mine fewer than 10,
   mine fewer and say why in `NOTES.md`.
 - Quantitative claims, such as pKa, must be well established. Give approximate
   values with "~". If you aren't sure, leave the claim out.

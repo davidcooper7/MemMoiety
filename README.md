@@ -28,7 +28,7 @@ human before it ships.
 ## The nightly task
 
 A cloud scheduled task runs `NIGHTLY_PROMPT.md` each night. It **mines** the
-next 5 groups from the master list and writes their information, without
+next 10 groups from the master list and writes their information, without
 examples or images, as JSON to a shared drop folder. Example drugs, rendering,
 validation and the commit all happen locally.
 
