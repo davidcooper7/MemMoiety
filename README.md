@@ -27,9 +27,10 @@ human before it ships.
 
 ## The nightly task
 
-A cloud scheduled task runs `NIGHTLY_PROMPT.md` each night: generate the next 5
-cards, validate + render, and open a review PR. It pushes to GitHub from the
-cloud, so it runs whether or not any laptop is awake.
+A cloud scheduled task runs `NIGHTLY_PROMPT.md` each night. It **mines** the
+next 5 groups from the master list and writes their information, without
+examples or images, as JSON to a shared drop folder. Example drugs, rendering,
+validation and the commit all happen locally.
 
 ## Run it locally
 
@@ -37,7 +38,17 @@ cloud, so it runs whether or not any laptop is awake.
 pip install -r requirements.txt
 python -I scripts/validate_render.py   # validate SMILES + render SVGs
 python -I scripts/build_bank.py        # compile bank.json
+python -I scripts/build_site.py        # assemble the flashcard site into _site/
+python -m http.server -d _site 8000    # preview at http://localhost:8000
 ```
+
+## The website
+
+`site/` is a static flip-card study page (no framework, no backend). It loads
+`bank.json` plus the SVGs, and supports Structure→name and Name→structure modes,
+class filters, shuffle, "know it / still learning" marks saved in the browser,
+keyboard shortcuts, and swipe on phones. `.github/workflows/pages.yml` publishes
+it to GitHub Pages on every push to `main`.
 
 ## Layout
 
@@ -50,4 +61,6 @@ assets/structures/<id>.svg   rendered depiction (generated)
 bank.json                    compiled deck (generated)
 scripts/validate_render.py   RDKit validate + canonicalize + render
 scripts/build_bank.py        compile cards -> bank.json
+scripts/build_site.py        site/ + bank.json + SVGs -> _site/ (deployed to GitHub Pages)
+site/                        flashcard web app (index.html, app.js, style.css)
 ```

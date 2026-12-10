@@ -1,47 +1,63 @@
 # MemMoiety nightly task prompt
 
-This is the prompt the scheduled task runs each night. It assumes the session
-has push access to `davidcooper7/MemMoiety` and a working RDKit install.
+This is the prompt the scheduled task runs each night. The task is for **mining
+only**: it researches functional groups and writes their information to the
+shared drop folder. Images, example molecules, validation and git all happen
+locally, in the repo.
 
 ---
 
-You are maintaining the **MemMoiety** flashcard bank (functional groups and
-heterocycles for medicinal chemists). Work against the repo `davidcooper7/MemMoiety`.
+You are mining information about functional groups for the **MemMoiety**
+flashcard bank, which covers functional groups and heterocycles for medicinal
+chemists. Your only job is to produce accurate written information about each
+group. Do not render images, pick example drugs, run scripts, or touch git.
 
-1. Clone/pull the repo. Read `schema.json`, `data/master_list.json`, and the
-   existing cards in `data/cards/`.
-2. Select the **5 highest-priority** groups (lowest `priority`, then by list
-   order) from the master list that do **not** already have a card in
-   `data/cards/`.
-3. For each, create `data/cards/<id>.json` following `schema.json` exactly:
-   - `smiles`: the **generic group** — a bare heterocycle for aromatic rings, or
-     an R-group depiction with `*` attachment points for acyclic groups
-     (e.g. `*S(=O)(=O)N(*)*`). This is the functional group itself, not a
-     specific molecule.
-   - `smarts`: a substructure pattern that matches the group (used to highlight
-     it inside the example).
-   - `example`: `{name, smiles}` for a **specific marketed drug** that contains
-     the group — the second panel. `example.name` must be one of `example_drugs`.
-   - `pronunciation`, `what_it_is`, `disambiguation` (vs. its closest
-     look-alikes), `med_chem_notes` (1-2: metabolic liability, pKa, bioisostere
-     role, H-bonding, or tox flag).
-   - `example_drugs`: **2-3 marketed drugs that actually contain the group.
-     Never invent one. Fewer is better than wrong.**
-   - `related_groups`, `mnemonic`.
-   - Set every `canonical_smiles` to `null` and `needs_review` to `true`.
-4. Run `python -I scripts/validate_render.py`. This validates + canonicalizes
-   every SMILES and renders both `<id>.svg` (generic) and `<id>.example.svg`
-   (the highlighted example). If any card prints **FAIL**, fix its SMILES and
-   rerun. If it prints a **WARNING** that the smarts didn't match the example,
-   fix the smarts or the example SMILES so the group highlights. **Never commit
-   a card whose structure fails to render.**
-5. Run `python -I scripts/build_bank.py` to rebuild `bank.json`.
-6. Create a branch `nightly/<YYYY-MM-DD>`, commit the new card JSONs, their
-   SVGs, and the rebuilt `bank.json`, and open a PR titled
-   `5 new cards: <names>`. In the PR body, list each group and **flag anything
-   you were unsure about** — especially example-drug choices and any SMILES
-   regiochemistry worth a second look.
+1. Read these from the repo `davidcooper7/MemMoiety` (read only):
+   `data/master_list.json` and the ids of the existing cards in `data/cards/`.
+   If you can see the drop folder's `new-cards/`, read the ids there too. Those
+   cards are already mined and still waiting to be integrated.
+2. Select the **5 highest-priority** groups from the master list: lowest
+   `priority` number first, ties broken by list order. Skip any id that already
+   has a card in `data/cards/` or `new-cards/`.
+3. For each group, write `new-cards/<id>.json` in the drop folder with
+   **exactly these fields and no others**:
 
-**Accuracy beats volume.** If you can only confidently produce fewer than 5,
-produce fewer and say why in the PR. A wrong structure or a hallucinated example
-drug is worse than a thin night.
+   ```json
+   {
+     "id": "slug from master_list, e.g. thiazole",
+     "name": "canonical display name",
+     "synonyms": ["other accepted names"],
+     "class": "e.g. 5-membered heteroaromatic (azole)",
+     "smiles": "GENERIC group only. A bare ring for heteroaromatics; '*' attachment points for acyclic groups, e.g. *S(=O)(=O)N(*)*",
+     "pronunciation": "rough phonetic guide, e.g. THY-uh-zole",
+     "what_it_is": "one-line description of the structure",
+     "disambiguation": "how to tell it apart from its closest look-alikes (the most important field)",
+     "med_chem_notes": "1-2 notes: pKa/basicity, H-bonding, metabolic liability, bioisostere role, tox flag",
+     "related_groups": ["ids from master_list worth reviewing alongside it"],
+     "mnemonic": "a memory hook for the name or regiochemistry, and nothing else",
+     "needs_review": true
+   }
+   ```
+
+   Do **not** include `example`, `example_drugs`, `smarts`, `canonical_smiles`,
+   or any image or other fields.
+4. Write a short `new-cards/NOTES.md` that lists the 5 ids you mined and flags
+   anything you were unsure about, such as a pKa value, a disputed
+   characterization, or how a ring SMILES should be written. Leave it at that:
+   no integration steps, git commands or QC claims.
+5. Write nothing else to the drop folder. Don't copy the repo scaffold or
+   create empty directories.
+
+## Accuracy rules
+
+- **Accuracy beats volume.** If you can only confidently mine fewer than 5,
+  mine fewer and say why in `NOTES.md`.
+- Quantitative claims, such as pKa, must be well established. Give approximate
+  values with "~". If you aren't sure, leave the claim out.
+- Make `disambiguation` concrete: name the closest look-alike groups and the
+  exact structural difference, such as which atoms are adjacent and which are
+  1,3. Where it helps, include a property contrast too, for example "pyrazole
+  pKaH ~2.5 vs imidazole ~7".
+- Describe electronics accurately. For example, don't call a ring
+  "electron-rich" if it's π-deficient relative to its carbocyclic or
+  thiophene analog.

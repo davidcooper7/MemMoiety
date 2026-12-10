@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MemMoiety — functional group flashcards</title>
+  <meta name="description" content="Flip-card flashcards for organic functional groups and heterocycles, built for medicinal chemists.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Mem<span>Moiety</span></h1>
+    <p>Functional groups &amp; heterocycles for medicinal chemists</p>
+  </header>
+
+  <main>
+    <section class="controls" aria-label="Deck options">
+      <div class="seg" role="group" aria-label="What's on the front of the card">
+        <button type="button" data-mode="structure" class="on" aria-pressed="true">Structure → name</button>
+        <button type="button" data-mode="name" aria-pressed="false">Name → structure</button>
+      </div>
+      <select id="cls" aria-label="Filter by class">
+        <option value="all">All classes</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="onlyLearning"> Still learning only</label>
+      <button type="button" id="shuffle" class="ghost">Shuffle</button>
+    </section>
+
+    <div class="progress" aria-live="polite">
+      <span id="pos"></span>
+      <div class="bar" aria-hidden="true"><div id="barKnown"></div></div>
+      <span id="tally"></span>
+    </div>
+
+    <div class="stage" id="stage">
+      <div id="card" class="card" aria-label="Flashcard. Press space to flip.">
+        <div class="face front" id="front"></div>
+        <div class="face back" id="back"></div>
+      </div>
+      <div id="empty" class="empty" hidden></div>
+    </div>
+
+    <nav class="nav" aria-label="Card controls">
+      <button type="button" id="prev" class="round" aria-label="Previous card">←</button>
+      <button type="button" id="learning" class="mark learning">Still learning</button>
+      <button type="button" id="flip" class="primary">Flip</button>
+      <button type="button" id="known" class="mark known">Know it</button>
+      <button type="button" id="next" class="round" aria-label="Next card">→</button>
+    </nav>
+    <p class="keys"><kbd>Space</kbd> flip · <kbd>←</kbd><kbd>→</kbd> move · <kbd>K</kbd> know it · <kbd>L</kbd> still learning · <kbd>S</kbd> shuffle</p>
+  </main>
+
+  <footer>
+    Cards are machine-drafted, then checked by a human. Cards marked <em>Unreviewed</em> haven't been checked yet.
+    Structures drawn with RDKit. · <a href="https://github.com/davidcooper7/MemMoiety">Source</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
