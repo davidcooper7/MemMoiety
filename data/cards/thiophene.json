@@ -1,0 +1,33 @@
+{
+  "id": "thiophene",
+  "name": "Thiophene",
+  "synonyms": [
+    "thiofuran",
+    "thiacyclopentadiene"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1ccsc1",
+  "canonical_smiles": "c1ccsc1",
+  "smarts": "c1ccsc1",
+  "pronunciation": "THY-oh-feen",
+  "what_it_is": "Aromatic five-membered ring with one sulfur donating a lone pair to the aromatic sextet; the most benzene-like of the single-heteroatom five-membered aromatics.",
+  "disambiguation": "Sulfur analog of furan (O) and pyrrole (N-H). It is the MOST aromatic of the three (the diffuse S lone pair overlaps well), so it resists Diels-Alder and behaves much like benzene. A classic phenyl bioisostere. Adding a ring N at the 3-position gives thiazole; the fully saturated ring is thiolane (tetrahydrothiophene).",
+  "med_chem_notes": "Electron-rich aromatic and a widely used benzene/phenyl bioisostere that tunes lipophilicity and geometry. Liability: CYP S-oxidation and ring epoxidation can give reactive metabolites implicated in idiosyncratic toxicity, so it is a structural alert despite being very common in marketed drugs.",
+  "example": {
+    "name": "Duloxetine",
+    "smiles": "CNCC[C@H](Oc1cccc2ccccc12)c1cccs1",
+    "canonical_smiles": "CNCC[C@H](Oc1cccc2ccccc12)c1cccs1"
+  },
+  "example_drugs": [
+    "Duloxetine",
+    "Clopidogrel",
+    "Olanzapine"
+  ],
+  "related_groups": [
+    "furan",
+    "pyrrole",
+    "thiazole"
+  ],
+  "mnemonic": "THIO = sulfur; thiophene is sulfur's benzene twin - the most aromatic of the furan/pyrrole/thiophene set.",
+  "needs_review": true
+}

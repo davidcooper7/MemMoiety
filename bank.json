@@ -1,5 +1,106 @@
 [
   {
+    "id": "acyl-sulfonamide",
+    "name": "Acyl sulfonamide",
+    "synonyms": [
+      "N-acylsulfonamide"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*C(=O)NS(=O)(=O)*",
+    "canonical_smiles": "*C(=O)NS(*)(=O)=O",
+    "smarts": "[CX3](=O)[NX3][SX4](=O)=O",
+    "pronunciation": "AY-sil sul-FON-uh-mide",
+    "what_it_is": "A sulfonamide whose nitrogen is acylated: R-C(=O)-NH-SO2-R'; the single N-H is flanked by a carbonyl on one side and a sulfonyl on the other.",
+    "disambiguation": "Unlike a plain primary sulfonamide (R-SO2-NH2, pKa ~10), the flanking C=O makes the N-H markedly acidic: acyl-sulfonamide pKa ~3.5-5, close to a carboxylic acid (~4.5). That acidity is the whole point - it is a COOH bioisostere. Distinguish from a sulfonylurea (N-C(=O)-N-SO2) and from a simple amide (C(=O)-N, no sulfonyl).",
+    "med_chem_notes": "Workhorse carboxylic-acid bioisostere: ionized at physiological pH (pKa ~3.5-5), so it keeps the anionic charge of a COOH while adding surface area and tunable lipophilicity. Acts as an H-bond donor plus several acceptors. Can still carry acid-like liabilities (low passive permeability when charged, acyl glucuronidation).",
+    "example": {
+      "name": "Zafirlukast",
+      "smiles": "COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12",
+      "canonical_smiles": "COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12"
+    },
+    "example_drugs": [
+      "Zafirlukast",
+      "Venetoclax",
+      "Glecaprevir"
+    ],
+    "related_groups": [
+      "sulfonamide",
+      "tetrazole",
+      "hydroxamic-acid",
+      "sulfone"
+    ],
+    "mnemonic": "Acyl sulfonamide = a carbonyl and a sulfonyl squeezing one N-H to a carboxylic-acid-like pKa, in a flat, fatty package.",
+    "needs_review": true
+  },
+  {
+    "id": "amidine",
+    "name": "Amidine",
+    "synonyms": [
+      "carboxamidine",
+      "carbamimidoyl"
+    ],
+    "class": "nitrogen functional group",
+    "smiles": "*C(=N*)N(*)*",
+    "canonical_smiles": "*N=C(*)N(*)*",
+    "smarts": "[#6][CX3](=[NX2])[NX3]",
+    "pronunciation": "AM-ih-deen",
+    "what_it_is": "R-C(=NH)-NR2: one carbon carrying a doubly-bonded imine nitrogen and a singly-bonded amino nitrogen; the nitrogen analog of an ester/amide carbonyl.",
+    "disambiguation": "Count the heteroatoms on the central carbon: an amidine has TWO N (plus one C/R); a guanidine has THREE N; an amide has ONE N and a =O. If the imine N carries an -OH it is an amidoxime, not an amidine. Strongly basic but less so than guanidine: amidine pKaH ~11-12 vs guanidine pKaH ~13.6, both giving resonance-stabilized cations.",
+    "med_chem_notes": "Strongly basic (pKaH ~11-12), so protonated and cationic at physiological pH - excellent for salt bridges to Asp/Glu and as an arginine-side-chain mimic (e.g. pentamidine; thrombin / factor-Xa P1 groups). The permanent charge hurts passive permeability, which is why amidines are often dosed as amidoxime (N-hydroxy) prodrugs. H-bond donor and acceptor.",
+    "example": {
+      "name": "Pentamidine",
+      "smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1",
+      "canonical_smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1"
+    },
+    "example_drugs": [
+      "Pentamidine",
+      "Dabigatran",
+      "Xylometazoline"
+    ],
+    "related_groups": [
+      "guanidine",
+      "amidoxime",
+      "nitrile",
+      "urea"
+    ],
+    "mnemonic": "Amidine = amide with the carbonyl O swapped for =NH; two N's on the carbon (three N's would be guanidine).",
+    "needs_review": true
+  },
+  {
+    "id": "boronic-acid",
+    "name": "Boronic acid",
+    "synonyms": [
+      "dihydroxyboryl",
+      "arylboronic acid",
+      "alkylboronic acid"
+    ],
+    "class": "boron functional group",
+    "smiles": "*B(O)O",
+    "canonical_smiles": "*B(O)O",
+    "smarts": "[#6]B(O)O",
+    "pronunciation": "boh-RON-ik AS-id",
+    "what_it_is": "R-B(OH)2: a trivalent, sp2 boron bearing two hydroxyls, with an empty p-orbital that makes the boron a Lewis acid.",
+    "disambiguation": "The free acid B(OH)2 versus a boronic ESTER/boronate (B(OR)2, e.g. the pinacol boronate used in Suzuki coupling). Boron, not carbon, is the central atom - contrast a carboxylic acid, where C is central, and a phosphonate, where P is. On binding a nucleophile the sp2 boron becomes a tetrahedral, anionic sp3 boronate; phenylboronic acid pKa ~8.8 for that ionization (alkylboronic acids are typically higher).",
+    "med_chem_notes": "Reversible covalent warhead: the empty p-orbital traps catalytic Ser/Thr hydroxyls and active-site nucleophiles (proteasome inhibitors bortezomib and ixazomib; beta-lactamase inhibitor vaborbactam) and forms reversible esters with 1,2-diols. phenylboronic acid pKa ~8.8 (alkyl differs). Can be oxidized to the phenol; H-bond donor via OH.",
+    "example": {
+      "name": "Bortezomib",
+      "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
+      "canonical_smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O"
+    },
+    "example_drugs": [
+      "Bortezomib",
+      "Ixazomib",
+      "Vaborbactam"
+    ],
+    "related_groups": [
+      "nitrile",
+      "hydroxamic-acid",
+      "phosphonate"
+    ],
+    "mnemonic": "Boron's empty seat (vacant p-orbital) craves electrons, so a boronic acid is a reversible covalent trap that flips sp2 to sp3 boronate on binding.",
+    "needs_review": true
+  },
+  {
     "id": "carbamate",
     "name": "Carbamate",
     "synonyms": [
@@ -32,6 +133,39 @@
       "sulfonamide"
     ],
     "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
+    "needs_review": true
+  },
+  {
+    "id": "furan",
+    "name": "Furan",
+    "synonyms": [
+      "oxole",
+      "1-oxacyclopenta-2,4-diene"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1ccoc1",
+    "canonical_smiles": "c1ccoc1",
+    "smarts": "c1ccoc1",
+    "pronunciation": "FYOOR-an",
+    "what_it_is": "Aromatic five-membered ring with one oxygen that donates a lone pair into the aromatic sextet; the oxygen's second lone pair sits in an in-plane sp2 orbital.",
+    "disambiguation": "Oxygen analog of pyrrole (N-H) and thiophene (S). Aromaticity runs thiophene > pyrrole > furan, so furan is the LEAST aromatic and most diene-like of the trio (readily undergoes Diels-Alder). It is electron-rich (pi-excessive) relative to benzene, yet a poor H-bond acceptor because the donating O lone pair is tied up in the ring. Do not confuse with tetrahydrofuran (saturated, non-aromatic).",
+    "med_chem_notes": "pi-excessive (electron-rich) aromatic and only a weak H-bond acceptor. Recognized structural alert: CYP epoxidation can open the ring to reactive species that bind protein covalently, linked to hepatotoxicity. Common in older drugs; usually substituted or replaced in modern design.",
+    "example": {
+      "name": "Furosemide",
+      "smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl",
+      "canonical_smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl"
+    },
+    "example_drugs": [
+      "Furosemide",
+      "Ranitidine",
+      "Nitrofurantoin"
+    ],
+    "related_groups": [
+      "thiophene",
+      "pyrrole",
+      "furazan"
+    ],
+    "mnemonic": "Fur-an holds the Oxygen (ox-); the O hoards its lone pair, so furan is the least aromatic of the five-membered trio.",
     "needs_review": true
   },
   {
@@ -96,6 +230,40 @@
       "amidoxime"
     ],
     "mnemonic": "Guanidine = the tip of arginine: three N's on one C, resonance-stabilized cation, super-basic.",
+    "needs_review": true
+  },
+  {
+    "id": "hydroxamic-acid",
+    "name": "Hydroxamic acid",
+    "synonyms": [
+      "N-hydroxy amide",
+      "carbohydroxamic acid"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*C(=O)NO",
+    "canonical_smiles": "*C(=O)NO",
+    "smarts": "[CX3](=O)[NX3][OX2]",
+    "pronunciation": "hy-DROX-am-ik AS-id",
+    "what_it_is": "R-C(=O)-NH-OH: an amide whose nitrogen carries a hydroxyl, placing a carbonyl O and an N-O-H in a 1,2 arrangement ideal for bidentate metal chelation.",
+    "disambiguation": "Keeps the carbonyl, unlike an OXIME (C=N-OH, a C=N double bond with no C=O). It is an amide bearing an extra N-OH (a plain amide has N-H only). Distinct from an amidoxime (an N-hydroxy amidine, which has a second N on the carbon). The adjacent C=O and N-O-H chelate a metal through two oxygens; O-H pKa ~8.5-9.",
+    "med_chem_notes": "Premier Zn(II) chelator: HDAC inhibitors (vorinostat, belinostat) and metalloproteinase inhibitors bind the catalytic zinc through the carbonyl O and the N-O(H) oxygen. Acidic (pKa ~8.5-9), so partly ionized at physiological pH. Liabilities: hydrolysis or reduction back to the amide/amine, glucuronidation and sulfation, and Lossen-type rearrangement; treat as a structural alert needing a genotoxicity check.",
+    "example": {
+      "name": "Vorinostat",
+      "smiles": "O=C(CCCCCCC(=O)Nc1ccccc1)NO",
+      "canonical_smiles": "O=C(CCCCCCC(=O)Nc1ccccc1)NO"
+    },
+    "example_drugs": [
+      "Vorinostat",
+      "Belinostat",
+      "Panobinostat"
+    ],
+    "related_groups": [
+      "oxime",
+      "amidoxime",
+      "carbamate",
+      "boronic-acid"
+    ],
+    "mnemonic": "Hydroxamic acid = an amide wearing an OH 'hat' on N; the C=O and N-OH grab zinc with two hands.",
     "needs_review": true
   },
   {
@@ -195,6 +363,40 @@
     "needs_review": true
   },
   {
+    "id": "nitrile",
+    "name": "Nitrile",
+    "synonyms": [
+      "cyano group",
+      "carbonitrile"
+    ],
+    "class": "nitrogen functional group",
+    "smiles": "*C#N",
+    "canonical_smiles": "*C#N",
+    "smarts": "[#6]C#N",
+    "pronunciation": "NY-trile",
+    "what_it_is": "R-C#N: a carbon triple-bonded to nitrogen, linear (sp carbon) with the nitrogen lone pair pointing along the molecular axis.",
+    "disambiguation": "Attached through carbon (R-C#N). An ISONITRILE/isocyanide is R-N#C (attached through N, foul-smelling, different chemistry). Do not confuse the NAME with NITRO (R-NO2, nitrogen bonded to two oxygens) - an unrelated group. Also distinct from cyanate (O-C#N). The nitrile N is a weak H-bond acceptor and essentially non-basic.",
+    "med_chem_notes": "Compact, strongly polar, and a weak H-bond acceptor - useful in small polar pockets and as a carbonyl or halide bioisostere. The electrophilic nitrile carbon can act as a reversible covalent warhead trapping an active-site Ser or Cys (DPP-4 inhibitors vildagliptin and saxagliptin; cathepsin inhibitors). Generally metabolically stable, though some nitriles can liberate cyanide on alpha-oxidation, so it is worth checking.",
+    "example": {
+      "name": "Citalopram",
+      "smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",
+      "canonical_smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21"
+    },
+    "example_drugs": [
+      "Citalopram",
+      "Vildagliptin",
+      "Letrozole"
+    ],
+    "related_groups": [
+      "amidine",
+      "amidoxime",
+      "tetrazole",
+      "boronic-acid"
+    ],
+    "mnemonic": "Nitrile = C#N (cyano); don't confuse the name with nitro (N-O2). The triple bond is the 'I' line standing in nitrILE.",
+    "needs_review": true
+  },
+  {
     "id": "oxadiazole-1-2-4",
     "name": "1,2,4-Oxadiazole",
     "synonyms": [
@@ -289,6 +491,39 @@
     "needs_review": true
   },
   {
+    "id": "oxime",
+    "name": "Oxime",
+    "synonyms": [
+      "hydroxyimine",
+      "N-hydroxy imine"
+    ],
+    "class": "nitrogen functional group",
+    "smiles": "*C(*)=NO",
+    "canonical_smiles": "*C(*)=NO",
+    "smarts": "[#6]=[NX2][OX2]",
+    "pronunciation": "OX-eem",
+    "what_it_is": "R2C=N-OH: the condensation product of an aldehyde or ketone with hydroxylamine - a C=N double bond bearing an -OH on nitrogen, with E/Z isomerism.",
+    "disambiguation": "An imine/Schiff base is C=N-R with no N-OH. Unlike a HYDROXAMIC acid, an oxime has NO carbonyl (it is C=N, not a C=O next to an N-OH). An amidoxime adds a second N on the carbon (N-C(=N-OH)). O-alkylation gives an oxime ether, the form most drugs carry. Weakly acidic O-H (pKa ~11-12) and a weakly basic N.",
+    "med_chem_notes": "Metabolically labile - hydrolyzes back to the parent carbonyl, so it can serve as a carbonyl prodrug or be a metabolic soft spot. In marketed drugs the oxime is usually O-alkylated as the more stable oxime ether (fluvoxamine, the methoxyimino group of cefuroxime). E/Z isomerism complicates characterization. Weak H-bond donor and acceptor; O-H pKa ~11-12.",
+    "example": {
+      "name": "Fluvoxamine",
+      "smiles": "COCCCC/C(=N\\OCCN)c1ccc(C(F)(F)F)cc1",
+      "canonical_smiles": "COCCCC/C(=N\\OCCN)c1ccc(C(F)(F)F)cc1"
+    },
+    "example_drugs": [
+      "Fluvoxamine",
+      "Cefuroxime"
+    ],
+    "related_groups": [
+      "amidoxime",
+      "hydroxamic-acid",
+      "nitrile",
+      "enamine"
+    ],
+    "mnemonic": "Oxime = carbonyl + hydroxylamine -> C=N-OH; the O sits on the nitrogen, and there is no carbonyl (a carbonyl there would make it a hydroxamic acid).",
+    "needs_review": true
+  },
+  {
     "id": "pyrazole",
     "name": "Pyrazole",
     "synonyms": [
@@ -351,6 +586,39 @@
       "imidazole"
     ],
     "mnemonic": "Pyrrole's N shares its lone pair with the ring: it has an N-H but is not basic, and the ring is electron-rich.",
+    "needs_review": true
+  },
+  {
+    "id": "sulfamate",
+    "name": "Sulfamate",
+    "synonyms": [
+      "sulfamic ester",
+      "O-sulfamoyl"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*OS(=O)(=O)N(*)*",
+    "canonical_smiles": "*OS(=O)(=O)N(*)*",
+    "smarts": "[OX2][SX4](=O)(=O)[NX3]",
+    "pronunciation": "SUL-fuh-mate",
+    "what_it_is": "An ester of sulfamic acid: R-O-SO2-NR2; a sulfonyl flanked by an oxygen on one side and a nitrogen on the other.",
+    "disambiguation": "Identify the two atoms bonded to the SO2: a sulfamate is O/N, a SULFONAMIDE is C/N (R-SO2-NR2), a sulfamide is N/N, and a sulfate ester is O/O. So a sulfamate is a sulfate monoester with one -O- replaced by -N<. The N-H is an H-bond donor; the aryl O-S bond is cleavable.",
+    "med_chem_notes": "Aryl sulfamates irreversibly inactivate steroid sulfatase (e.g. irosustat); the sulfamoyl group also engages the carbonic-anhydrase zinc (topiramate is a sulfamate anticonvulsant with CA activity). Watch aryl-sulfamate hydrolytic/metabolic lability. H-bond donor (N-H) and acceptor (S=O).",
+    "example": {
+      "name": "Topiramate",
+      "smiles": "CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1",
+      "canonical_smiles": "CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1"
+    },
+    "example_drugs": [
+      "Topiramate",
+      "Irosustat"
+    ],
+    "related_groups": [
+      "sulfonamide",
+      "sulfone",
+      "sulfoximine",
+      "carbamate"
+    ],
+    "mnemonic": "Sulfamate flanks the SO2 with O on one side and N on the other (O-SO2-N) - a sulfate ester that swapped one O for N.",
     "needs_review": true
   },
   {
@@ -454,6 +722,31 @@
     "needs_review": true
   },
   {
+    "id": "sulfoximine",
+    "name": "Sulfoximine",
+    "synonyms": [
+      "sulfoximide"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*S(=O)(=N*)*",
+    "canonical_smiles": "*N=S(*)(*)=O",
+    "smarts": "[#6][SX4](=O)(=[NX2])[#6]",
+    "pronunciation": "sul-FOX-ih-meen",
+    "what_it_is": "A tetrahedral S(VI) centre bearing one S=O and one S=NR, plus two carbon substituents; the mono-aza analog of a sulfone.",
+    "disambiguation": "Replace one =O of a SULFONE (R-S(=O)2-R) with =NR and you get a sulfoximine. Different from a SULFONAMIDE, where the nitrogen is single-bonded and the sulfur keeps both =O (C-SO2-N). The sulfur is stereogenic (chiral), unlike the sulfone. The N-H is only weakly basic and can be acylated or alkylated.",
+    "med_chem_notes": "Polar, metabolically robust and solubilizing; the S=O is an H-bond acceptor and the N-H a weak donor. Used as a sulfone or sulfonamide replacement that adds a growth vector off nitrogen and often improves solubility. The sulfur is a stereocentre, so single enantiomers matter. Still rare in marketed drugs - mostly clinical-stage compounds.",
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "sulfone",
+      "sulfonamide",
+      "sulfamate",
+      "acyl-sulfonamide"
+    ],
+    "mnemonic": "Sulfoximine = sulfone with one O turned into an imine (=NH); that swap makes the S chiral.",
+    "needs_review": true
+  },
+  {
     "id": "tetrazole",
     "name": "Tetrazole",
     "synonyms": [
@@ -548,6 +841,39 @@
       "imidazole"
     ],
     "mnemonic": "THIO (sulfur) azole; oxazole with S in place of O — hetero atoms 1,3.",
+    "needs_review": true
+  },
+  {
+    "id": "thiophene",
+    "name": "Thiophene",
+    "synonyms": [
+      "thiofuran",
+      "thiacyclopentadiene"
+    ],
+    "class": "5-membered heteroaromatic",
+    "smiles": "c1ccsc1",
+    "canonical_smiles": "c1ccsc1",
+    "smarts": "c1ccsc1",
+    "pronunciation": "THY-oh-feen",
+    "what_it_is": "Aromatic five-membered ring with one sulfur donating a lone pair to the aromatic sextet; the most benzene-like of the single-heteroatom five-membered aromatics.",
+    "disambiguation": "Sulfur analog of furan (O) and pyrrole (N-H). It is the MOST aromatic of the three (the diffuse S lone pair overlaps well), so it resists Diels-Alder and behaves much like benzene. A classic phenyl bioisostere. Adding a ring N at the 3-position gives thiazole; the fully saturated ring is thiolane (tetrahydrothiophene).",
+    "med_chem_notes": "Electron-rich aromatic and a widely used benzene/phenyl bioisostere that tunes lipophilicity and geometry. Liability: CYP S-oxidation and ring epoxidation can give reactive metabolites implicated in idiosyncratic toxicity, so it is a structural alert despite being very common in marketed drugs.",
+    "example": {
+      "name": "Duloxetine",
+      "smiles": "CNCC[C@H](Oc1cccc2ccccc12)c1cccs1",
+      "canonical_smiles": "CNCC[C@H](Oc1cccc2ccccc12)c1cccs1"
+    },
+    "example_drugs": [
+      "Duloxetine",
+      "Clopidogrel",
+      "Olanzapine"
+    ],
+    "related_groups": [
+      "furan",
+      "pyrrole",
+      "thiazole"
+    ],
+    "mnemonic": "THIO = sulfur; thiophene is sulfur's benzene twin - the most aromatic of the furan/pyrrole/thiophene set.",
     "needs_review": true
   },
   {

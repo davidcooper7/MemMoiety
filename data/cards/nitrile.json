@@ -1,0 +1,34 @@
+{
+  "id": "nitrile",
+  "name": "Nitrile",
+  "synonyms": [
+    "cyano group",
+    "carbonitrile"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C#N",
+  "canonical_smiles": "*C#N",
+  "smarts": "[#6]C#N",
+  "pronunciation": "NY-trile",
+  "what_it_is": "R-C#N: a carbon triple-bonded to nitrogen, linear (sp carbon) with the nitrogen lone pair pointing along the molecular axis.",
+  "disambiguation": "Attached through carbon (R-C#N). An ISONITRILE/isocyanide is R-N#C (attached through N, foul-smelling, different chemistry). Do not confuse the NAME with NITRO (R-NO2, nitrogen bonded to two oxygens) - an unrelated group. Also distinct from cyanate (O-C#N). The nitrile N is a weak H-bond acceptor and essentially non-basic.",
+  "med_chem_notes": "Compact, strongly polar, and a weak H-bond acceptor - useful in small polar pockets and as a carbonyl or halide bioisostere. The electrophilic nitrile carbon can act as a reversible covalent warhead trapping an active-site Ser or Cys (DPP-4 inhibitors vildagliptin and saxagliptin; cathepsin inhibitors). Generally metabolically stable, though some nitriles can liberate cyanide on alpha-oxidation, so it is worth checking.",
+  "example": {
+    "name": "Citalopram",
+    "smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",
+    "canonical_smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21"
+  },
+  "example_drugs": [
+    "Citalopram",
+    "Vildagliptin",
+    "Letrozole"
+  ],
+  "related_groups": [
+    "amidine",
+    "amidoxime",
+    "tetrazole",
+    "boronic-acid"
+  ],
+  "mnemonic": "Nitrile = C#N (cyano); don't confuse the name with nitro (N-O2). The triple bond is the 'I' line standing in nitrILE.",
+  "needs_review": true
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sulfoximine",
+  "name": "Sulfoximine",
+  "synonyms": [
+    "sulfoximide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=N*)*",
+  "canonical_smiles": "*N=S(*)(*)=O",
+  "smarts": "[#6][SX4](=O)(=[NX2])[#6]",
+  "pronunciation": "sul-FOX-ih-meen",
+  "what_it_is": "A tetrahedral S(VI) centre bearing one S=O and one S=NR, plus two carbon substituents; the mono-aza analog of a sulfone.",
+  "disambiguation": "Replace one =O of a SULFONE (R-S(=O)2-R) with =NR and you get a sulfoximine. Different from a SULFONAMIDE, where the nitrogen is single-bonded and the sulfur keeps both =O (C-SO2-N). The sulfur is stereogenic (chiral), unlike the sulfone. The N-H is only weakly basic and can be acylated or alkylated.",
+  "med_chem_notes": "Polar, metabolically robust and solubilizing; the S=O is an H-bond acceptor and the N-H a weak donor. Used as a sulfone or sulfonamide replacement that adds a growth vector off nitrogen and often improves solubility. The sulfur is a stereocentre, so single enantiomers matter. Still rare in marketed drugs - mostly clinical-stage compounds.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "sulfone",
+    "sulfonamide",
+    "sulfamate",
+    "acyl-sulfonamide"
+  ],
+  "mnemonic": "Sulfoximine = sulfone with one O turned into an imine (=NH); that swap makes the S chiral.",
+  "needs_review": true
+}

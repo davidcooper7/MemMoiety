@@ -1,0 +1,33 @@
+{
+  "id": "sulfamate",
+  "name": "Sulfamate",
+  "synonyms": [
+    "sulfamic ester",
+    "O-sulfamoyl"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*OS(=O)(=O)N(*)*",
+  "canonical_smiles": "*OS(=O)(=O)N(*)*",
+  "smarts": "[OX2][SX4](=O)(=O)[NX3]",
+  "pronunciation": "SUL-fuh-mate",
+  "what_it_is": "An ester of sulfamic acid: R-O-SO2-NR2; a sulfonyl flanked by an oxygen on one side and a nitrogen on the other.",
+  "disambiguation": "Identify the two atoms bonded to the SO2: a sulfamate is O/N, a SULFONAMIDE is C/N (R-SO2-NR2), a sulfamide is N/N, and a sulfate ester is O/O. So a sulfamate is a sulfate monoester with one -O- replaced by -N<. The N-H is an H-bond donor; the aryl O-S bond is cleavable.",
+  "med_chem_notes": "Aryl sulfamates irreversibly inactivate steroid sulfatase (e.g. irosustat); the sulfamoyl group also engages the carbonic-anhydrase zinc (topiramate is a sulfamate anticonvulsant with CA activity). Watch aryl-sulfamate hydrolytic/metabolic lability. H-bond donor (N-H) and acceptor (S=O).",
+  "example": {
+    "name": "Topiramate",
+    "smiles": "CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1",
+    "canonical_smiles": "CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1"
+  },
+  "example_drugs": [
+    "Topiramate",
+    "Irosustat"
+  ],
+  "related_groups": [
+    "sulfonamide",
+    "sulfone",
+    "sulfoximine",
+    "carbamate"
+  ],
+  "mnemonic": "Sulfamate flanks the SO2 with O on one side and N on the other (O-SO2-N) - a sulfate ester that swapped one O for N.",
+  "needs_review": true
+}

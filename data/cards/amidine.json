@@ -1,0 +1,34 @@
+{
+  "id": "amidine",
+  "name": "Amidine",
+  "synonyms": [
+    "carboxamidine",
+    "carbamimidoyl"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C(=N*)N(*)*",
+  "canonical_smiles": "*N=C(*)N(*)*",
+  "smarts": "[#6][CX3](=[NX2])[NX3]",
+  "pronunciation": "AM-ih-deen",
+  "what_it_is": "R-C(=NH)-NR2: one carbon carrying a doubly-bonded imine nitrogen and a singly-bonded amino nitrogen; the nitrogen analog of an ester/amide carbonyl.",
+  "disambiguation": "Count the heteroatoms on the central carbon: an amidine has TWO N (plus one C/R); a guanidine has THREE N; an amide has ONE N and a =O. If the imine N carries an -OH it is an amidoxime, not an amidine. Strongly basic but less so than guanidine: amidine pKaH ~11-12 vs guanidine pKaH ~13.6, both giving resonance-stabilized cations.",
+  "med_chem_notes": "Strongly basic (pKaH ~11-12), so protonated and cationic at physiological pH - excellent for salt bridges to Asp/Glu and as an arginine-side-chain mimic (e.g. pentamidine; thrombin / factor-Xa P1 groups). The permanent charge hurts passive permeability, which is why amidines are often dosed as amidoxime (N-hydroxy) prodrugs. H-bond donor and acceptor.",
+  "example": {
+    "name": "Pentamidine",
+    "smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1",
+    "canonical_smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1"
+  },
+  "example_drugs": [
+    "Pentamidine",
+    "Dabigatran",
+    "Xylometazoline"
+  ],
+  "related_groups": [
+    "guanidine",
+    "amidoxime",
+    "nitrile",
+    "urea"
+  ],
+  "mnemonic": "Amidine = amide with the carbonyl O swapped for =NH; two N's on the carbon (three N's would be guanidine).",
+  "needs_review": true
+}

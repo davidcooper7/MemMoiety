@@ -1,0 +1,33 @@
+{
+  "id": "acyl-sulfonamide",
+  "name": "Acyl sulfonamide",
+  "synonyms": [
+    "N-acylsulfonamide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*C(=O)NS(=O)(=O)*",
+  "canonical_smiles": "*C(=O)NS(*)(=O)=O",
+  "smarts": "[CX3](=O)[NX3][SX4](=O)=O",
+  "pronunciation": "AY-sil sul-FON-uh-mide",
+  "what_it_is": "A sulfonamide whose nitrogen is acylated: R-C(=O)-NH-SO2-R'; the single N-H is flanked by a carbonyl on one side and a sulfonyl on the other.",
+  "disambiguation": "Unlike a plain primary sulfonamide (R-SO2-NH2, pKa ~10), the flanking C=O makes the N-H markedly acidic: acyl-sulfonamide pKa ~3.5-5, close to a carboxylic acid (~4.5). That acidity is the whole point - it is a COOH bioisostere. Distinguish from a sulfonylurea (N-C(=O)-N-SO2) and from a simple amide (C(=O)-N, no sulfonyl).",
+  "med_chem_notes": "Workhorse carboxylic-acid bioisostere: ionized at physiological pH (pKa ~3.5-5), so it keeps the anionic charge of a COOH while adding surface area and tunable lipophilicity. Acts as an H-bond donor plus several acceptors. Can still carry acid-like liabilities (low passive permeability when charged, acyl glucuronidation).",
+  "example": {
+    "name": "Zafirlukast",
+    "smiles": "COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12",
+    "canonical_smiles": "COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12"
+  },
+  "example_drugs": [
+    "Zafirlukast",
+    "Venetoclax",
+    "Glecaprevir"
+  ],
+  "related_groups": [
+    "sulfonamide",
+    "tetrazole",
+    "hydroxamic-acid",
+    "sulfone"
+  ],
+  "mnemonic": "Acyl sulfonamide = a carbonyl and a sulfonyl squeezing one N-H to a carboxylic-acid-like pKa, in a flat, fatty package.",
+  "needs_review": true
+}

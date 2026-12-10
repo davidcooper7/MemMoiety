@@ -1,0 +1,33 @@
+{
+  "id": "oxime",
+  "name": "Oxime",
+  "synonyms": [
+    "hydroxyimine",
+    "N-hydroxy imine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C(*)=NO",
+  "canonical_smiles": "*C(*)=NO",
+  "smarts": "[#6]=[NX2][OX2]",
+  "pronunciation": "OX-eem",
+  "what_it_is": "R2C=N-OH: the condensation product of an aldehyde or ketone with hydroxylamine - a C=N double bond bearing an -OH on nitrogen, with E/Z isomerism.",
+  "disambiguation": "An imine/Schiff base is C=N-R with no N-OH. Unlike a HYDROXAMIC acid, an oxime has NO carbonyl (it is C=N, not a C=O next to an N-OH). An amidoxime adds a second N on the carbon (N-C(=N-OH)). O-alkylation gives an oxime ether, the form most drugs carry. Weakly acidic O-H (pKa ~11-12) and a weakly basic N.",
+  "med_chem_notes": "Metabolically labile - hydrolyzes back to the parent carbonyl, so it can serve as a carbonyl prodrug or be a metabolic soft spot. In marketed drugs the oxime is usually O-alkylated as the more stable oxime ether (fluvoxamine, the methoxyimino group of cefuroxime). E/Z isomerism complicates characterization. Weak H-bond donor and acceptor; O-H pKa ~11-12.",
+  "example": {
+    "name": "Fluvoxamine",
+    "smiles": "COCCCC/C(=N\\OCCN)c1ccc(C(F)(F)F)cc1",
+    "canonical_smiles": "COCCCC/C(=N\\OCCN)c1ccc(C(F)(F)F)cc1"
+  },
+  "example_drugs": [
+    "Fluvoxamine",
+    "Cefuroxime"
+  ],
+  "related_groups": [
+    "amidoxime",
+    "hydroxamic-acid",
+    "nitrile",
+    "enamine"
+  ],
+  "mnemonic": "Oxime = carbonyl + hydroxylamine -> C=N-OH; the O sits on the nitrogen, and there is no carbonyl (a carbonyl there would make it a hydroxamic acid).",
+  "needs_review": true
+}

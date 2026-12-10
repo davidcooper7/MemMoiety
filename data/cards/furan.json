@@ -1,0 +1,33 @@
+{
+  "id": "furan",
+  "name": "Furan",
+  "synonyms": [
+    "oxole",
+    "1-oxacyclopenta-2,4-diene"
+  ],
+  "class": "5-membered heteroaromatic",
+  "smiles": "c1ccoc1",
+  "canonical_smiles": "c1ccoc1",
+  "smarts": "c1ccoc1",
+  "pronunciation": "FYOOR-an",
+  "what_it_is": "Aromatic five-membered ring with one oxygen that donates a lone pair into the aromatic sextet; the oxygen's second lone pair sits in an in-plane sp2 orbital.",
+  "disambiguation": "Oxygen analog of pyrrole (N-H) and thiophene (S). Aromaticity runs thiophene > pyrrole > furan, so furan is the LEAST aromatic and most diene-like of the trio (readily undergoes Diels-Alder). It is electron-rich (pi-excessive) relative to benzene, yet a poor H-bond acceptor because the donating O lone pair is tied up in the ring. Do not confuse with tetrahydrofuran (saturated, non-aromatic).",
+  "med_chem_notes": "pi-excessive (electron-rich) aromatic and only a weak H-bond acceptor. Recognized structural alert: CYP epoxidation can open the ring to reactive species that bind protein covalently, linked to hepatotoxicity. Common in older drugs; usually substituted or replaced in modern design.",
+  "example": {
+    "name": "Furosemide",
+    "smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl",
+    "canonical_smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl"
+  },
+  "example_drugs": [
+    "Furosemide",
+    "Ranitidine",
+    "Nitrofurantoin"
+  ],
+  "related_groups": [
+    "thiophene",
+    "pyrrole",
+    "furazan"
+  ],
+  "mnemonic": "Fur-an holds the Oxygen (ox-); the O hoards its lone pair, so furan is the least aromatic of the five-membered trio.",
+  "needs_review": true
+}

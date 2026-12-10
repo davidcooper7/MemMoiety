@@ -1,0 +1,34 @@
+{
+  "id": "boronic-acid",
+  "name": "Boronic acid",
+  "synonyms": [
+    "dihydroxyboryl",
+    "arylboronic acid",
+    "alkylboronic acid"
+  ],
+  "class": "boron functional group",
+  "smiles": "*B(O)O",
+  "canonical_smiles": "*B(O)O",
+  "smarts": "[#6]B(O)O",
+  "pronunciation": "boh-RON-ik AS-id",
+  "what_it_is": "R-B(OH)2: a trivalent, sp2 boron bearing two hydroxyls, with an empty p-orbital that makes the boron a Lewis acid.",
+  "disambiguation": "The free acid B(OH)2 versus a boronic ESTER/boronate (B(OR)2, e.g. the pinacol boronate used in Suzuki coupling). Boron, not carbon, is the central atom - contrast a carboxylic acid, where C is central, and a phosphonate, where P is. On binding a nucleophile the sp2 boron becomes a tetrahedral, anionic sp3 boronate; phenylboronic acid pKa ~8.8 for that ionization (alkylboronic acids are typically higher).",
+  "med_chem_notes": "Reversible covalent warhead: the empty p-orbital traps catalytic Ser/Thr hydroxyls and active-site nucleophiles (proteasome inhibitors bortezomib and ixazomib; beta-lactamase inhibitor vaborbactam) and forms reversible esters with 1,2-diols. phenylboronic acid pKa ~8.8 (alkyl differs). Can be oxidized to the phenol; H-bond donor via OH.",
+  "example": {
+    "name": "Bortezomib",
+    "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
+    "canonical_smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O"
+  },
+  "example_drugs": [
+    "Bortezomib",
+    "Ixazomib",
+    "Vaborbactam"
+  ],
+  "related_groups": [
+    "nitrile",
+    "hydroxamic-acid",
+    "phosphonate"
+  ],
+  "mnemonic": "Boron's empty seat (vacant p-orbital) craves electrons, so a boronic acid is a reversible covalent trap that flips sp2 to sp3 boronate on binding.",
+  "needs_review": true
+}
