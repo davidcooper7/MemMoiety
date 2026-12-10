@@ -1,0 +1,34 @@
+{
+  "id": "sulfonamide",
+  "name": "Sulfonamide",
+  "synonyms": [
+    "sulphonamide",
+    "sulfamoyl (as a substituent)"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)N(*)*",
+  "canonical_smiles": "*N(*)S(*)(=O)=O",
+  "smarts": "S(=O)(=O)N",
+  "pronunciation": "sul-FON-uh-mide",
+  "what_it_is": "A sulfonyl group (S bearing two S=O bonds) bonded to a nitrogen: R-SO2-NR'R''.",
+  "disambiguation": "Two S=O bonds + N = sulfonamide. Two S=O bonds + C on both sides = sulfone. One S=O = sulfoxide. SO2 bonded to O (not N) = sulfonate ester.",
+  "med_chem_notes": "Tetrahedral SO2 is a strong H-bond acceptor; the N-H is a donor and mildly acidic. A primary sulfonamide (-SO2NH2) is a zinc-binding warhead for carbonic anhydrase. Source of the 'sulfa' cross-reactivity class.",
+  "example": {
+    "name": "Celecoxib",
+    "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
+    "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+  },
+  "example_drugs": [
+    "Celecoxib",
+    "Furosemide",
+    "Hydrochlorothiazide"
+  ],
+  "related_groups": [
+    "sulfone",
+    "sulfoxide",
+    "acyl-sulfonamide",
+    "sulfamate"
+  ],
+  "mnemonic": "SULFONYL (SO2) + AMIDE nitrogen = sulfonamide. 'Two oxygens on sulfur, nitrogen on the end.'",
+  "needs_review": true
+}

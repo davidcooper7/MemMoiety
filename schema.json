@@ -1,0 +1,43 @@
+{
+  "_comment": "Field contract for a MemMoiety flashcard. One card = one data/cards/<id>.json file. Each card carries TWO structures: a GENERIC depiction of the functional group (with R-group attachment points, drawn with '*' dummy atoms), and a SPECIFIC real example molecule (ideally a marketed drug) in which the group is highlighted. The scheduled task fills every field except the canonical_smiles fields (RDKit fills them) and keeps needs_review=true until a human merges the card.",
+  "fields": {
+    "id": "slug, lowercase, hyphenated; matches the filename and the rendered SVG names",
+    "name": "canonical display name",
+    "synonyms": "array of other accepted names",
+    "class": "grouping, e.g. '5-membered heteroaromatic (azole)', 'sulfur functional group'",
+    "smiles": "GENERIC group depiction. Use '*' dummy atoms for R-group attachment points on acyclic groups (e.g. '*S(=O)(=O)N(*)*'); a bare ring for heteroaromatics (the ring itself is the generic form). The renderer labels dummy atoms R1, R2, ...",
+    "canonical_smiles": "null in the source card; RDKit fills it during validate_render.py",
+    "smarts": "substructure pattern used to find and highlight the group inside the example molecule (e.g. 'S(=O)(=O)N', 'c1ccno1')",
+    "pronunciation": "rough phonetic guide, e.g. 'eye-SOX-uh-zole'",
+    "what_it_is": "one-line description of the structure",
+    "disambiguation": "how to tell it apart from its closest look-alikes (the whole point of the deck)",
+    "med_chem_notes": "1-2 notes a med chemist cares about: metabolic liability, pKa, bioisostere role, H-bonding, tox flag",
+    "example": {
+      "name": "the specific molecule shown in the second panel; should be one of example_drugs",
+      "smiles": "SMILES of that real molecule (the group within it is highlighted via `smarts`)",
+      "canonical_smiles": "null in the source card; RDKit fills it"
+    },
+    "example_drugs": "2-3 MARKETED drugs that actually contain the group. Never invent. Fewer is better than wrong.",
+    "related_groups": "array of ids of groups worth reviewing alongside this one",
+    "mnemonic": "a memory hook for the name/regiochemistry",
+    "needs_review": "true until a human has checked and merged the card"
+  },
+  "example_card": {
+    "id": "isoxazole",
+    "name": "Isoxazole",
+    "synonyms": ["1,2-oxazole"],
+    "class": "5-membered heteroaromatic (azole)",
+    "smiles": "c1ccno1",
+    "canonical_smiles": null,
+    "smarts": "c1ccno1",
+    "pronunciation": "eye-SOX-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with an oxygen and a nitrogen adjacent to each other (1,2).",
+    "disambiguation": "O and N ADJACENT = isoxazole. O and N separated by one carbon (1,3) = oxazole.",
+    "med_chem_notes": "The weak N-O bond is a known metabolic soft spot (reductive ring cleavage). Weakly basic.",
+    "example": {"name": "Leflunomide", "smiles": "CC1=C(C=NO1)C(=O)Nc1ccc(cc1)C(F)(F)F", "canonical_smiles": null},
+    "example_drugs": ["Leflunomide", "Valdecoxib", "Sulfamethoxazole"],
+    "related_groups": ["oxazole", "isothiazole", "pyrazole"],
+    "mnemonic": "ISO = the O and N are together (iso = 'same place', sitting at 1,2).",
+    "needs_review": true
+  }
+}

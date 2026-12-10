@@ -1,0 +1,163 @@
+[
+  {
+    "id": "isoxazole",
+    "name": "Isoxazole",
+    "synonyms": [
+      "1,2-oxazole"
+    ],
+    "class": "5-membered heteroaromatic (azole)",
+    "smiles": "c1ccno1",
+    "canonical_smiles": "c1cnoc1",
+    "smarts": "c1ccno1",
+    "pronunciation": "eye-SOX-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with an oxygen and a nitrogen directly bonded to each other (1,2).",
+    "disambiguation": "O and N ADJACENT = isoxazole. O and N separated by one carbon (1,3) = oxazole. Swap the O for S and you get isothiazole.",
+    "med_chem_notes": "The weak N-O bond is a recognized metabolic soft spot (reductive ring cleavage). Weakly basic; the ring N is a poor H-bond acceptor.",
+    "example": {
+      "name": "Leflunomide",
+      "smiles": "CC1=C(C=NO1)C(=O)Nc1ccc(cc1)C(F)(F)F",
+      "canonical_smiles": "Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1"
+    },
+    "example_drugs": [
+      "Leflunomide",
+      "Valdecoxib",
+      "Sulfamethoxazole"
+    ],
+    "related_groups": [
+      "oxazole",
+      "isothiazole",
+      "pyrazole"
+    ],
+    "mnemonic": "ISO = the O and N are together (iso = 'same place', sitting at 1,2).",
+    "needs_review": true
+  },
+  {
+    "id": "oxadiazole-1-2-4",
+    "name": "1,2,4-Oxadiazole",
+    "synonyms": [
+      "1,2,4-oxadiazole",
+      "azoxime"
+    ],
+    "class": "5-membered heteroaromatic (azole)",
+    "smiles": "o1ncnc1",
+    "canonical_smiles": "c1ncon1",
+    "smarts": "o1ncnc1",
+    "pronunciation": "ox-uh-DYE-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with one oxygen and two nitrogens at positions 1, 2 and 4 (ring sequence O-N-C-N-C).",
+    "disambiguation": "1,2,4 has the O next to one N, with the second N across the ring (O-N-C-N-C). 1,3,4-oxadiazole puts the O between the two carbons with the N-N together (O-C-N-N-C). 1,2,5 (furazan) has the two N's flanking the O.",
+    "med_chem_notes": "Widely used as a hydrolytically stable bioisostere for esters and amides. Mildly electron-poor; contributes little basicity.",
+    "example": {
+      "name": "Ataluren",
+      "smiles": "O=C(O)c1cccc(c1)-c1noc(-c2ccccc2F)n1",
+      "canonical_smiles": "O=C(O)c1cccc(-c2noc(-c3ccccc3F)n2)c1"
+    },
+    "example_drugs": [
+      "Ataluren",
+      "Oxolamine"
+    ],
+    "related_groups": [
+      "oxadiazole-1-3-4",
+      "furazan",
+      "isoxazole"
+    ],
+    "mnemonic": "Read the ring O-N-_-N-_: oxygen, then nitrogen, skip, nitrogen = positions 1, 2, 4.",
+    "needs_review": true
+  },
+  {
+    "id": "oxazole",
+    "name": "Oxazole",
+    "synonyms": [
+      "1,3-oxazole"
+    ],
+    "class": "5-membered heteroaromatic (azole)",
+    "smiles": "c1ocnc1",
+    "canonical_smiles": "c1cocn1",
+    "smarts": "c1ocnc1",
+    "pronunciation": "OX-uh-zole",
+    "what_it_is": "Aromatic 5-membered ring with an oxygen and a nitrogen separated by one carbon (1,3).",
+    "disambiguation": "O and N separated by a carbon (1,3) = oxazole. O and N adjacent (1,2) = isoxazole. The N (not the O) is the basic/H-bond-accepting atom.",
+    "med_chem_notes": "Bare oxazole is relatively uncommon in marketed drugs; the fused benzoxazole shows up far more often. The ring N is a modest H-bond acceptor.",
+    "example": {
+      "name": "Oxaprozin",
+      "smiles": "O=C(O)CCc1oc(-c2ccccc2)c(-c2ccccc2)n1",
+      "canonical_smiles": "O=C(O)CCc1nc(-c2ccccc2)c(-c2ccccc2)o1"
+    },
+    "example_drugs": [
+      "Oxaprozin",
+      "Mubritinib"
+    ],
+    "related_groups": [
+      "isoxazole",
+      "thiazole",
+      "imidazole"
+    ],
+    "mnemonic": "No 'iso' prefix = the hetero atoms are NOT together; the lone carbon sits between O and N.",
+    "needs_review": true
+  },
+  {
+    "id": "sulfonamide",
+    "name": "Sulfonamide",
+    "synonyms": [
+      "sulphonamide",
+      "sulfamoyl (as a substituent)"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*S(=O)(=O)N(*)*",
+    "canonical_smiles": "*N(*)S(*)(=O)=O",
+    "smarts": "S(=O)(=O)N",
+    "pronunciation": "sul-FON-uh-mide",
+    "what_it_is": "A sulfonyl group (S bearing two S=O bonds) bonded to a nitrogen: R-SO2-NR'R''.",
+    "disambiguation": "Two S=O bonds + N = sulfonamide. Two S=O bonds + C on both sides = sulfone. One S=O = sulfoxide. SO2 bonded to O (not N) = sulfonate ester.",
+    "med_chem_notes": "Tetrahedral SO2 is a strong H-bond acceptor; the N-H is a donor and mildly acidic. A primary sulfonamide (-SO2NH2) is a zinc-binding warhead for carbonic anhydrase. Source of the 'sulfa' cross-reactivity class.",
+    "example": {
+      "name": "Celecoxib",
+      "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
+      "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+    },
+    "example_drugs": [
+      "Celecoxib",
+      "Furosemide",
+      "Hydrochlorothiazide"
+    ],
+    "related_groups": [
+      "sulfone",
+      "sulfoxide",
+      "acyl-sulfonamide",
+      "sulfamate"
+    ],
+    "mnemonic": "SULFONYL (SO2) + AMIDE nitrogen = sulfonamide. 'Two oxygens on sulfur, nitrogen on the end.'",
+    "needs_review": true
+  },
+  {
+    "id": "tetrazole",
+    "name": "Tetrazole",
+    "synonyms": [
+      "1H-tetrazole"
+    ],
+    "class": "5-membered heteroaromatic (azole)",
+    "smiles": "c1nnn[nH]1",
+    "canonical_smiles": "c1nnn[nH]1",
+    "smarts": "c1nnnn1",
+    "pronunciation": "TET-ruh-zole",
+    "what_it_is": "Aromatic 5-membered ring with one carbon and four nitrogens.",
+    "disambiguation": "Four N's + one C = tetrazole (the maximum-N azole short of pentazole). Three N's = triazole; two N's = imidazole/pyrazole.",
+    "med_chem_notes": "The classic carboxylic-acid bioisostere: the NH is acidic (pKa ~4.9, close to -COOH) but more lipophilic, planar, and far more metabolically robust. Anionic at physiological pH.",
+    "example": {
+      "name": "Losartan",
+      "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+      "canonical_smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1"
+    },
+    "example_drugs": [
+      "Losartan",
+      "Valsartan",
+      "Cilostazol"
+    ],
+    "related_groups": [
+      "triazole-1-2-4",
+      "triazole-1-2-3",
+      "imidazole"
+    ],
+    "mnemonic": "TETRA = four nitrogens. Think 'the acid that isn't an acid' — it mimics COOH.",
+    "needs_review": true
+  }
+]

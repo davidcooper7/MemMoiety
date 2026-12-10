@@ -1,0 +1,32 @@
+{
+  "id": "tetrazole",
+  "name": "Tetrazole",
+  "synonyms": [
+    "1H-tetrazole"
+  ],
+  "class": "5-membered heteroaromatic (azole)",
+  "smiles": "c1nnn[nH]1",
+  "canonical_smiles": "c1nnn[nH]1",
+  "smarts": "c1nnnn1",
+  "pronunciation": "TET-ruh-zole",
+  "what_it_is": "Aromatic 5-membered ring with one carbon and four nitrogens.",
+  "disambiguation": "Four N's + one C = tetrazole (the maximum-N azole short of pentazole). Three N's = triazole; two N's = imidazole/pyrazole.",
+  "med_chem_notes": "The classic carboxylic-acid bioisostere: the NH is acidic (pKa ~4.9, close to -COOH) but more lipophilic, planar, and far more metabolically robust. Anionic at physiological pH.",
+  "example": {
+    "name": "Losartan",
+    "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
+    "canonical_smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1"
+  },
+  "example_drugs": [
+    "Losartan",
+    "Valsartan",
+    "Cilostazol"
+  ],
+  "related_groups": [
+    "triazole-1-2-4",
+    "triazole-1-2-3",
+    "imidazole"
+  ],
+  "mnemonic": "TETRA = four nitrogens. Think 'the acid that isn't an acid' — it mimics COOH.",
+  "needs_review": true
+}
