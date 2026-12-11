@@ -31,5 +31,5 @@
     "sulfonamide"
   ],
   "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
-  "needs_review": true
+  "needs_review": false
 }

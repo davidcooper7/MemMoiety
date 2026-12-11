@@ -27,5 +27,5 @@
     "imidazole"
   ],
   "mnemonic": "No 'iso' prefix = the hetero atoms are NOT together; the lone carbon sits between O and N.",
-  "needs_review": true
+  "needs_review": false
 }

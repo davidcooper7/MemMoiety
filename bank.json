@@ -30,7 +30,7 @@
       "sulfone"
     ],
     "mnemonic": "Acyl sulfonamide = a carbonyl and a sulfonyl squeezing one N-H to a carboxylic-acid-like pKa, in a flat, fatty package.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "amidine",
@@ -64,7 +64,7 @@
       "urea"
     ],
     "mnemonic": "Amidine = amide with the carbonyl O swapped for =NH; two N's on the carbon (three N's would be guanidine).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "azetidine",
@@ -95,7 +95,7 @@
       "piperazine"
     ],
     "mnemonic": "aza = N: azetidine = N 4-ring, one up from aziridine.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "boronic-acid",
@@ -129,7 +129,7 @@
       "phosphonate"
     ],
     "mnemonic": "Boron's empty seat (vacant p-orbital) craves electrons, so a boronic acid is a reversible covalent trap that flips sp2 to sp3 boronate on binding.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "carbamate",
@@ -164,7 +164,7 @@
       "sulfonamide"
     ],
     "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "epoxide",
@@ -195,7 +195,7 @@
       "aziridine"
     ],
     "mnemonic": "Epoxide = strained O triangle that springs open; one carbon smaller than oxetane.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "furan",
@@ -228,7 +228,7 @@
       "furazan"
     ],
     "mnemonic": "Fur-an holds the Oxygen (ox-); the O hoards its lone pair, so furan is the least aromatic of the five-membered trio.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "furazan",
@@ -259,7 +259,7 @@
       "isoxazole"
     ],
     "mnemonic": "FurAZAn: oxygen in the middle with a nitrogen on each side (N-O-N), perfectly symmetric.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "guanidine",
@@ -292,7 +292,7 @@
       "amidoxime"
     ],
     "mnemonic": "Guanidine = the tip of arginine: three N's on one C, resonance-stabilized cation, super-basic.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "hydroxamic-acid",
@@ -326,7 +326,7 @@
       "boronic-acid"
     ],
     "mnemonic": "Hydroxamic acid = an amide wearing an OH 'hat' on N; the C=O and N-OH grab zinc with two hands.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "imidazole",
@@ -358,7 +358,7 @@
       "oxazole"
     ],
     "mnemonic": "Two N's at 1,3 = imidazole (histidine). Push them together and you get pyrazole.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "isothiazole",
@@ -390,7 +390,7 @@
       "pyrazole"
     ],
     "mnemonic": "ISO = S and N sitting together (1,2) — isoxazole with S for O.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "isoxazole",
@@ -422,7 +422,7 @@
       "pyrazole"
     ],
     "mnemonic": "ISO = the O and N are together (iso = 'same place', sitting at 1,2).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "lactam",
@@ -454,7 +454,7 @@
       "carbamate"
     ],
     "mnemonic": "lactAm = Amide (N) in a ring; lactOne = ester (O) in a ring.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "lactone",
@@ -485,7 +485,7 @@
       "carbamate"
     ],
     "mnemonic": "lactOne = Oxygen (ester) in a ring, vs lactam = amide in a ring.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "morpholine",
@@ -518,7 +518,7 @@
       "pyrazine"
     ],
     "mnemonic": "mOrpholine has the O (one O, one N); piperazine is the all-nitrogen cousin.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "nitrile",
@@ -552,7 +552,7 @@
       "boronic-acid"
     ],
     "mnemonic": "Nitrile = C#N (cyano); don't confuse the name with nitro (N-O2). The triple bond is the 'I' line standing in nitrILE.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "oxadiazole-1-2-4",
@@ -584,7 +584,7 @@
       "isoxazole"
     ],
     "mnemonic": "Read the ring O-N-_-N-_: oxygen, then nitrogen, skip, nitrogen = positions 1, 2, 4.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "oxadiazole-1-3-4",
@@ -615,7 +615,7 @@
       "furazan"
     ],
     "mnemonic": "N-N together = the 3,4 nitrogens; the O sits at 1, between the two carbons.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "oxazole",
@@ -646,7 +646,7 @@
       "imidazole"
     ],
     "mnemonic": "No 'iso' prefix = the hetero atoms are NOT together; the lone carbon sits between O and N.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "oxetane",
@@ -677,7 +677,7 @@
       "azetidine"
     ],
     "mnemonic": "Oxetane = Oxygen 4-ring; one bigger than epoxide and much calmer.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "oxime",
@@ -710,7 +710,7 @@
       "enamine"
     ],
     "mnemonic": "Oxime = carbonyl + hydroxylamine -> C=N-OH; the O sits on the nitrogen, and there is no carbonyl (a carbonyl there would make it a hydroxamic acid).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "piperazine",
@@ -743,7 +743,7 @@
       "azetidine"
     ],
     "mnemonic": "piperAzine = Amine twins (two N, 1,4); pyrAzine = the Aromatic version.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "pyrazine",
@@ -775,7 +775,7 @@
       "piperazine"
     ],
     "mnemonic": "pyrAzine vs piperAzine: both 1,4-diaza; pyrazine Aromatic, piperazine saturated.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "pyrazole",
@@ -807,7 +807,7 @@
       "isoxazole"
     ],
     "mnemonic": "PYRAzole: the two N's are a PAIR, side by side (1,2).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "pyridazine",
@@ -840,7 +840,7 @@
       "triazine-1-3-5"
     ],
     "mnemonic": "pyridAzine = Adjacent nitrogens (1,2).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "pyrimidine",
@@ -873,7 +873,7 @@
       "triazine-1-3-5"
     ],
     "mnemonic": "pyriMidine - M for meta (1,3) nitrogens; the DNA-base ring.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "pyrrole",
@@ -906,7 +906,7 @@
       "imidazole"
     ],
     "mnemonic": "Pyrrole's N shares its lone pair with the ring: it has an N-H but is not basic, and the ring is electron-rich.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "sulfamate",
@@ -939,7 +939,7 @@
       "carbamate"
     ],
     "mnemonic": "Sulfamate flanks the SO2 with O on one side and N on the other (O-SO2-N) - a sulfate ester that swapped one O for N.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "sulfonamide",
@@ -973,7 +973,7 @@
       "sulfamate"
     ],
     "mnemonic": "SULFONYL (SO2) + AMIDE nitrogen = sulfonamide. 'Two oxygens on sulfur, nitrogen on the end.'",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "sulfone",
@@ -1006,7 +1006,7 @@
       "sulfoximine"
     ],
     "mnemonic": "Sulf-ONE sounds like one, but it carries TWO oxygens (one more than the sulfoxide).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "sulfoxide",
@@ -1039,7 +1039,7 @@
       "sulfonamide"
     ],
     "mnemonic": "Sulfoxide = ONE oxide; the leftover lone pair makes S pyramidal and left/right-handed (chiral).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "sulfoximine",
@@ -1064,7 +1064,7 @@
       "acyl-sulfonamide"
     ],
     "mnemonic": "Sulfoximine = sulfone with one O turned into an imine (=NH); that swap makes the S chiral.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "tetrazole",
@@ -1096,7 +1096,7 @@
       "imidazole"
     ],
     "mnemonic": "TETRA = four nitrogens. Think 'the acid that isn't an acid' — it mimics COOH.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "thiadiazole-1-3-4",
@@ -1129,7 +1129,7 @@
       "tetrazole"
     ],
     "mnemonic": "1,3,4 = the two N's hold hands (adjacent at 3,4); the S sits alone across the ring at 1.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "thiazole",
@@ -1161,7 +1161,7 @@
       "imidazole"
     ],
     "mnemonic": "THIO (sulfur) azole; oxazole with S in place of O — hetero atoms 1,3.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "thiophene",
@@ -1194,7 +1194,7 @@
       "thiazole"
     ],
     "mnemonic": "THIO = sulfur; thiophene is sulfur's benzene twin - the most aromatic of the furan/pyrrole/thiophene set.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "triazole-1-2-3",
@@ -1228,7 +1228,7 @@
       "imidazole"
     ],
     "mnemonic": "1-2-3: just count the nitrogens lined up in a row.",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "triazole-1-2-4",
@@ -1261,7 +1261,7 @@
       "tetrazole"
     ],
     "mnemonic": "1,2,4 - two N's together, then the lone N wanders off to position 4 (the antifungal triazole).",
-    "needs_review": true
+    "needs_review": false
   },
   {
     "id": "urea",
@@ -1295,6 +1295,6 @@
       "thioamide"
     ],
     "mnemonic": "Urea = two N's hugging one C=O (a di-amide); swap the O for =NH and it becomes basic guanidine.",
-    "needs_review": true
+    "needs_review": false
   }
 ]

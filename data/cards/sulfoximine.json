@@ -21,5 +21,5 @@
     "acyl-sulfonamide"
   ],
   "mnemonic": "Sulfoximine = sulfone with one O turned into an imine (=NH); that swap makes the S chiral.",
-  "needs_review": true
+  "needs_review": false
 }

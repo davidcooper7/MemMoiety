@@ -28,5 +28,5 @@
     "isoxazole"
   ],
   "mnemonic": "Read the ring O-N-_-N-_: oxygen, then nitrogen, skip, nitrogen = positions 1, 2, 4.",
-  "needs_review": true
+  "needs_review": false
 }

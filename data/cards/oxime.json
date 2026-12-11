@@ -29,5 +29,5 @@
     "enamine"
   ],
   "mnemonic": "Oxime = carbonyl + hydroxylamine -> C=N-OH; the O sits on the nitrogen, and there is no carbonyl (a carbonyl there would make it a hydroxamic acid).",
-  "needs_review": true
+  "needs_review": false
 }
