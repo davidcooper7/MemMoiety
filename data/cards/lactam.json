@@ -1,0 +1,32 @@
+{
+  "id": "lactam",
+  "name": "Lactam",
+  "synonyms": [
+    "cyclic amide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CCCN1",
+  "canonical_smiles": "O=C1CCCN1",
+  "smarts": "[NX3;R]@[CX3;R]=O",
+  "pronunciation": "LAK-tam",
+  "what_it_is": "A cyclic amide: a C(=O)-N bond held inside a ring. Ring size is named beta- (4), gamma- (5), delta- (6); the card shows the gamma (5-membered) parent, 2-pyrrolidinone.",
+  "disambiguation": "Amide inside a ring. Differs from an acyclic amide only by being cyclic. vs lactone: lactam has ring N-C(=O), lactone has ring O-C(=O) (ester). vs cyclic imide: imide has two C=O flanking the same N. The 4-membered beta-lactam is ring-strained and far more electrophilic/hydrolytically labile than gamma/delta-lactams.",
+  "med_chem_notes": "Planar amide: N-H is a weak H-bond donor, C=O a good acceptor. beta-Lactams act as acylating covalent warheads (penicillins/cephalosporins). gamma/delta-lactams are stable, metabolically robust amide motifs (unlike the ester in a lactone).",
+  "example": {
+    "name": "Levetiracetam",
+    "smiles": "CC[C@@H](C(N)=O)N1CCCC1=O",
+    "canonical_smiles": "CC[C@@H](C(N)=O)N1CCCC1=O"
+  },
+  "example_drugs": [
+    "Levetiracetam",
+    "Amoxicillin",
+    "Aripiprazole"
+  ],
+  "related_groups": [
+    "lactone",
+    "urea",
+    "carbamate"
+  ],
+  "mnemonic": "lactAm = Amide (N) in a ring; lactOne = ester (O) in a ring.",
+  "needs_review": true
+}

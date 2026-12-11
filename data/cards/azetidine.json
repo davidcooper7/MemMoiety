@@ -1,0 +1,31 @@
+{
+  "id": "azetidine",
+  "name": "Azetidine",
+  "synonyms": [
+    "1-azacyclobutane"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CNC1",
+  "canonical_smiles": "C1CNC1",
+  "smarts": "[NX3;R]1[CX4;R][CX4;R][CX4;R]1",
+  "pronunciation": "a-ZEE-ti-deen",
+  "what_it_is": "A four-membered saturated ring with one nitrogen (a secondary amine in a strained ring).",
+  "disambiguation": "vs aziridine: aziridine is the 3-membered N ring, strained and electrophilic with a much weaker base (pKaH ~8) - azetidine is a normal, strong base (pKaH ~11). vs pyrrolidine: 5-membered N ring. vs oxetane: 4-membered O ring. vs azetidin-2-one (beta-lactam): that has a ring C=O.",
+  "med_chem_notes": "Basic secondary amine, pKaH ~11 (comparable to pyrrolidine/piperidine, and far more basic than aziridine ~8). sp3-rich, conformationally restricted scaffold that lowers lipophilicity and projects substituents at a defined angle.",
+  "example": {
+    "name": "Baricitinib",
+    "smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1",
+    "canonical_smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1"
+  },
+  "example_drugs": [
+    "Baricitinib",
+    "Cobimetinib"
+  ],
+  "related_groups": [
+    "aziridine",
+    "oxetane",
+    "piperazine"
+  ],
+  "mnemonic": "aza = N: azetidine = N 4-ring, one up from aziridine.",
+  "needs_review": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "pyrimidine",
+  "name": "Pyrimidine",
+  "synonyms": [
+    "1,3-diazine",
+    "m-diazine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "c1cncnc1",
+  "canonical_smiles": "c1cncnc1",
+  "smarts": "c1cncnc1",
+  "pronunciation": "py-RIM-i-deen",
+  "what_it_is": "An aromatic six-membered ring with two nitrogens at the 1,3 positions (one carbon between them).",
+  "disambiguation": "The diazine with meta (1,3) nitrogens. vs pyridazine: 1,2 (adjacent N-N). vs pyrazine: 1,4 (para). vs pyridine: one N. pi-deficient (electron-poor); both N's flank C2, so C2/C4/C6 are the electrophilic/SNAr positions. This is the cytosine/thymine/uracil nucleobase ring.",
+  "med_chem_notes": "Weakly basic, pKaH ~1.3 (well below pyridine ~5.2 - the second ring N withdraws). Two ring-N H-bond acceptors. Privileged kinase hinge-binder (2-aminopyrimidine). Electron-poor ring is readily functionalized by SNAr at C2/C4.",
+  "example": {
+    "name": "Trimethoprim",
+    "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+    "canonical_smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC"
+  },
+  "example_drugs": [
+    "Trimethoprim",
+    "Imatinib",
+    "Rosuvastatin"
+  ],
+  "related_groups": [
+    "pyridazine",
+    "pyrazine",
+    "triazine-1-3-5"
+  ],
+  "mnemonic": "pyriMidine - M for meta (1,3) nitrogens; the DNA-base ring.",
+  "needs_review": true
+}

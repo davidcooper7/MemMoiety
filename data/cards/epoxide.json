@@ -1,0 +1,31 @@
+{
+  "id": "epoxide",
+  "name": "Epoxide",
+  "synonyms": [
+    "oxirane"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CO1",
+  "canonical_smiles": "C1CO1",
+  "smarts": "[CX4;R]1[OX2;R][CX4;R]1",
+  "pronunciation": "ee-POX-ide (OX-i-rane)",
+  "what_it_is": "A three-membered ring of two carbons and one oxygen; a highly strained cyclic ether.",
+  "disambiguation": "vs oxetane: oxetane is the 4-membered O ring, far less strained and NOT electrophilic. vs aziridine: aziridine is the 3-membered N ring. vs ordinary ether: acyclic ethers are unreactive. Ring strain (~27 kcal/mol) is what makes the epoxide electrophilic.",
+  "med_chem_notes": "Strained and electrophilic: opens with nucleophiles, so it is an alkylating/covalent liability and a genotoxicity structural alert. Arene oxides are reactive metabolites of aromatic rings. Used deliberately as a warhead (e.g. some protease inhibitors) but usually avoided as a stable scaffold.",
+  "example": {
+    "name": "Fosfomycin",
+    "smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O",
+    "canonical_smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O"
+  },
+  "example_drugs": [
+    "Fosfomycin",
+    "Carfilzomib",
+    "Scopolamine"
+  ],
+  "related_groups": [
+    "oxetane",
+    "aziridine"
+  ],
+  "mnemonic": "Epoxide = strained O triangle that springs open; one carbon smaller than oxetane.",
+  "needs_review": true
+}

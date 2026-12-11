@@ -1,0 +1,32 @@
+{
+  "id": "pyrazine",
+  "name": "Pyrazine",
+  "synonyms": [
+    "1,4-diazine",
+    "p-diazine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "c1cnccn1",
+  "canonical_smiles": "c1cnccn1",
+  "smarts": "c1cnccn1",
+  "pronunciation": "PYE-ra-zeen",
+  "what_it_is": "An aromatic six-membered ring with two nitrogens para (1,4) to each other.",
+  "disambiguation": "The diazine with para (1,4) nitrogens. vs pyrimidine: 1,3. vs pyridazine: 1,2 (adjacent). vs piperazine: that is the SATURATED 1,4-diazacyclohexane, not aromatic. Symmetric, so the ring contributes essentially no net dipole; pi-deficient.",
+  "med_chem_notes": "Weakly basic and the least basic diazine, pKaH ~0.65. Two para H-bond acceptors on opposite edges; symmetric electron-poor ring, SNAr-reactive. Appears in the antitubercular pyrazinamide.",
+  "example": {
+    "name": "Pyrazinamide",
+    "smiles": "NC(=O)c1cnccn1",
+    "canonical_smiles": "NC(=O)c1cnccn1"
+  },
+  "example_drugs": [
+    "Pyrazinamide",
+    "Varenicline"
+  ],
+  "related_groups": [
+    "pyrimidine",
+    "pyridazine",
+    "piperazine"
+  ],
+  "mnemonic": "pyrAzine vs piperAzine: both 1,4-diaza; pyrazine Aromatic, piperazine saturated.",
+  "needs_review": true
+}

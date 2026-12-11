@@ -1,0 +1,33 @@
+{
+  "id": "pyridazine",
+  "name": "Pyridazine",
+  "synonyms": [
+    "1,2-diazine",
+    "o-diazine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "c1ccnnc1",
+  "canonical_smiles": "c1ccnnc1",
+  "smarts": "c1ccnnc1",
+  "pronunciation": "PEER-ih-DAZ-een",
+  "what_it_is": "An aromatic six-membered ring with two adjacent nitrogens (N-N at the 1,2 positions).",
+  "disambiguation": "The diazine with adjacent (1,2) nitrogens - the N-N bond is its signature. vs pyrimidine: 1,3 (meta). vs pyrazine: 1,4 (para). pi-deficient. Both N lone pairs point the same way, giving pyridazine the largest dipole of the diazines (~4 D).",
+  "med_chem_notes": "Weakly basic, pKaH ~2.3. The two adjacent lone pairs make a strong, directional di-acceptor and a large dipole, useful for potency and solubility, and the ring lowers lipophilicity vs benzene. SNAr-reactive at C3/C6.",
+  "example": {
+    "name": "Deucravacitinib",
+    "smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+    "canonical_smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC"
+  },
+  "example_drugs": [
+    "Deucravacitinib",
+    "Hydralazine",
+    "Olaparib"
+  ],
+  "related_groups": [
+    "pyrimidine",
+    "pyrazine",
+    "triazine-1-3-5"
+  ],
+  "mnemonic": "pyridAzine = Adjacent nitrogens (1,2).",
+  "needs_review": true
+}

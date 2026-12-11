@@ -67,6 +67,37 @@
     "needs_review": true
   },
   {
+    "id": "azetidine",
+    "name": "Azetidine",
+    "synonyms": [
+      "1-azacyclobutane"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1CNC1",
+    "canonical_smiles": "C1CNC1",
+    "smarts": "[NX3;R]1[CX4;R][CX4;R][CX4;R]1",
+    "pronunciation": "a-ZEE-ti-deen",
+    "what_it_is": "A four-membered saturated ring with one nitrogen (a secondary amine in a strained ring).",
+    "disambiguation": "vs aziridine: aziridine is the 3-membered N ring, strained and electrophilic with a much weaker base (pKaH ~8) - azetidine is a normal, strong base (pKaH ~11). vs pyrrolidine: 5-membered N ring. vs oxetane: 4-membered O ring. vs azetidin-2-one (beta-lactam): that has a ring C=O.",
+    "med_chem_notes": "Basic secondary amine, pKaH ~11 (comparable to pyrrolidine/piperidine, and far more basic than aziridine ~8). sp3-rich, conformationally restricted scaffold that lowers lipophilicity and projects substituents at a defined angle.",
+    "example": {
+      "name": "Baricitinib",
+      "smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1",
+      "canonical_smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1"
+    },
+    "example_drugs": [
+      "Baricitinib",
+      "Cobimetinib"
+    ],
+    "related_groups": [
+      "aziridine",
+      "oxetane",
+      "piperazine"
+    ],
+    "mnemonic": "aza = N: azetidine = N 4-ring, one up from aziridine.",
+    "needs_review": true
+  },
+  {
     "id": "boronic-acid",
     "name": "Boronic acid",
     "synonyms": [
@@ -133,6 +164,37 @@
       "sulfonamide"
     ],
     "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
+    "needs_review": true
+  },
+  {
+    "id": "epoxide",
+    "name": "Epoxide",
+    "synonyms": [
+      "oxirane"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1CO1",
+    "canonical_smiles": "C1CO1",
+    "smarts": "[CX4;R]1[OX2;R][CX4;R]1",
+    "pronunciation": "ee-POX-ide (OX-i-rane)",
+    "what_it_is": "A three-membered ring of two carbons and one oxygen; a highly strained cyclic ether.",
+    "disambiguation": "vs oxetane: oxetane is the 4-membered O ring, far less strained and NOT electrophilic. vs aziridine: aziridine is the 3-membered N ring. vs ordinary ether: acyclic ethers are unreactive. Ring strain (~27 kcal/mol) is what makes the epoxide electrophilic.",
+    "med_chem_notes": "Strained and electrophilic: opens with nucleophiles, so it is an alkylating/covalent liability and a genotoxicity structural alert. Arene oxides are reactive metabolites of aromatic rings. Used deliberately as a warhead (e.g. some protease inhibitors) but usually avoided as a stable scaffold.",
+    "example": {
+      "name": "Fosfomycin",
+      "smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O",
+      "canonical_smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O"
+    },
+    "example_drugs": [
+      "Fosfomycin",
+      "Carfilzomib",
+      "Scopolamine"
+    ],
+    "related_groups": [
+      "oxetane",
+      "aziridine"
+    ],
+    "mnemonic": "Epoxide = strained O triangle that springs open; one carbon smaller than oxetane.",
     "needs_review": true
   },
   {
@@ -363,6 +425,102 @@
     "needs_review": true
   },
   {
+    "id": "lactam",
+    "name": "Lactam",
+    "synonyms": [
+      "cyclic amide"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "O=C1CCCN1",
+    "canonical_smiles": "O=C1CCCN1",
+    "smarts": "[NX3;R]@[CX3;R]=O",
+    "pronunciation": "LAK-tam",
+    "what_it_is": "A cyclic amide: a C(=O)-N bond held inside a ring. Ring size is named beta- (4), gamma- (5), delta- (6); the card shows the gamma (5-membered) parent, 2-pyrrolidinone.",
+    "disambiguation": "Amide inside a ring. Differs from an acyclic amide only by being cyclic. vs lactone: lactam has ring N-C(=O), lactone has ring O-C(=O) (ester). vs cyclic imide: imide has two C=O flanking the same N. The 4-membered beta-lactam is ring-strained and far more electrophilic/hydrolytically labile than gamma/delta-lactams.",
+    "med_chem_notes": "Planar amide: N-H is a weak H-bond donor, C=O a good acceptor. beta-Lactams act as acylating covalent warheads (penicillins/cephalosporins). gamma/delta-lactams are stable, metabolically robust amide motifs (unlike the ester in a lactone).",
+    "example": {
+      "name": "Levetiracetam",
+      "smiles": "CC[C@@H](C(N)=O)N1CCCC1=O",
+      "canonical_smiles": "CC[C@@H](C(N)=O)N1CCCC1=O"
+    },
+    "example_drugs": [
+      "Levetiracetam",
+      "Amoxicillin",
+      "Aripiprazole"
+    ],
+    "related_groups": [
+      "lactone",
+      "urea",
+      "carbamate"
+    ],
+    "mnemonic": "lactAm = Amide (N) in a ring; lactOne = ester (O) in a ring.",
+    "needs_review": true
+  },
+  {
+    "id": "lactone",
+    "name": "Lactone",
+    "synonyms": [
+      "cyclic ester"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "O=C1CCCO1",
+    "canonical_smiles": "O=C1CCCO1",
+    "smarts": "[OX2;R]@[CX3;R]=O",
+    "pronunciation": "LAK-tone",
+    "what_it_is": "A cyclic ester: an O-C(=O) linkage held inside a ring. Ring size is named beta- (4), gamma- (5), delta- (6); the card shows the gamma (5-membered) parent, gamma-butyrolactone.",
+    "disambiguation": "Ester inside a ring. vs lactam: lactone has ring O, lactam has ring N-H. vs cyclic anhydride: anhydride has an O flanked by two C=O. vs cyclic carbonate: carbonate is O-C(=O)-O. beta-Lactones (4) are strained/electrophilic; gamma (5) and delta (6) are common and more stable.",
+    "med_chem_notes": "Ester C=O is an H-bond acceptor with no donor. Hydrolytically and esterase-labile (a metabolic liability, but also a prodrug/ring-opening handle). Ring strain tunes reactivity - beta-lactones serve as electrophilic warheads.",
+    "example": {
+      "name": "Pilocarpine",
+      "smiles": "CC[C@@H]1C(=O)OC[C@@H]1Cc1cncn1C",
+      "canonical_smiles": "CC[C@@H]1C(=O)OC[C@@H]1Cc1cncn1C"
+    },
+    "example_drugs": [
+      "Pilocarpine",
+      "Simvastatin",
+      "Spironolactone"
+    ],
+    "related_groups": [
+      "lactam",
+      "carbamate"
+    ],
+    "mnemonic": "lactOne = Oxygen (ester) in a ring, vs lactam = amide in a ring.",
+    "needs_review": true
+  },
+  {
+    "id": "morpholine",
+    "name": "Morpholine",
+    "synonyms": [
+      "tetrahydro-1,4-oxazine",
+      "1-oxa-4-azacyclohexane"
+    ],
+    "class": "saturated N-heterocycle",
+    "smiles": "O1CCNCC1",
+    "canonical_smiles": "C1COCCN1",
+    "smarts": "[OX2;R]1[CX4;R][CX4;R][NX3;R][CX4;R][CX4;R]1",
+    "pronunciation": "MOR-fo-leen",
+    "what_it_is": "A six-membered saturated ring with an oxygen and a nitrogen 1,4 (para) to each other.",
+    "disambiguation": "vs piperazine: piperazine swaps the O for a second N, making it a basic, H-bond-rich diamine; morpholine has only one basic center. vs piperidine: piperidine is all-carbon except the one N (and is ~2-3 pKa units more basic). vs thiomorpholine: S in place of O. The ring O inductively lowers the N's basicity.",
+    "med_chem_notes": "The ring N is only weakly basic, pKaH ~8.4 (the beta-oxygen drops it ~2.5 units below piperidine ~11). Very common solubilizing group; the ring O is a weak H-bond acceptor. Metabolic soft spots alpha to O and N (ring-opening, N-dealkylation). An N-aryl morpholine N is much less basic still.",
+    "example": {
+      "name": "Linezolid",
+      "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+      "canonical_smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1"
+    },
+    "example_drugs": [
+      "Linezolid",
+      "Gefitinib",
+      "Aprepitant"
+    ],
+    "related_groups": [
+      "piperazine",
+      "azetidine",
+      "pyrazine"
+    ],
+    "mnemonic": "mOrpholine has the O (one O, one N); piperazine is the all-nitrogen cousin.",
+    "needs_review": true
+  },
+  {
     "id": "nitrile",
     "name": "Nitrile",
     "synonyms": [
@@ -491,6 +649,37 @@
     "needs_review": true
   },
   {
+    "id": "oxetane",
+    "name": "Oxetane",
+    "synonyms": [
+      "oxacyclobutane",
+      "trimethylene oxide"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1COC1",
+    "canonical_smiles": "C1COC1",
+    "smarts": "[CX4;R]1[OX2;R][CX4;R][CX4;R]1",
+    "pronunciation": "OX-eh-tane",
+    "what_it_is": "A four-membered saturated ring with a single oxygen.",
+    "disambiguation": "vs epoxide: epoxide is the strained, electrophilic 3-membered O ring; oxetane is one atom larger, stable and non-electrophilic. vs azetidine: azetidine is the 4-membered N ring. vs oxolane/THF: 5-membered O ring. A 3,3-disubstituted oxetane mimics a carbonyl or a gem-dimethyl group.",
+    "med_chem_notes": "Stable and non-electrophilic (unlike epoxide). Ring O is a modest H-bond acceptor. 3,3-Disubstituted oxetane is a popular metabolically robust bioisostere for a carbonyl or gem-dimethyl that lowers logP and raises sp3 character; an oxetan-3-yl on an amine lowers that amine's basicity.",
+    "example": {
+      "name": "Paclitaxel",
+      "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
+      "canonical_smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O"
+    },
+    "example_drugs": [
+      "Paclitaxel",
+      "Docetaxel"
+    ],
+    "related_groups": [
+      "epoxide",
+      "azetidine"
+    ],
+    "mnemonic": "Oxetane = Oxygen 4-ring; one bigger than epoxide and much calmer.",
+    "needs_review": true
+  },
+  {
     "id": "oxime",
     "name": "Oxime",
     "synonyms": [
@@ -524,6 +713,71 @@
     "needs_review": true
   },
   {
+    "id": "piperazine",
+    "name": "Piperazine",
+    "synonyms": [
+      "1,4-diazacyclohexane",
+      "hexahydropyrazine"
+    ],
+    "class": "saturated N-heterocycle",
+    "smiles": "C1CNCCN1",
+    "canonical_smiles": "C1CNCCN1",
+    "smarts": "[NX3;R]1[CX4;R][CX4;R][NX3;R][CX4;R][CX4;R]1",
+    "pronunciation": "pih-PER-uh-zeen",
+    "what_it_is": "A six-membered saturated ring with two nitrogens at the 1,4 (para) positions.",
+    "disambiguation": "vs morpholine: morpholine has one N and one O; piperazine's second N makes it a basic, H-bond-rich diamine. vs pyrazine: pyrazine is the aromatic 1,4-diazine. vs homopiperazine (1,4-diazepane): 7-membered. vs piperidine: one N. The two 1,4 nitrogens are two separate basic sites.",
+    "med_chem_notes": "Two basic amines that depress each other: parent pKaH ~9.8 and ~5.6. Workhorse solubilizing and linker group spacing two pharmacophores. In an N-aryl piperazine the aryl-bound N is weakly basic (aniline-like) while the distal N stays basic (~8-9). N-dealkylation is a metabolic liability.",
+    "example": {
+      "name": "Sildenafil",
+      "smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12",
+      "canonical_smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12"
+    },
+    "example_drugs": [
+      "Sildenafil",
+      "Ciprofloxacin",
+      "Vortioxetine"
+    ],
+    "related_groups": [
+      "morpholine",
+      "pyrazine",
+      "azetidine"
+    ],
+    "mnemonic": "piperAzine = Amine twins (two N, 1,4); pyrAzine = the Aromatic version.",
+    "needs_review": true
+  },
+  {
+    "id": "pyrazine",
+    "name": "Pyrazine",
+    "synonyms": [
+      "1,4-diazine",
+      "p-diazine"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "c1cnccn1",
+    "canonical_smiles": "c1cnccn1",
+    "smarts": "c1cnccn1",
+    "pronunciation": "PYE-ra-zeen",
+    "what_it_is": "An aromatic six-membered ring with two nitrogens para (1,4) to each other.",
+    "disambiguation": "The diazine with para (1,4) nitrogens. vs pyrimidine: 1,3. vs pyridazine: 1,2 (adjacent). vs piperazine: that is the SATURATED 1,4-diazacyclohexane, not aromatic. Symmetric, so the ring contributes essentially no net dipole; pi-deficient.",
+    "med_chem_notes": "Weakly basic and the least basic diazine, pKaH ~0.65. Two para H-bond acceptors on opposite edges; symmetric electron-poor ring, SNAr-reactive. Appears in the antitubercular pyrazinamide.",
+    "example": {
+      "name": "Pyrazinamide",
+      "smiles": "NC(=O)c1cnccn1",
+      "canonical_smiles": "NC(=O)c1cnccn1"
+    },
+    "example_drugs": [
+      "Pyrazinamide",
+      "Varenicline"
+    ],
+    "related_groups": [
+      "pyrimidine",
+      "pyridazine",
+      "piperazine"
+    ],
+    "mnemonic": "pyrAzine vs piperAzine: both 1,4-diaza; pyrazine Aromatic, piperazine saturated.",
+    "needs_review": true
+  },
+  {
     "id": "pyrazole",
     "name": "Pyrazole",
     "synonyms": [
@@ -553,6 +807,72 @@
       "isoxazole"
     ],
     "mnemonic": "PYRAzole: the two N's are a PAIR, side by side (1,2).",
+    "needs_review": true
+  },
+  {
+    "id": "pyridazine",
+    "name": "Pyridazine",
+    "synonyms": [
+      "1,2-diazine",
+      "o-diazine"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "c1ccnnc1",
+    "canonical_smiles": "c1ccnnc1",
+    "smarts": "c1ccnnc1",
+    "pronunciation": "PEER-ih-DAZ-een",
+    "what_it_is": "An aromatic six-membered ring with two adjacent nitrogens (N-N at the 1,2 positions).",
+    "disambiguation": "The diazine with adjacent (1,2) nitrogens - the N-N bond is its signature. vs pyrimidine: 1,3 (meta). vs pyrazine: 1,4 (para). pi-deficient. Both N lone pairs point the same way, giving pyridazine the largest dipole of the diazines (~4 D).",
+    "med_chem_notes": "Weakly basic, pKaH ~2.3. The two adjacent lone pairs make a strong, directional di-acceptor and a large dipole, useful for potency and solubility, and the ring lowers lipophilicity vs benzene. SNAr-reactive at C3/C6.",
+    "example": {
+      "name": "Deucravacitinib",
+      "smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",
+      "canonical_smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC"
+    },
+    "example_drugs": [
+      "Deucravacitinib",
+      "Hydralazine",
+      "Olaparib"
+    ],
+    "related_groups": [
+      "pyrimidine",
+      "pyrazine",
+      "triazine-1-3-5"
+    ],
+    "mnemonic": "pyridAzine = Adjacent nitrogens (1,2).",
+    "needs_review": true
+  },
+  {
+    "id": "pyrimidine",
+    "name": "Pyrimidine",
+    "synonyms": [
+      "1,3-diazine",
+      "m-diazine"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "c1cncnc1",
+    "canonical_smiles": "c1cncnc1",
+    "smarts": "c1cncnc1",
+    "pronunciation": "py-RIM-i-deen",
+    "what_it_is": "An aromatic six-membered ring with two nitrogens at the 1,3 positions (one carbon between them).",
+    "disambiguation": "The diazine with meta (1,3) nitrogens. vs pyridazine: 1,2 (adjacent N-N). vs pyrazine: 1,4 (para). vs pyridine: one N. pi-deficient (electron-poor); both N's flank C2, so C2/C4/C6 are the electrophilic/SNAr positions. This is the cytosine/thymine/uracil nucleobase ring.",
+    "med_chem_notes": "Weakly basic, pKaH ~1.3 (well below pyridine ~5.2 - the second ring N withdraws). Two ring-N H-bond acceptors. Privileged kinase hinge-binder (2-aminopyrimidine). Electron-poor ring is readily functionalized by SNAr at C2/C4.",
+    "example": {
+      "name": "Trimethoprim",
+      "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
+      "canonical_smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC"
+    },
+    "example_drugs": [
+      "Trimethoprim",
+      "Imatinib",
+      "Rosuvastatin"
+    ],
+    "related_groups": [
+      "pyridazine",
+      "pyrazine",
+      "triazine-1-3-5"
+    ],
+    "mnemonic": "pyriMidine - M for meta (1,3) nitrogens; the DNA-base ring.",
     "needs_review": true
   },
   {

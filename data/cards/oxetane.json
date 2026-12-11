@@ -1,0 +1,31 @@
+{
+  "id": "oxetane",
+  "name": "Oxetane",
+  "synonyms": [
+    "oxacyclobutane",
+    "trimethylene oxide"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1COC1",
+  "canonical_smiles": "C1COC1",
+  "smarts": "[CX4;R]1[OX2;R][CX4;R][CX4;R]1",
+  "pronunciation": "OX-eh-tane",
+  "what_it_is": "A four-membered saturated ring with a single oxygen.",
+  "disambiguation": "vs epoxide: epoxide is the strained, electrophilic 3-membered O ring; oxetane is one atom larger, stable and non-electrophilic. vs azetidine: azetidine is the 4-membered N ring. vs oxolane/THF: 5-membered O ring. A 3,3-disubstituted oxetane mimics a carbonyl or a gem-dimethyl group.",
+  "med_chem_notes": "Stable and non-electrophilic (unlike epoxide). Ring O is a modest H-bond acceptor. 3,3-Disubstituted oxetane is a popular metabolically robust bioisostere for a carbonyl or gem-dimethyl that lowers logP and raises sp3 character; an oxetan-3-yl on an amine lowers that amine's basicity.",
+  "example": {
+    "name": "Paclitaxel",
+    "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
+    "canonical_smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O"
+  },
+  "example_drugs": [
+    "Paclitaxel",
+    "Docetaxel"
+  ],
+  "related_groups": [
+    "epoxide",
+    "azetidine"
+  ],
+  "mnemonic": "Oxetane = Oxygen 4-ring; one bigger than epoxide and much calmer.",
+  "needs_review": true
+}

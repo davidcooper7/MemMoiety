@@ -1,0 +1,31 @@
+{
+  "id": "lactone",
+  "name": "Lactone",
+  "synonyms": [
+    "cyclic ester"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CCCO1",
+  "canonical_smiles": "O=C1CCCO1",
+  "smarts": "[OX2;R]@[CX3;R]=O",
+  "pronunciation": "LAK-tone",
+  "what_it_is": "A cyclic ester: an O-C(=O) linkage held inside a ring. Ring size is named beta- (4), gamma- (5), delta- (6); the card shows the gamma (5-membered) parent, gamma-butyrolactone.",
+  "disambiguation": "Ester inside a ring. vs lactam: lactone has ring O, lactam has ring N-H. vs cyclic anhydride: anhydride has an O flanked by two C=O. vs cyclic carbonate: carbonate is O-C(=O)-O. beta-Lactones (4) are strained/electrophilic; gamma (5) and delta (6) are common and more stable.",
+  "med_chem_notes": "Ester C=O is an H-bond acceptor with no donor. Hydrolytically and esterase-labile (a metabolic liability, but also a prodrug/ring-opening handle). Ring strain tunes reactivity - beta-lactones serve as electrophilic warheads.",
+  "example": {
+    "name": "Pilocarpine",
+    "smiles": "CC[C@@H]1C(=O)OC[C@@H]1Cc1cncn1C",
+    "canonical_smiles": "CC[C@@H]1C(=O)OC[C@@H]1Cc1cncn1C"
+  },
+  "example_drugs": [
+    "Pilocarpine",
+    "Simvastatin",
+    "Spironolactone"
+  ],
+  "related_groups": [
+    "lactam",
+    "carbamate"
+  ],
+  "mnemonic": "lactOne = Oxygen (ester) in a ring, vs lactam = amide in a ring.",
+  "needs_review": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "piperazine",
+  "name": "Piperazine",
+  "synonyms": [
+    "1,4-diazacyclohexane",
+    "hexahydropyrazine"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CNCCN1",
+  "canonical_smiles": "C1CNCCN1",
+  "smarts": "[NX3;R]1[CX4;R][CX4;R][NX3;R][CX4;R][CX4;R]1",
+  "pronunciation": "pih-PER-uh-zeen",
+  "what_it_is": "A six-membered saturated ring with two nitrogens at the 1,4 (para) positions.",
+  "disambiguation": "vs morpholine: morpholine has one N and one O; piperazine's second N makes it a basic, H-bond-rich diamine. vs pyrazine: pyrazine is the aromatic 1,4-diazine. vs homopiperazine (1,4-diazepane): 7-membered. vs piperidine: one N. The two 1,4 nitrogens are two separate basic sites.",
+  "med_chem_notes": "Two basic amines that depress each other: parent pKaH ~9.8 and ~5.6. Workhorse solubilizing and linker group spacing two pharmacophores. In an N-aryl piperazine the aryl-bound N is weakly basic (aniline-like) while the distal N stays basic (~8-9). N-dealkylation is a metabolic liability.",
+  "example": {
+    "name": "Sildenafil",
+    "smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12",
+    "canonical_smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12"
+  },
+  "example_drugs": [
+    "Sildenafil",
+    "Ciprofloxacin",
+    "Vortioxetine"
+  ],
+  "related_groups": [
+    "morpholine",
+    "pyrazine",
+    "azetidine"
+  ],
+  "mnemonic": "piperAzine = Amine twins (two N, 1,4); pyrAzine = the Aromatic version.",
+  "needs_review": true
+}
