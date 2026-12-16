@@ -1,0 +1,29 @@
+{
+  "id": "acetal",
+  "name": "Acetal",
+  "synonyms": [
+    "ketal (ketone-derived subclass)"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*C(O*)O*",
+  "canonical_smiles": "*OC(*)O*",
+  "smarts": "[CX4;!$([CX4]([OX2])([OX2])[OX2])]([OX2][#6])[OX2][#6]",
+  "pronunciation": "ASS-ih-tal",
+  "what_it_is": "A single sp3 carbon bearing two -OR groups (a geminal diether), formed from an aldehyde (acetal) or ketone (ketal) plus two equivalents of alcohol.",
+  "disambiguation": "Count the oxygens on the one carbon: acetal = two OR (and no OH); hemiacetal = one OR plus one OH (the isolable intermediate on the way to the acetal); orthoester = three OR; hydrate/gem-diol = two OH. Versus a plain ether there are two C-O bonds on the same carbon, not one. The aldehyde-derived form keeps one C-H; the ketal has two carbon substituents instead.",
+  "med_chem_notes": "Acid-labile but base-stable: hydrolyzes under aqueous acid back to carbonyl + alcohols. Used as a carbonyl protecting group and as a pH-cleavable linker in acid-triggered prodrugs and delivery systems. H-bond acceptor only (no donor); more chemically/metabolically labile than a simple ether. Every glycoside is an acetal at its anomeric carbon, which is why sugar-bearing drugs (digoxin, etoposide) contain the group.",
+  "example": {
+    "name": "Etoposide",
+    "smiles": "COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5CO[C@@H](C)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O",
+    "canonical_smiles": "COc1cc([C@@H]2c3cc4c(cc3[C@@H](O[C@@H]3O[C@@H]5CO[C@@H](C)O[C@H]5[C@H](O)[C@H]3O)[C@H]3COC(=O)[C@H]23)OCO4)cc(OC)c1O"
+  },
+  "example_drugs": [
+    "Etoposide",
+    "Digoxin"
+  ],
+  "related_groups": [
+    "enol-ether"
+  ],
+  "mnemonic": "Acetal = two OR twins on one carbon; the hemiacetal is only half-way there (one OR, one OH).",
+  "needs_review": true
+}

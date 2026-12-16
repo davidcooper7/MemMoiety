@@ -1,0 +1,31 @@
+{
+  "id": "disulfide",
+  "name": "Disulfide",
+  "synonyms": [
+    "disulfane",
+    "dithio bridge"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*SS*",
+  "canonical_smiles": "*SS*",
+  "smarts": "[#6][SX2][SX2][#6]",
+  "pronunciation": "dye-SUL-fide",
+  "what_it_is": "Two sulfur atoms single-bonded to each other, each also bonded to carbon (or H): R-S-S-R.",
+  "disambiguation": "Count the sulfurs in the chain: a sulfide/thioether has one (R-S-R); a disulfide has two bonded in a row (R-S-S-R); a thiol is the free R-S-H. A disulfide is the oxidized dimer of two thiols. It is distinct from sulfoxide/sulfone, which have a single sulfur in a higher oxidation state (S=O bonds) and no S-S bond.",
+  "med_chem_notes": "Redox-labile: cleaved by thiol-disulfide exchange and by the reducing intracellular environment (glutathione), which is the basis of reduction-cleavable linkers in ADCs and prodrugs but also a plasma-stability liability and a scrambling risk with free cysteines. A general reactivity alert; structurally, the cystine bridge that staples peptides and proteins.",
+  "example": {
+    "name": "Disulfiram",
+    "smiles": "CCN(CC)C(=S)SSC(=S)N(CC)CC",
+    "canonical_smiles": "CCN(CC)C(=S)SSC(=S)N(CC)CC"
+  },
+  "example_drugs": [
+    "Disulfiram",
+    "Octreotide"
+  ],
+  "related_groups": [
+    "sulfoxide",
+    "sulfone"
+  ],
+  "mnemonic": "Disulfide = di (two) sulfurs holding hands (S-S): the oxidized form of two thiols that snaps apart under reduction.",
+  "needs_review": true
+}

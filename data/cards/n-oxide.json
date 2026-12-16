@@ -1,0 +1,25 @@
+{
+  "id": "n-oxide",
+  "name": "N-Oxide",
+  "synonyms": [
+    "amine oxide",
+    "amine N-oxide",
+    "pyridine N-oxide"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*[N+]([O-])(*)*",
+  "canonical_smiles": "*[N+](*)(*)[O-]",
+  "smarts": "[#7+;!$([#7](~[OX1])~[OX1])][OX1-]",
+  "pronunciation": "en-OX-ide",
+  "what_it_is": "A formal N(+)-O(-) single (dative) bond on a tertiary amine or an aromatic ring nitrogen; the oxygen carries no hydrogen.",
+  "disambiguation": "One N-O single bond, no O-H. Not nitro (two N-O bonds on a carbon-bound N); not nitroso (N=O); not hydroxylamine (N-OH, which has an O-H and is protic/reducible). Pyridine N-oxide vs plain pyridine: the extra O sits directly on the ring N.",
+  "med_chem_notes": "Polar, zwitterionic; sharply lowers the basicity of the parent amine. A frequent CYP/FMO N-oxidation metabolite, and an exploited hypoxia-activated (bioreductive) prodrug motif, e.g. the investigational tirapazamine. Aromatic N-oxides reorganise ring electronics and can activate the ring toward both electrophilic and nucleophilic substitution. Marketed N-oxides include minoxidil (a pyrimidine 3-oxide) and chlordiazepoxide (a 4-oxide), but structure databases commonly store both as the N-hydroxy tautomer rather than the charged N(+)-O(-) form, so no example structure is rendered on this card.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "nitro",
+    "amidoxime"
+  ],
+  "mnemonic": "N-oxide = just one O bolted onto N; add a second O and you've slid to nitro.",
+  "needs_review": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "benzoxazole",
+  "name": "Benzoxazole",
+  "synonyms": [
+    "1,3-benzoxazole",
+    "benzo[d]oxazole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2ocnc2c1",
+  "canonical_smiles": "c1ccc2ocnc2c1",
+  "smarts": "c1ccc2ocnc2c1",
+  "pronunciation": "ben-ZOX-uh-zole",
+  "what_it_is": "A bicyclic aromatic: benzene fused to an oxazole, with the ring O at 1 and N at 3 (separated by C2).",
+  "disambiguation": "O and N are 1,3 (across C2). Not benzisoxazole (O-N adjacent, 1,2); not benzothiazole (S in place of O); not benzimidazole (N-H in place of O); not benzofuran (O only, no ring N). The lone O plus a 1,3 N marks it.",
+  "med_chem_notes": "Only very weakly basic (ring N pKaH ~0). The O-C2=N unit is comparatively electrophilic at C2 and can ring-open hydrolytically, so the scaffold is less robust than benzimidazole - a stability/metabolism flag. Lipophilic, planar; N is the main H-bond acceptor. Seen in tafamidis and suvorexant.",
+  "example": {
+    "name": "Tafamidis",
+    "smiles": "O=C(O)c1ccc2nc(-c3cc(Cl)cc(Cl)c3)oc2c1",
+    "canonical_smiles": "O=C(O)c1ccc2nc(-c3cc(Cl)cc(Cl)c3)oc2c1"
+  },
+  "example_drugs": [
+    "Tafamidis",
+    "Suvorexant"
+  ],
+  "related_groups": [
+    "benzimidazole",
+    "benzothiazole",
+    "oxazole",
+    "isoxazole"
+  ],
+  "mnemonic": "benzOXazole: OX = oxygen at 1, nitrogen across at 3 (same 1,3 spacing as oxazole).",
+  "needs_review": true
+}

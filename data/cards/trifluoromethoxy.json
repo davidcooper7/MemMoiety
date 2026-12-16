@@ -1,0 +1,31 @@
+{
+  "id": "trifluoromethoxy",
+  "name": "Trifluoromethoxy (OCF3)",
+  "synonyms": [
+    "OCF3",
+    "trifluoromethyl ether"
+  ],
+  "class": "fluorine motif",
+  "smiles": "*OC(F)(F)F",
+  "canonical_smiles": "*OC(F)(F)F",
+  "smarts": "[#6][OX2][CX4](F)(F)F",
+  "pronunciation": "try-FLUOR-oh-meth-OX-ee (O-C-F-three)",
+  "what_it_is": "An oxygen-linked trifluoromethyl group (R-O-CF3), i.e. a trifluoromethyl ether, used as a lipophilic, metabolically robust substituent.",
+  "disambiguation": "Two closest look-alikes. Versus OCH3 (methoxy): same O-linkage but opposite electronics - OMe is a resonance DONOR/activator (sigma-p ~-0.27, lies coplanar with the ring), while OCF3 is net electron-WITHDRAWING (sigma-p ~0.36) and a poor pi-donor because its O-CF3 sits in an orthogonal conformation (CF3 twisted out of the aryl plane). Versus CF3 (trifluoromethyl): carbon-attached with no oxygen linker, and more strongly withdrawing than OCF3. A signature of OCF3 is that sigma-m (~0.39) slightly exceeds sigma-p (~0.36), marking a weak pi-donor with a dominant field effect. Do not treat OCF3 like OMe.",
+  "med_chem_notes": "Highly lipophilic (Hansch pi ~1.0) - used to push membrane permeability. Metabolically robust: the C-F bonds resist the oxidative O-dealkylation that clears OMe. Net electron-withdrawing by field/inductive effect despite the ether oxygen; the orthogonal (out-of-plane) conformation suppresses resonance donation. The sigma-m > sigma-p ordering is diagnostic.",
+  "example": {
+    "name": "Pretomanid",
+    "smiles": "O=[N+]([O-])c1cn2c(n1)OC[C@@H](OCc1ccc(OC(F)(F)F)cc1)C2",
+    "canonical_smiles": "O=[N+]([O-])c1cn2c(n1)OC[C@@H](OCc1ccc(OC(F)(F)F)cc1)C2"
+  },
+  "example_drugs": [
+    "Riluzole",
+    "Pretomanid",
+    "Delamanid"
+  ],
+  "related_groups": [
+    "pentafluorosulfanyl"
+  ],
+  "mnemonic": "OCF3 is a methoxy gone cold: same oxygen link, but the three F flip it from ring-activating donor to electron-withdrawing - and the CF3 twists out of the ring plane.",
+  "needs_review": true
+}

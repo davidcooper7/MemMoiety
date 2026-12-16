@@ -1,0 +1,34 @@
+{
+  "id": "purine",
+  "name": "Purine",
+  "synonyms": [
+    "9H-purine",
+    "imidazo[4,5-d]pyrimidine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ncnc2[nH]cnc12",
+  "canonical_smiles": "c1ncc2nc[nH]c2n1",
+  "smarts": "c1ncnc2ncnc12",
+  "pronunciation": "PYOOR-een",
+  "what_it_is": "Bicyclic aromatic scaffold: a pyrimidine ring fused to an imidazole ring, with four ring nitrogens at positions 1, 3, 7 and 9.",
+  "disambiguation": "Closest look-alikes: (1) its own ring pieces - pyrimidine is the 6-membered ring alone and imidazole the 5-membered ring alone; purine is the two fused across the C4-C5 bond. (2) Deazapurines: 7-deazapurine (pyrrolo[2,3-d]pyrimidine) replaces N7 with CH, 9-deaza replaces N9, 3-deaza replaces N3 - tell them apart by which ring N has become a carbon. (3) Pteridine looks similar but fuses the pyrimidine to a six-membered pyrazine (two N in a 6-ring), not to a five-membered imidazole - so check the second ring's size and N count.",
+  "med_chem_notes": "Privileged scaffold (adenine, guanine, caffeine, many kinase and adenosine-receptor ligands). Prototropic 9H/7H tautomerism shifts the H-bond donor/acceptor pattern and recognition. N9 is the usual substitution/attachment point (the glycosidic N in nucleosides). Weakly basic (purine pKaH ~2.4, protonation at N1); the N9-H is weakly acidic (~8.9). Oxidized by xanthine oxidase (clearance route and uric-acid liability).",
+  "example": {
+    "name": "Mercaptopurine",
+    "smiles": "S=c1nc[nH]c2nc[nH]c12",
+    "canonical_smiles": "S=c1nc[nH]c2nc[nH]c12"
+  },
+  "example_drugs": [
+    "Mercaptopurine",
+    "Acyclovir",
+    "Azathioprine"
+  ],
+  "related_groups": [
+    "imidazole",
+    "pyrimidine",
+    "benzimidazole",
+    "triazine-1-3-5"
+  ],
+  "mnemonic": "Purine = pyrimidine + imidazole fused; its four nitrogens sit at the odd positions 1,3,7,9, and nucleosides attach at N9.",
+  "needs_review": true
+}

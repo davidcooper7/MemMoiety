@@ -1,0 +1,32 @@
+{
+  "id": "triazine-1-3-5",
+  "name": "1,3,5-Triazine",
+  "synonyms": [
+    "s-triazine",
+    "symmetric triazine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "c1ncncn1",
+  "canonical_smiles": "c1ncncn1",
+  "smarts": "c1ncncn1",
+  "pronunciation": "TRY-uh-zeen",
+  "what_it_is": "A six-membered aromatic ring of three carbons and three nitrogens strictly alternating, so all three carbons are equivalent.",
+  "disambiguation": "Symmetric (N at 1,3,5), unlike 1,2,4-triazine (unsymmetrical, contains an N-N) and unlike the two-nitrogen pyrimidine/pyrazine/pyridazine. Not a triazole (that is a 5-membered ring). Three equivalent, electrophilic carbons is the giveaway.",
+  "med_chem_notes": "Strongly pi-deficient; the ring carbons are electrophilic, exploited in cyanuric chloride, where the three chlorines are displaced sequentially by amines/alkoxides to build tri-substituted scaffolds. Ring N are weak H-bond acceptors and only very weakly basic. Marketed examples: the melamine-type alkylating agent altretamine and the IDH2 inhibitor enasidenib. Do not confuse lamotrigine, which is a 1,2,4-triazine.",
+  "example": {
+    "name": "Altretamine",
+    "smiles": "CN(C)c1nc(N(C)C)nc(N(C)C)n1",
+    "canonical_smiles": "CN(C)c1nc(N(C)C)nc(N(C)C)n1"
+  },
+  "example_drugs": [
+    "Altretamine",
+    "Enasidenib"
+  ],
+  "related_groups": [
+    "pyrimidine",
+    "pyrazine",
+    "triazole-1-2-4"
+  ],
+  "mnemonic": "1,3,5 = evenly spaced three Ns: a benzene with every other CH swapped for N.",
+  "needs_review": true
+}

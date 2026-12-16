@@ -1,0 +1,23 @@
+{
+  "id": "weinreb-amide",
+  "name": "Weinreb amide",
+  "synonyms": [
+    "N-methoxy-N-methylamide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)N(C)OC",
+  "canonical_smiles": "*C(=O)N(C)OC",
+  "smarts": "[#6][CX3](=[OX1])[NX3]([CH3])[OX2][CH3]",
+  "pronunciation": "WYNE-reb AM-ide",
+  "what_it_is": "An amide bearing both an N-methyl and an N-methoxy group on nitrogen: R-C(=O)-N(CH3)-OCH3.",
+  "disambiguation": "Versus an ordinary amide there is an extra N-O bond (the N-OMe). It is effectively an O-methyl, N-methyl hydroxamate, so compare with hydroxamic acid R-C(=O)-NH-OH, which keeps the free N-OH; the Weinreb amide caps both N-O and N-H as methyls. Its defining trick is that the N-OMe oxygen chelates the metal of an added organometallic, giving a stable tetrahedral intermediate that resists collapse until workup.",
+  "med_chem_notes": "Primarily a synthetic reagent rather than a drug pharmacophore: it converts esters/acids/itself cleanly to ketones or aldehydes with RMgX or RLi, stopping at the carbonyl because the chelated tetrahedral intermediate prevents a second addition. It is not retained in marketed drugs, so no example structure is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "hydroxamic-acid",
+    "lactam"
+  ],
+  "mnemonic": "Weinreb amide = an amide wearing N-OMe + N-Me; the methoxy oxygen grabs the metal so addition stops at the ketone (no double hit).",
+  "needs_review": true
+}

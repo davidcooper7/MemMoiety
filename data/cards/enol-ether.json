@@ -1,0 +1,32 @@
+{
+  "id": "enol-ether",
+  "name": "Enol ether",
+  "synonyms": [
+    "vinyl ether",
+    "alkoxyalkene"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*OC=C*",
+  "canonical_smiles": "*C=CO*",
+  "smarts": "[#6][OX2][CX3]=[CX3]",
+  "pronunciation": "EE-nol EE-ther",
+  "what_it_is": "An ether whose oxygen is attached to an sp2 (vinylic) carbon of a C=C: O-C=C.",
+  "disambiguation": "Versus an ordinary ether the oxygen sits on a double-bond carbon (O-C=C), making the beta-carbon electron-rich and the group acid-hydrolyzable. Versus a free enol (O-H on the alkene carbon) the OH has been capped as OR, so it no longer tautomerizes to the carbonyl. Versus an acetal (sp3 carbon, two OR) the enol ether has one OR on an sp2 carbon and is the acid-equilibrium partner of the acetal. Versus an enamine the heteroatom is O, not N, so it is less nucleophilic.",
+  "med_chem_notes": "Acid-labile: hydrolyzes to a carbonyl + alcohol. The electron-rich, nucleophilic alkene is a soft spot for acid and for oxidative (epoxidation) metabolism. Epoprostenol (prostacyclin) is the textbook case - its enol ether is why the drug hydrolyses in minutes and must be infused; zanamivir's dihydropyran is a more stable cyclic enol ether. H-bond acceptor only.",
+  "example": {
+    "name": "Epoprostenol",
+    "smiles": "CCCCC[C@H](O)/C=C/[C@@H]1[C@H]2C/C(=C/CCCC(=O)O)O[C@H]2C[C@H]1O",
+    "canonical_smiles": "CCCCC[C@H](O)/C=C/[C@@H]1[C@H]2C/C(=C/CCCC(=O)O)O[C@H]2C[C@H]1O"
+  },
+  "example_drugs": [
+    "Epoprostenol",
+    "Zanamivir"
+  ],
+  "related_groups": [
+    "acetal",
+    "enamine",
+    "furan"
+  ],
+  "mnemonic": "Enol ether = an enol with its OH capped by an alkyl; the O rides on the double bond (O-C=C).",
+  "needs_review": true
+}

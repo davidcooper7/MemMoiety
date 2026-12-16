@@ -1,0 +1,34 @@
+{
+  "id": "benzimidazole",
+  "name": "Benzimidazole",
+  "synonyms": [
+    "1H-benzimidazole",
+    "benzo[d]imidazole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2[nH]cnc2c1",
+  "canonical_smiles": "c1ccc2[nH]cnc2c1",
+  "smarts": "c1ccc2ncnc2c1",
+  "pronunciation": "ben-zih-MID-uh-zole",
+  "what_it_is": "A bicyclic aromatic: benzene fused to an imidazole, with two nitrogens in a 1,3 (non-adjacent) arrangement, one bearing an N-H.",
+  "disambiguation": "Two N at 1,3, separated by the C2 carbon. Not indazole (adjacent N-N, 1,2); not benzoxazole/benzothiazole (one N replaced by O or S); not benzotriazole (three N). The N-C2-N 'amidine-like' unit with an N-H is the tell.",
+  "med_chem_notes": "Amphoteric: N-H weakly acidic (pKa ~12.8) and the pyridine-type N weakly basic (pKaH ~5.5); both H-bond donor and acceptor; tautomeric across the two N. Metabolically stable, flat, and a privileged scaffold (omeprazole, albendazole, candesartan, telmisartan).",
+  "example": {
+    "name": "Omeprazole",
+    "smiles": "COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1",
+    "canonical_smiles": "COc1ccc2nc(S(=O)Cc3ncc(C)c(OC)c3C)[nH]c2c1"
+  },
+  "example_drugs": [
+    "Omeprazole",
+    "Albendazole",
+    "Telmisartan"
+  ],
+  "related_groups": [
+    "imidazole",
+    "benzoxazole",
+    "benzothiazole",
+    "indazole"
+  ],
+  "mnemonic": "benz-IMIDAZOLE = benzene + imidazole; keep imidazole's 1,3 Ns, now under a benzo roof.",
+  "needs_review": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "thioamide",
+  "name": "Thioamide",
+  "synonyms": [
+    "thionoamide",
+    "thiocarbonyl amide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*C(=S)N(*)*",
+  "canonical_smiles": "*C(=S)N(*)*",
+  "smarts": "[#6][CX3](=[SX1])[NX3]",
+  "pronunciation": "THIGH-oh-AM-ide",
+  "what_it_is": "An amide whose carbonyl oxygen is replaced by sulfur: R-C(=S)-NR2 (a thiocarbonyl bearing one nitrogen).",
+  "disambiguation": "Count heteroatoms on the thiocarbonyl carbon: thioamide = C(=S) with one N; thiourea = C(=S) with two N; thioester = R-C(=O)-S-R, where the sulfur is single-bonded in the leaving-group position and the carbonyl O is kept (opposite placement of S). Versus a normal amide the only change is O to S, giving a larger, softer, more polarizable double-bond partner.",
+  "med_chem_notes": "Metabolic/tox alert: thioamides are oxidatively bioactivated (CYP/FMO) to reactive S-oxides and are associated with hepatotoxicity - the antitubercular thioamides ethionamide and prothionamide are the clinical examples, and thioacetamide is the classic hepatotoxin. (Methimazole is a related cyclic thione, not a true thioamide: its C=S carries two ring nitrogens.) The N-H is more acidic and a stronger H-bond donor than an amide, while S is a weaker acceptor than O; raises logP and, like amides, shows restricted rotation.",
+  "example": {
+    "name": "Ethionamide",
+    "smiles": "CCc1cc(C(N)=S)ccn1",
+    "canonical_smiles": "CCc1cc(C(N)=S)ccn1"
+  },
+  "example_drugs": [
+    "Ethionamide",
+    "Prothionamide"
+  ],
+  "related_groups": [
+    "urea",
+    "lactam"
+  ],
+  "mnemonic": "Thioamide = amide with its O swapped for S (thio = sulfur): softer bond, hotter metabolism.",
+  "needs_review": true
+}

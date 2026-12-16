@@ -1,0 +1,25 @@
+{
+  "id": "pentafluorosulfanyl",
+  "name": "Pentafluorosulfanyl (SF5)",
+  "synonyms": [
+    "SF5",
+    "sulfur pentafluoride group"
+  ],
+  "class": "fluorine motif",
+  "smiles": "*S(F)(F)(F)(F)F",
+  "canonical_smiles": "*S(F)(F)(F)(F)F",
+  "smarts": "[#6][SX6](F)(F)(F)(F)F",
+  "pronunciation": "PEN-ta-FLUOR-oh-SUL-fuh-nil (S-F-five)",
+  "what_it_is": "An octahedral sulfur(VI) bearing five fluorines and one bond to carbon; a compact, strongly electron-withdrawing, highly lipophilic substituent.",
+  "disambiguation": "Compare with the two groups it is usually swapped against. Versus CF3 (trifluoromethyl): SF5 is bigger (octahedral, roughly tert-butyl in volume) and MORE electron-withdrawing - sigma-p ~0.69, sigma-m ~0.61 vs CF3 sigma-p ~0.53. Versus OCF3 (trifluoromethoxy): SF5 is bonded straight to carbon with no linking oxygen. Also distinct from a sulfonyl/SO2 group, which carries two oxygens and is cleavable - SF5 is a saturated, hexacoordinate, chemically inert cap, not a redox-active S=O center.",
+  "med_chem_notes": "Nicknamed 'super-CF3'. Strongly electron-withdrawing (sigma-p ~0.69) and highly lipophilic (Hansch pi ~1.2), raising logP more than CF3 does. Exceptional chemical and metabolic stability from the inert S-F bonds. Large steric bulk - used as a bioisostere for CF3, NO2 or tert-butyl when more withdrawing character plus lipophilicity is wanted. No marketed drug yet carries an SF5 group; synthetic access is the main practical limitation, so it remains a lead-optimization and agrochemical motif.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "trifluoromethoxy",
+    "sulfone",
+    "sulfoximine"
+  ],
+  "mnemonic": "SF5 = 'super-CF3': take CF3 and trade the carbon-plus-three-F for a sulfur wearing five F.",
+  "needs_review": true
+}

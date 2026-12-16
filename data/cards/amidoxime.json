@@ -1,0 +1,33 @@
+{
+  "id": "amidoxime",
+  "name": "Amidoxime",
+  "synonyms": [
+    "N-hydroxyamidine",
+    "hydroxyamidine",
+    "carboxamidoxime"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C(=NO)N",
+  "canonical_smiles": "*C(N)=NO",
+  "smarts": "[NX3][CX3]=[NX2][OX2H]",
+  "pronunciation": "AM-id-OX-eem",
+  "what_it_is": "An amidine in which the =NH is replaced by =N-OH: R-C(=N-OH)-NH2 (an N-hydroxyamidine).",
+  "disambiguation": "Closest look-alikes: amidine (R-C(=NH)-NH2) has no oxygen and is strongly basic (conjugate-acid pKa ~12), while the N-OH of the amidoxime tames the basicity to a weak base (conjugate-acid pKa ~5, e.g. benzamidoxime). Oxime (R2C=N-OH) shares the =N-OH but lacks the second nitrogen (no -NH2). Also distinct from its cyclodehydration product, the 1,2,4-oxadiazole, which amidoximes form on O-acylation then ring closure.",
+  "med_chem_notes": "Classic prodrug motif for amidines: the poorly permeable, strongly basic amidine is masked as the weakly basic amidoxime and bioreduced in vivo (mARC / cytochrome-b5 system) back to the active amidine. Ximelagatran, the double prodrug of the thrombin inhibitor melagatran, is the canonical example; it reached the market in 2004 and was withdrawn in 2006 for hepatotoxicity, so marketed amidoximes are rare. Acts as both H-bond donor and acceptor.",
+  "example": {
+    "name": "Ximelagatran",
+    "smiles": "CCOC(=O)CN[C@@H](C(=O)N1CC[C@H]1C(=O)NCc1ccc(/C(N)=N/O)cc1)C1CCCCC1",
+    "canonical_smiles": "CCOC(=O)CN[C@@H](C(=O)N1CC[C@H]1C(=O)NCc1ccc(/C(N)=N/O)cc1)C1CCCCC1"
+  },
+  "example_drugs": [
+    "Ximelagatran"
+  ],
+  "related_groups": [
+    "amidine",
+    "oxime",
+    "oxadiazole-1-2-4",
+    "guanidine"
+  ],
+  "mnemonic": "Amid(ine) + (ox)ime = amidoxime: an amidine wearing the oxime's N-OH hat, which cools its basicity.",
+  "needs_review": true
+}

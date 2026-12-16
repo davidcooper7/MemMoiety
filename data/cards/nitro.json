@@ -1,0 +1,33 @@
+{
+  "id": "nitro",
+  "name": "Nitro",
+  "synonyms": [
+    "nitro group",
+    "-NO2"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*[N+](=O)[O-]",
+  "canonical_smiles": "*[N+](=O)[O-]",
+  "smarts": "[#6][NX3+](=[OX1])[OX1-]",
+  "pronunciation": "NY-troh",
+  "what_it_is": "A carbon-bound nitrogen doubly oxidized to two equivalent N-O bonds (resonance-averaged), written -N(+)(=O)O(-).",
+  "disambiguation": "C-N bonded with two equivalent N-O bonds. Not nitroso (R-N=O, a single oxygen); not nitrite ester (R-O-N=O) or nitrate ester (R-O-NO2), where N binds through oxygen; not an N-oxide (one N-O on an amine or ring N). Both aromatic C-NO2 and aliphatic count.",
+  "med_chem_notes": "Strongly electron-withdrawing (-I and -M); lowers the pKa of neighbouring groups and deactivates aromatic rings toward electrophilic substitution. Non-basic. Classic metabolic/tox liability: nitroreduction to nitroso and N-hydroxylamine intermediates drives mutagenicity and idiosyncratic toxicity, so aromatic nitro is a standard structural alert usually removed in lead optimization.",
+  "example": {
+    "name": "Metronidazole",
+    "smiles": "Cc1ncc([N+](=O)[O-])n1CCO",
+    "canonical_smiles": "Cc1ncc([N+](=O)[O-])n1CCO"
+  },
+  "example_drugs": [
+    "Metronidazole",
+    "Nitrofurantoin",
+    "Nimesulide"
+  ],
+  "related_groups": [
+    "n-oxide",
+    "azide",
+    "amidoxime"
+  ],
+  "mnemonic": "Nitro = N wearing twO Os (two equal N-O bonds); one O short would be nitroso.",
+  "needs_review": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "benzothiazole",
+  "name": "Benzothiazole",
+  "synonyms": [
+    "1,3-benzothiazole",
+    "benzo[d]thiazole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2scnc2c1",
+  "canonical_smiles": "c1ccc2scnc2c1",
+  "smarts": "c1ccc2scnc2c1",
+  "pronunciation": "ben-zo-THY-uh-zole",
+  "what_it_is": "A bicyclic aromatic: benzene fused to a thiazole, with the ring S at 1 and N at 3 (separated by C2).",
+  "disambiguation": "S and N at 1,3. Not benzisothiazole (S-N adjacent, 1,2); not benzoxazole (O in place of S); not benzimidazole (N-H in place of S). The soft S plus a 1,3 N is the tell. Also check that the six-membered ring is really aromatic: pramipexole is a 4,5,6,7-TETRAHYDRO-benzothiazole, a saturated-ring look-alike, not a benzo-fused aromatic.",
+  "med_chem_notes": "Weakly basic ring N (pKaH ~1); soft S heteroatom; C2 is electrophilic and the usual substitution handle. Watch S-oxidation metabolically; the 2-aminothiazole/2-aminobenzothiazole motif is a bioactivation alert in some series. Appears in riluzole and in the carbonic-anhydrase inhibitor ethoxzolamide.",
+  "example": {
+    "name": "Riluzole",
+    "smiles": "Nc1nc2ccc(OC(F)(F)F)cc2s1",
+    "canonical_smiles": "Nc1nc2ccc(OC(F)(F)F)cc2s1"
+  },
+  "example_drugs": [
+    "Riluzole",
+    "Ethoxzolamide"
+  ],
+  "related_groups": [
+    "benzoxazole",
+    "benzimidazole",
+    "thiazole",
+    "isothiazole"
+  ],
+  "mnemonic": "benzoTHIAzole: THI = sulfur at 1, nitrogen across at 3 (thiazole's 1,3 under a benzo roof).",
+  "needs_review": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "quinazoline",
+  "name": "Quinazoline",
+  "synonyms": [
+    "benzo[d]pyrimidine",
+    "1,3-diazanaphthalene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2ncncc2c1",
+  "canonical_smiles": "c1ccc2ncncc2c1",
+  "smarts": "c1ccc2ncncc2c1",
+  "pronunciation": "KWIN-uh-zo-leen",
+  "what_it_is": "A bicyclic aromatic: benzene fused to a pyrimidine, so the two ring nitrogens sit at 1,3.",
+  "disambiguation": "N at 1,3 (one carbon between them). Not quinoxaline (N at 1,4, on opposite sides); not cinnoline (N-N at 1,2) or phthalazine (N-N at 2,3); not quinoline (a single N). C4 is electrophilic - the classic 4-anilinoquinazoline kinase anchor.",
+  "med_chem_notes": "pi-deficient; N1 and N3 are weakly basic H-bond acceptors (parent quinazoline pKaH ~1.9, with 4-amino substitution raising it substantially). C4 is electrophilic and a staple kinase hinge-binder position (gefitinib, erlotinib; the 4-aminoquinazolines also include prazosin); reasonably metabolically stable.",
+  "example": {
+    "name": "Gefitinib",
+    "smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1",
+    "canonical_smiles": "COc1cc2ncnc(Nc3ccc(F)c(Cl)c3)c2cc1OCCCN1CCOCC1"
+  },
+  "example_drugs": [
+    "Gefitinib",
+    "Erlotinib",
+    "Prazosin"
+  ],
+  "related_groups": [
+    "quinoxaline",
+    "pyrimidine",
+    "benzimidazole",
+    "purine"
+  ],
+  "mnemonic": "quinAZoline = pyrimidine fused: the 'az' pair sits 1,3, same spacing as pyrimidine.",
+  "needs_review": true
+}

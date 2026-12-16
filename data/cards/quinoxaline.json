@@ -1,0 +1,32 @@
+{
+  "id": "quinoxaline",
+  "name": "Quinoxaline",
+  "synonyms": [
+    "benzopyrazine",
+    "1,4-diazanaphthalene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2nccnc2c1",
+  "canonical_smiles": "c1ccc2nccnc2c1",
+  "smarts": "c1ccc2nccnc2c1",
+  "pronunciation": "kwin-OX-uh-leen",
+  "what_it_is": "A bicyclic aromatic: benzene fused to a pyrazine, so the two ring nitrogens sit at 1 and 4 (opposite ends of the fused ring).",
+  "disambiguation": "N at 1,4 (each adjacent to a ring-fusion carbon, on opposite sides). Not quinazoline (N at 1,3); not cinnoline (N-N 1,2) or phthalazine (N-N 2,3). Two well-separated H-bond-acceptor N is the tell.",
+  "med_chem_notes": "pi-deficient; two weakly basic H-bond-acceptor N (pKaH ~0.6); prone to N-oxidation. Quinoxaline-2,3-diones are AMPA/kainate antagonists (CNQX, NBQX); the aromatic scaffold itself appears in brimonidine and, fused into a benzazepine, in varenicline.",
+  "example": {
+    "name": "Brimonidine",
+    "smiles": "Brc1c(NC2=NCCN2)ccc2nccnc12",
+    "canonical_smiles": "Brc1c(NC2=NCCN2)ccc2nccnc12"
+  },
+  "example_drugs": [
+    "Brimonidine",
+    "Varenicline"
+  ],
+  "related_groups": [
+    "quinazoline",
+    "pyrazine",
+    "benzimidazole"
+  ],
+  "mnemonic": "quinOXaline = benzo + pyrazine; the two Ns sit para-like at 1,4, pushed to opposite ends.",
+  "needs_review": true
+}

@@ -1,0 +1,33 @@
+{
+  "id": "indazole",
+  "name": "Indazole",
+  "synonyms": [
+    "1H-indazole",
+    "benzopyrazole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2[nH]ncc2c1",
+  "canonical_smiles": "c1ccc2[nH]ncc2c1",
+  "smarts": "c1ccc2nncc2c1",
+  "pronunciation": "IN-duh-zole",
+  "what_it_is": "A bicyclic aromatic: a benzene ring fused to a pyrazole, so the five-membered ring carries two adjacent nitrogens (N1-N2).",
+  "disambiguation": "Adjacent N-N in the five-ring. Not indole (benzene + pyrrole, a single N); not benzimidazole (two nitrogens 1,3, non-adjacent). 1H (N1-H, favoured) vs 2H tautomers. The N-N (1,2) pattern separates it from benzimidazole's 1,3.",
+  "med_chem_notes": "N1-H weakly acidic (pKa ~14); N2 a weak H-bond acceptor; strongly favours the 1H tautomer. Flat, metabolically robust, and a frequent indole/benzimidazole bioisostere; recurs in kinase and PARP inhibitors (pazopanib, axitinib, niraparib).",
+  "example": {
+    "name": "Axitinib",
+    "smiles": "CNC(=O)c1ccccc1Sc1ccc2c(/C=C/c3ccccn3)n[nH]c2c1",
+    "canonical_smiles": "CNC(=O)c1ccccc1Sc1ccc2c(/C=C/c3ccccn3)n[nH]c2c1"
+  },
+  "example_drugs": [
+    "Axitinib",
+    "Pazopanib",
+    "Niraparib"
+  ],
+  "related_groups": [
+    "benzimidazole",
+    "pyrazole",
+    "benzoxazole"
+  ],
+  "mnemonic": "indAZole = benzene + pyrAZole; the 'az-az' flags the adjacent N-N.",
+  "needs_review": true
+}

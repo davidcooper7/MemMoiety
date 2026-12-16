@@ -1,0 +1,32 @@
+{
+  "id": "phosphonate",
+  "name": "Phosphonate",
+  "synonyms": [
+    "phosphonic acid",
+    "phosphonate ester"
+  ],
+  "class": "phosphorus functional group",
+  "smiles": "*P(=O)(O)O",
+  "canonical_smiles": "*P(=O)(O)O",
+  "smarts": "[#6][PX4](=[OX1])([OX2,OX1-])[OX2,OX1-]",
+  "pronunciation": "FOS-fo-nate",
+  "what_it_is": "A phosphorus(V) centre with a direct carbon-phosphorus bond, a P=O, and two hydroxyl (or ester) oxygens: C-P(=O)(OH)2.",
+  "disambiguation": "The defining feature is the direct C-P bond. Not phosphate (C-O-P: phosphorus bound to carbon through oxygen, and far more readily hydrolysed/metabolised); not phosphinate (two C-P bonds, one OH); not phosphonamidate (one P-N). The C-P bond is the stability tell.",
+  "med_chem_notes": "Diacid: pKa1 ~1-2, pKa2 ~6-8, so largely dianionic at physiological pH -> very polar, poor passive permeability, usually dosed as POM/ProTide-type prodrug esters. Common phosphate/carboxylate bioisostere with a hydrolytically stable C-P bond; strong metal chelation (bisphosphonates bind bone mineral).",
+  "example": {
+    "name": "Fosfomycin",
+    "smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O",
+    "canonical_smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O"
+  },
+  "example_drugs": [
+    "Fosfomycin",
+    "Tenofovir",
+    "Alendronate"
+  ],
+  "related_groups": [
+    "boronic-acid",
+    "sulfamate"
+  ],
+  "mnemonic": "PhosphoNate = carbon bonds P directly (No oxygen bridge), unlike phosphate's C-O-P.",
+  "needs_review": true
+}

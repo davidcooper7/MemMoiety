@@ -1,0 +1,33 @@
+{
+  "id": "aziridine",
+  "name": "Aziridine",
+  "synonyms": [
+    "azacyclopropane",
+    "ethylenimine",
+    "ethyleneimine"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CN1",
+  "canonical_smiles": "C1CN1",
+  "smarts": "[NX3r3][CX4r3][CX4r3]",
+  "pronunciation": "a-ZEER-ih-deen",
+  "what_it_is": "A three-membered saturated ring of two carbons and one nitrogen (the aza analog of cyclopropane; the nitrogen analog of an epoxide).",
+  "disambiguation": "Versus epoxide (oxirane) the heteroatom is N instead of O; both are strained three-membered rings but the aziridine N-H can be acylated/alkylated and tuned. Versus azetidine (4-membered) and pyrrolidine (5-membered), the aziridine is one and two CH2 units smaller and far more strained/reactive. Ring strain (~27 kcal/mol) raises s-character of the N lone pair, lowering basicity: aziridinium conjugate-acid pKa ~8 vs ~11 for an acyclic secondary amine.",
+  "med_chem_notes": "The ring strain makes the carbon electrophilic, so aziridines ring-open with nucleophiles and act as DNA-alkylating warheads: a genotoxicity structural alert seen in mitomycin C and thiotepa. Reduced basicity relative to normal amines. Avoided unless a covalent/alkylating mechanism is intended.",
+  "example": {
+    "name": "Thiotepa",
+    "smiles": "S=P(N1CC1)(N1CC1)N1CC1",
+    "canonical_smiles": "S=P(N1CC1)(N1CC1)N1CC1"
+  },
+  "example_drugs": [
+    "Thiotepa",
+    "Mitomycin C"
+  ],
+  "related_groups": [
+    "epoxide",
+    "azetidine",
+    "oxetane"
+  ],
+  "mnemonic": "Aziridine = aza + a cyclopropane-sized triangle: smallest N-ring, strained enough to alkylate DNA.",
+  "needs_review": true
+}

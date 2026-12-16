@@ -1,0 +1,30 @@
+{
+  "id": "azide",
+  "name": "Azide",
+  "synonyms": [
+    "azido group"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*N=[N+]=[N-]",
+  "canonical_smiles": "*N=[N+]=[N-]",
+  "smarts": "[#6][NX2]=[NX2+]=[NX1-]",
+  "pronunciation": "AY-zide",
+  "what_it_is": "A linear chain of three nitrogens attached to carbon: R-N=N(+)=N(-) (R-N3).",
+  "disambiguation": "Count and place the nitrogens: azide = three N in a row on carbon (R-N3); a diazonium is two N (Ar-N2+, Ar-N#N+); a diazo group is two N bound through carbon with a C=N (R2C=N+=N-). Distinct from nitro (R-NO2), which is one N bearing two oxygens, not three nitrogens.",
+  "med_chem_notes": "A click-chemistry handle: reacts with alkynes (CuAAC or strain-promoted) to build a 1,2,3-triazole, widely used for bioconjugation and probe synthesis, and a masked amine (reducible, e.g. Staudinger). Rarely kept in a final drug: small/low-MW and metal azides are energetic, and the group is photo- and thermo-labile. Zidovudine (AZT) is the notable marketed exception.",
+  "example": {
+    "name": "Zidovudine",
+    "smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O",
+    "canonical_smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O"
+  },
+  "example_drugs": [
+    "Zidovudine"
+  ],
+  "related_groups": [
+    "triazole-1-2-3",
+    "nitro",
+    "tetrazole"
+  ],
+  "mnemonic": "Azide = three N's in a line (N3); click it onto an alkyne to snap together a 1,2,3-triazole.",
+  "needs_review": true
+}
