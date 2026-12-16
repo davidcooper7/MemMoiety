@@ -1,0 +1,34 @@
+{
+  "id": "benzothiophene",
+  "name": "Benzothiophene",
+  "synonyms": [
+    "benzo[b]thiophene",
+    "thianaphthene",
+    "1-benzothiophene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2sccc2c1",
+  "canonical_smiles": "c1ccc2sccc2c1",
+  "smarts": "c1ccc2sccc2c1",
+  "pronunciation": "ben-zoh-THY-oh-feen",
+  "what_it_is": "A benzene ring fused to a thiophene ring; the five-membered ring sulfur is thiophene-type (contributing a lone pair to the aromatic system).",
+  "disambiguation": "vs benzofuran (O in place of S) and indole (N-H in place of S); vs benzothiazole (the five-ring ALSO has an N at the 3-position, i.e. a fused 1,3-thiazole, whereas benzothiophene has only S); vs isobenzothiophene (benzo[c]). The thiophene-type S is essentially non-basic and only a very weak acceptor.",
+  "med_chem_notes": "Lipophilic aromatic, used as a naphthalene or indole bioisostere; the thiophene-type S is non-basic and only a very weak acceptor. Can undergo S-oxidation and arene-oxide metabolism. Appears in raloxifene and zileuton.",
+  "example": {
+    "name": "Zileuton",
+    "smiles": "CC(c1cc2ccccc2s1)N(O)C(N)=O",
+    "canonical_smiles": "CC(c1cc2ccccc2s1)N(O)C(N)=O"
+  },
+  "example_drugs": [
+    "Zileuton",
+    "Raloxifene"
+  ],
+  "related_groups": [
+    "thiophene",
+    "benzofuran",
+    "indole",
+    "benzothiazole"
+  ],
+  "mnemonic": "Benzothiophene = benzene + thiophene (S). Add an N to the five-ring and it becomes benzothiAZOLE.",
+  "needs_review": true
+}

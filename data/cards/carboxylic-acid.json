@@ -1,0 +1,35 @@
+{
+  "id": "carboxylic-acid",
+  "name": "Carboxylic acid",
+  "synonyms": [
+    "carboxyl group",
+    "carboxy"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)O",
+  "canonical_smiles": "*C(=O)O",
+  "smarts": "[#6][CX3](=[OX1])[OX2H1]",
+  "pronunciation": "kar-bok-SIL-ik ASS-id",
+  "what_it_is": "A carbonyl carbon bearing a hydroxyl (-C(=O)OH); the acyl-hydroxyl group that ionizes to a resonance-stabilized carboxylate.",
+  "disambiguation": "vs ester (-C(=O)OR: O-alkyl instead of O-H, not ionizable), amide (-C(=O)NR2), carbonate (O-C(=O)-O), carbamate (N-C(=O)-O). Its free, ionizable O-H (pKa ~4-5) and anionic carboxylate set it apart; vs the stronger sulfonic/phosphonic acids and vs hydroxamic acid (-C(=O)NHOH). Tetrazole and acylsulfonamide are classic carboxylate bioisosteres.",
+  "med_chem_notes": "Acidic (pKa ~4-5), anionic at physiological pH; strong H-bond donor and acceptor that boosts solubility but hurts passive permeability; liabilities include acyl glucuronidation (reactive metabolites) and high plasma-protein binding; often swapped for bioisosteres (tetrazole, acylsulfonamide, oxadiazolone).",
+  "example": {
+    "name": "Ibuprofen",
+    "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
+    "canonical_smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+  },
+  "example_drugs": [
+    "Ibuprofen",
+    "Naproxen",
+    "Aspirin"
+  ],
+  "related_groups": [
+    "tetrazole",
+    "acyl-sulfonamide",
+    "hydroxamic-acid",
+    "lactone",
+    "boronic-acid"
+  ],
+  "mnemonic": "COOH: the acid group that actually drops its proton at pH 7, giving the anionic carboxylate.",
+  "needs_review": true
+}

@@ -257,6 +257,40 @@
     "needs_review": true
   },
   {
+    "id": "benzofuran",
+    "name": "Benzofuran",
+    "synonyms": [
+      "benzo[b]furan",
+      "coumarone",
+      "1-benzofuran"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2occc2c1",
+    "canonical_smiles": "c1ccc2occc2c1",
+    "smarts": "c1ccc2occc2c1",
+    "pronunciation": "ben-zoh-FYOOR-an",
+    "what_it_is": "A benzene ring fused to a furan ring; the five-membered ring oxygen is furan-type (one lone pair in the aromatic system).",
+    "disambiguation": "vs benzothiophene (S in place of O) and indole (N-H in place of O); vs benzoxazole (the five-ring ALSO has an N at the 3-position, i.e. a fused 1,3-oxazole, whereas benzofuran has only O); vs isobenzofuran (benzo[c], O at the other position). The ring O is a weak H-bond acceptor and non-basic.",
+    "med_chem_notes": "Lipophilic and pi-excessive (electron-rich, like furan); weak H-bond acceptor at O; non-basic. Furan-type rings are a reactive-metabolite alert via epoxidation and ring-opening, and the benzofuran drugs amiodarone and benzbromarone both carry hepatotoxicity warnings, so treat the fused ring as a structural alert rather than a safe furan.",
+    "example": {
+      "name": "Amiodarone",
+      "smiles": "CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1",
+      "canonical_smiles": "CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1"
+    },
+    "example_drugs": [
+      "Amiodarone",
+      "Benzbromarone"
+    ],
+    "related_groups": [
+      "furan",
+      "benzothiophene",
+      "indole",
+      "benzoxazole"
+    ],
+    "mnemonic": "Benzofuran = benzene + furan (O). Swap O to S for benzothiophene, O to N-H for indole.",
+    "needs_review": true
+  },
+  {
     "id": "benzothiazole",
     "name": "Benzothiazole",
     "synonyms": [
@@ -287,6 +321,40 @@
       "isothiazole"
     ],
     "mnemonic": "benzoTHIAzole: THI = sulfur at 1, nitrogen across at 3 (thiazole's 1,3 under a benzo roof).",
+    "needs_review": true
+  },
+  {
+    "id": "benzothiophene",
+    "name": "Benzothiophene",
+    "synonyms": [
+      "benzo[b]thiophene",
+      "thianaphthene",
+      "1-benzothiophene"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2sccc2c1",
+    "canonical_smiles": "c1ccc2sccc2c1",
+    "smarts": "c1ccc2sccc2c1",
+    "pronunciation": "ben-zoh-THY-oh-feen",
+    "what_it_is": "A benzene ring fused to a thiophene ring; the five-membered ring sulfur is thiophene-type (contributing a lone pair to the aromatic system).",
+    "disambiguation": "vs benzofuran (O in place of S) and indole (N-H in place of S); vs benzothiazole (the five-ring ALSO has an N at the 3-position, i.e. a fused 1,3-thiazole, whereas benzothiophene has only S); vs isobenzothiophene (benzo[c]). The thiophene-type S is essentially non-basic and only a very weak acceptor.",
+    "med_chem_notes": "Lipophilic aromatic, used as a naphthalene or indole bioisostere; the thiophene-type S is non-basic and only a very weak acceptor. Can undergo S-oxidation and arene-oxide metabolism. Appears in raloxifene and zileuton.",
+    "example": {
+      "name": "Zileuton",
+      "smiles": "CC(c1cc2ccccc2s1)N(O)C(N)=O",
+      "canonical_smiles": "CC(c1cc2ccccc2s1)N(O)C(N)=O"
+    },
+    "example_drugs": [
+      "Zileuton",
+      "Raloxifene"
+    ],
+    "related_groups": [
+      "thiophene",
+      "benzofuran",
+      "indole",
+      "benzothiazole"
+    ],
+    "mnemonic": "Benzothiophene = benzene + thiophene (S). Add an N to the five-ring and it becomes benzothiAZOLE.",
     "needs_review": true
   },
   {
@@ -390,6 +458,41 @@
     ],
     "mnemonic": "Carbamate = ester O and amide N sharing one C=O (half ester, half amide).",
     "needs_review": false
+  },
+  {
+    "id": "carboxylic-acid",
+    "name": "Carboxylic acid",
+    "synonyms": [
+      "carboxyl group",
+      "carboxy"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*C(=O)O",
+    "canonical_smiles": "*C(=O)O",
+    "smarts": "[#6][CX3](=[OX1])[OX2H1]",
+    "pronunciation": "kar-bok-SIL-ik ASS-id",
+    "what_it_is": "A carbonyl carbon bearing a hydroxyl (-C(=O)OH); the acyl-hydroxyl group that ionizes to a resonance-stabilized carboxylate.",
+    "disambiguation": "vs ester (-C(=O)OR: O-alkyl instead of O-H, not ionizable), amide (-C(=O)NR2), carbonate (O-C(=O)-O), carbamate (N-C(=O)-O). Its free, ionizable O-H (pKa ~4-5) and anionic carboxylate set it apart; vs the stronger sulfonic/phosphonic acids and vs hydroxamic acid (-C(=O)NHOH). Tetrazole and acylsulfonamide are classic carboxylate bioisosteres.",
+    "med_chem_notes": "Acidic (pKa ~4-5), anionic at physiological pH; strong H-bond donor and acceptor that boosts solubility but hurts passive permeability; liabilities include acyl glucuronidation (reactive metabolites) and high plasma-protein binding; often swapped for bioisosteres (tetrazole, acylsulfonamide, oxadiazolone).",
+    "example": {
+      "name": "Ibuprofen",
+      "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
+      "canonical_smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+    },
+    "example_drugs": [
+      "Ibuprofen",
+      "Naproxen",
+      "Aspirin"
+    ],
+    "related_groups": [
+      "tetrazole",
+      "acyl-sulfonamide",
+      "hydroxamic-acid",
+      "lactone",
+      "boronic-acid"
+    ],
+    "mnemonic": "COOH: the acid group that actually drops its proton at pH 7, giving the anionic carboxylate.",
+    "needs_review": true
   },
   {
     "id": "disulfide",
@@ -709,6 +812,71 @@
       "benzoxazole"
     ],
     "mnemonic": "indAZole = benzene + pyrAZole; the 'az-az' flags the adjacent N-N.",
+    "needs_review": true
+  },
+  {
+    "id": "indole",
+    "name": "Indole",
+    "synonyms": [
+      "benzo[b]pyrrole",
+      "1H-indole"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2[nH]ccc2c1",
+    "canonical_smiles": "c1ccc2[nH]ccc2c1",
+    "smarts": "c1ccc2nccc2c1",
+    "pronunciation": "IN-dohl",
+    "what_it_is": "A benzene ring fused to a pyrrole ring; the five-membered ring carries a pyrrole-type N-H whose lone pair is part of the aromatic system.",
+    "disambiguation": "vs benzofuran (O in place of N-H) and benzothiophene (S in place of N-H); vs indazole (the five-ring has two adjacent N, i.e. benzo-fused pyrazole, whereas indole has one N); vs isoindole (benzo[c], N at the other five-ring position); vs indoline (2,3-dihydro, non-aromatic five-ring). The N-H is a weak H-bond donor and is NOT basic.",
+    "med_chem_notes": "Privileged, tryptamine-derived scaffold (serotonin, many CNS drugs). N-H is a weak H-bond donor, not a base; C3 is the most nucleophilic/electron-rich position and a common site of oxidative metabolism and potential reactive-metabolite liability.",
+    "example": {
+      "name": "Sumatriptan",
+      "smiles": "CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1",
+      "canonical_smiles": "CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1"
+    },
+    "example_drugs": [
+      "Sumatriptan",
+      "Indomethacin",
+      "Ondansetron"
+    ],
+    "related_groups": [
+      "pyrrole",
+      "indazole",
+      "benzofuran",
+      "benzothiophene"
+    ],
+    "mnemonic": "INdole = the one where the N-H is IN the five-ring (pyrrole-type) on a benzene.",
+    "needs_review": true
+  },
+  {
+    "id": "isoquinoline",
+    "name": "Isoquinoline",
+    "synonyms": [
+      "2-azanaphthalene",
+      "benzo[c]pyridine"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2cnccc2c1",
+    "canonical_smiles": "c1ccc2cnccc2c1",
+    "smarts": "c1ccc2cnccc2c1",
+    "pronunciation": "eye-so-KWIN-oh-leen",
+    "what_it_is": "Naphthalene with a ring CH replaced by N at the 2-position; the N is one atom away from the ring-fusion carbon (benzo[c]pyridine).",
+    "disambiguation": "vs quinoline, which is identical except the N is at the 1-position (adjacent to the fusion carbon); isoquinoline's N is at 2 (beta). Both are benzopyridines, so the ONLY difference is where the single N sits. The saturated, strongly basic version is tetrahydroisoquinoline (THIQ).",
+    "med_chem_notes": "Basic N (pKaH ~5.4, slightly more basic than quinoline) and H-bond acceptor; pi-deficient six-membered N. A privileged alkaloid scaffold: papaverine keeps the aromatic ring, and the Rho-kinase inhibitor fasudil is a modern example. Many isoquinoline drugs are in fact the saturated tetrahydroisoquinoline (THIQ), which is a strong aliphatic base - check the oxidation state.",
+    "example": {
+      "name": "Papaverine",
+      "smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC",
+      "canonical_smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC"
+    },
+    "example_drugs": [
+      "Papaverine",
+      "Fasudil"
+    ],
+    "related_groups": [
+      "quinoline",
+      "pyridine"
+    ],
+    "mnemonic": "ISO = the N is shifted off the fusion to the 2-position (beta).",
     "needs_review": true
   },
   {
@@ -1212,6 +1380,40 @@
     "needs_review": false
   },
   {
+    "id": "piperidine",
+    "name": "Piperidine",
+    "synonyms": [
+      "hexahydropyridine",
+      "azinane"
+    ],
+    "class": "saturated N-heterocycle",
+    "smiles": "C1CCNCC1",
+    "canonical_smiles": "C1CCNCC1",
+    "smarts": "[NX3r6]1[CX4r6][CX4r6][CX4r6][CX4r6][CX4r6]1",
+    "pronunciation": "pih-PEH-rih-deen",
+    "what_it_is": "A fully saturated six-membered ring with one N-H adopting a chair; a cyclic secondary aliphatic amine (reduced pyridine).",
+    "disambiguation": "vs pyridine (aromatic, weakly basic pKaH ~5) - piperidine is saturated and strongly basic (pKaH ~11.1). vs pyrrolidine (five-membered saturated amine), morpholine (an O at the 4-position drops basicity to pKaH ~8.4), piperazine (a second N at the 4-position), azepane (seven-membered).",
+    "med_chem_notes": "Strong aliphatic base (pKaH ~11.1), cationic at physiological pH (aids solubility); extremely common scaffold with equatorial/axial substituent control; basic amines bring hERG, P-gp efflux, and CYP2D6 liabilities; N-H is a donor/acceptor.",
+    "example": {
+      "name": "Haloperidol",
+      "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+      "canonical_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1"
+    },
+    "example_drugs": [
+      "Haloperidol",
+      "Fentanyl",
+      "Donepezil"
+    ],
+    "related_groups": [
+      "pyridine",
+      "pyrrolidine",
+      "morpholine",
+      "piperazine"
+    ],
+    "mnemonic": "Piperidine = the pepper ring (piperine); saturated six-ring, basic amine, i.e. reduced pyridine.",
+    "needs_review": true
+  },
+  {
     "id": "purine",
     "name": "Purine",
     "synonyms": [
@@ -1343,6 +1545,40 @@
     "needs_review": false
   },
   {
+    "id": "pyridine",
+    "name": "Pyridine",
+    "synonyms": [
+      "azabenzene"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "c1ccncc1",
+    "canonical_smiles": "c1ccncc1",
+    "smarts": "c1ccncc1",
+    "pronunciation": "PEER-ih-deen",
+    "what_it_is": "Benzene with one ring CH replaced by N; aromatic six-membered ring whose N lone pair sits in an in-plane sp2 orbital and is not part of the aromatic sextet.",
+    "disambiguation": "One ring N only: vs pyrimidine (N at 1,3), pyridazine (adjacent N at 1,2), pyrazine (N at 1,4), 1,3,5-triazine (three N). vs pyrrole: pyridine's lone pair is in-plane (not donated to the ring), so pyridine is pi-deficient and basic (pKaH ~5.2), whereas pyrrole donates its N lone pair into the ring, making it pi-excessive and non-basic.",
+    "med_chem_notes": "Weakly basic (pKaH ~5.2) and a good in-plane H-bond acceptor at N; pi-deficient relative to benzene; improves aqueous solubility. The N lone pair can coordinate CYP heme iron, a recognised source of CYP inhibition and drug-drug interactions, and the ring can undergo N-oxidation. At pKaH ~5.2 the ring is largely neutral at physiological pH, so pyridine alone is not the basic centre that drives hERG binding.",
+    "example": {
+      "name": "Isoniazid",
+      "smiles": "NNC(=O)c1ccncc1",
+      "canonical_smiles": "NNC(=O)c1ccncc1"
+    },
+    "example_drugs": [
+      "Isoniazid",
+      "Imatinib",
+      "Nicotine"
+    ],
+    "related_groups": [
+      "pyrimidine",
+      "pyridazine",
+      "pyrazine",
+      "pyrrole",
+      "piperidine"
+    ],
+    "mnemonic": "Pyridine = one N in a benzene ring, and its lone pair points OUT in the plane, so it stays a base.",
+    "needs_review": true
+  },
+  {
     "id": "pyrimidine",
     "name": "Pyrimidine",
     "synonyms": [
@@ -1409,6 +1645,41 @@
     "needs_review": false
   },
   {
+    "id": "pyrrolidine",
+    "name": "Pyrrolidine",
+    "synonyms": [
+      "tetrahydropyrrole",
+      "azolidine"
+    ],
+    "class": "saturated N-heterocycle",
+    "smiles": "C1CCNC1",
+    "canonical_smiles": "C1CCNC1",
+    "smarts": "[NX3r5]1[CX4r5][CX4r5][CX4r5][CX4r5]1",
+    "pronunciation": "pih-ROL-ih-deen",
+    "what_it_is": "A fully saturated five-membered ring with one N-H; i.e. a cyclic secondary aliphatic amine (reduced pyrrole).",
+    "disambiguation": "vs pyrrole (flat, aromatic, non-basic N-H donor) - pyrrolidine is saturated, puckered, and a strong aliphatic base (pKaH ~11.3). vs piperidine (the six-membered saturated amine), azetidine (four-membered), aziridine (three-membered). Proline is pyrrolidine-2-carboxylic acid.",
+    "med_chem_notes": "Strong aliphatic base when the nitrogen is free (pKaH ~11.3), cationic at physiological pH; adds sp3/3D character and defined exit vectors via ring pucker; N is an H-bond donor/acceptor. Basic + lipophilic analogs carry the usual hERG and clearance risks. Acylating the nitrogen removes the basicity entirely, which is why the proline-derived pyrrolidines of captopril and enalapril are neutral amides.",
+    "example": {
+      "name": "Nicotine",
+      "smiles": "CN1CCC[C@H]1c1cccnc1",
+      "canonical_smiles": "CN1CCC[C@H]1c1cccnc1"
+    },
+    "example_drugs": [
+      "Nicotine",
+      "Captopril",
+      "Enalapril"
+    ],
+    "related_groups": [
+      "pyrrole",
+      "piperidine",
+      "azetidine",
+      "morpholine",
+      "piperazine"
+    ],
+    "mnemonic": "Pyrrolidine = pyrrole + hydrogens: saturated five-ring, now a basic amine instead of an aromatic.",
+    "needs_review": true
+  },
+  {
     "id": "quinazoline",
     "name": "Quinazoline",
     "synonyms": [
@@ -1440,6 +1711,40 @@
       "purine"
     ],
     "mnemonic": "quinAZoline = pyrimidine fused: the 'az' pair sits 1,3, same spacing as pyrimidine.",
+    "needs_review": true
+  },
+  {
+    "id": "quinoline",
+    "name": "Quinoline",
+    "synonyms": [
+      "1-azanaphthalene",
+      "benzo[b]pyridine"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2ncccc2c1",
+    "canonical_smiles": "c1ccc2ncccc2c1",
+    "smarts": "c1ccc2ncccc2c1",
+    "pronunciation": "KWIN-oh-leen",
+    "what_it_is": "Naphthalene with one ring CH replaced by N at the 1-position (benzo-fused pyridine); the N keeps an in-plane, basic lone pair.",
+    "disambiguation": "vs isoquinoline (N at the 2-position; quinoline's N is at 1, adjacent to the ring-fusion carbon). vs quinazoline (two N at 1,3), quinoxaline (two N at 1,4), cinnoline (two adjacent N at 1,2). vs indole, whose N sits in a five-membered ring and is an N-H donor; quinoline is all six-membered with a basic, acceptor N (pKaH ~4.9).",
+    "med_chem_notes": "Basic N (pKaH ~4.9) and H-bond acceptor; pi-deficient like pyridine; the N can chelate metal ions. A classic antiparasitic and antibacterial scaffold: chloroquine and quinine carry the aromatic ring, and montelukast and bedaquiline are modern examples. Note that the fluoroquinolone antibacterials are 4-quinolones, the 4-oxo-1,4-dihydro form, not this fully aromatic parent.",
+    "example": {
+      "name": "Chloroquine",
+      "smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+      "canonical_smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12"
+    },
+    "example_drugs": [
+      "Chloroquine",
+      "Montelukast",
+      "Bedaquiline"
+    ],
+    "related_groups": [
+      "isoquinoline",
+      "pyridine",
+      "quinazoline",
+      "quinoxaline"
+    ],
+    "mnemonic": "QuiNoline: N at position 1 (alpha, right next to the fusion). IsoquiNoline slides it one over to 2.",
     "needs_review": true
   },
   {
@@ -1953,6 +2258,37 @@
       "pentafluorosulfanyl"
     ],
     "mnemonic": "OCF3 is a methoxy gone cold: same oxygen link, but the three F flip it from ring-activating donor to electron-withdrawing - and the CF3 twists out of the ring plane.",
+    "needs_review": true
+  },
+  {
+    "id": "trifluoromethyl",
+    "name": "Trifluoromethyl",
+    "synonyms": [
+      "CF3 group"
+    ],
+    "class": "fluorine motif",
+    "smiles": "*C(F)(F)F",
+    "canonical_smiles": "*C(F)(F)F",
+    "smarts": "[#6][CX4](F)(F)F",
+    "pronunciation": "try-floor-oh-METH-ill",
+    "what_it_is": "A methyl group with all three hydrogens replaced by fluorine (-CF3), bonded directly to a carbon or aryl ring.",
+    "disambiguation": "vs trifluoromethoxy (-OCF3: an oxygen links the CF3 to the ring, raising lipophilicity and changing electronics/conformation), difluoromethyl (-CF2H, which IS a weak H-bond donor), and pentafluorosulfanyl (-SF5, bulkier and more strongly withdrawing). The key contrast is direct C-CF3 versus O-CF3.",
+    "med_chem_notes": "Strongly electron-withdrawing (-I) and lipophilic (raises logP/logD); metabolically robust, so it is used to block oxidative soft spots and to tune pKa and potency; it is NOT an H-bond donor (unlike CF2H).",
+    "example": {
+      "name": "Celecoxib",
+      "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+      "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+    },
+    "example_drugs": [
+      "Celecoxib",
+      "Fluoxetine",
+      "Sitagliptin"
+    ],
+    "related_groups": [
+      "trifluoromethoxy",
+      "pentafluorosulfanyl"
+    ],
+    "mnemonic": "CF3 = three F's straight on the carbon; insert an O and you get trifluoromethOxy.",
     "needs_review": true
   },
   {

@@ -1,0 +1,34 @@
+{
+  "id": "piperidine",
+  "name": "Piperidine",
+  "synonyms": [
+    "hexahydropyridine",
+    "azinane"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CCNCC1",
+  "canonical_smiles": "C1CCNCC1",
+  "smarts": "[NX3r6]1[CX4r6][CX4r6][CX4r6][CX4r6][CX4r6]1",
+  "pronunciation": "pih-PEH-rih-deen",
+  "what_it_is": "A fully saturated six-membered ring with one N-H adopting a chair; a cyclic secondary aliphatic amine (reduced pyridine).",
+  "disambiguation": "vs pyridine (aromatic, weakly basic pKaH ~5) - piperidine is saturated and strongly basic (pKaH ~11.1). vs pyrrolidine (five-membered saturated amine), morpholine (an O at the 4-position drops basicity to pKaH ~8.4), piperazine (a second N at the 4-position), azepane (seven-membered).",
+  "med_chem_notes": "Strong aliphatic base (pKaH ~11.1), cationic at physiological pH (aids solubility); extremely common scaffold with equatorial/axial substituent control; basic amines bring hERG, P-gp efflux, and CYP2D6 liabilities; N-H is a donor/acceptor.",
+  "example": {
+    "name": "Haloperidol",
+    "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",
+    "canonical_smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1"
+  },
+  "example_drugs": [
+    "Haloperidol",
+    "Fentanyl",
+    "Donepezil"
+  ],
+  "related_groups": [
+    "pyridine",
+    "pyrrolidine",
+    "morpholine",
+    "piperazine"
+  ],
+  "mnemonic": "Piperidine = the pepper ring (piperine); saturated six-ring, basic amine, i.e. reduced pyridine.",
+  "needs_review": true
+}

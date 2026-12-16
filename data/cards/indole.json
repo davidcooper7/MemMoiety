@@ -1,0 +1,34 @@
+{
+  "id": "indole",
+  "name": "Indole",
+  "synonyms": [
+    "benzo[b]pyrrole",
+    "1H-indole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2[nH]ccc2c1",
+  "canonical_smiles": "c1ccc2[nH]ccc2c1",
+  "smarts": "c1ccc2nccc2c1",
+  "pronunciation": "IN-dohl",
+  "what_it_is": "A benzene ring fused to a pyrrole ring; the five-membered ring carries a pyrrole-type N-H whose lone pair is part of the aromatic system.",
+  "disambiguation": "vs benzofuran (O in place of N-H) and benzothiophene (S in place of N-H); vs indazole (the five-ring has two adjacent N, i.e. benzo-fused pyrazole, whereas indole has one N); vs isoindole (benzo[c], N at the other five-ring position); vs indoline (2,3-dihydro, non-aromatic five-ring). The N-H is a weak H-bond donor and is NOT basic.",
+  "med_chem_notes": "Privileged, tryptamine-derived scaffold (serotonin, many CNS drugs). N-H is a weak H-bond donor, not a base; C3 is the most nucleophilic/electron-rich position and a common site of oxidative metabolism and potential reactive-metabolite liability.",
+  "example": {
+    "name": "Sumatriptan",
+    "smiles": "CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1",
+    "canonical_smiles": "CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1"
+  },
+  "example_drugs": [
+    "Sumatriptan",
+    "Indomethacin",
+    "Ondansetron"
+  ],
+  "related_groups": [
+    "pyrrole",
+    "indazole",
+    "benzofuran",
+    "benzothiophene"
+  ],
+  "mnemonic": "INdole = the one where the N-H is IN the five-ring (pyrrole-type) on a benzene.",
+  "needs_review": true
+}

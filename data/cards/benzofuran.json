@@ -1,0 +1,34 @@
+{
+  "id": "benzofuran",
+  "name": "Benzofuran",
+  "synonyms": [
+    "benzo[b]furan",
+    "coumarone",
+    "1-benzofuran"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2occc2c1",
+  "canonical_smiles": "c1ccc2occc2c1",
+  "smarts": "c1ccc2occc2c1",
+  "pronunciation": "ben-zoh-FYOOR-an",
+  "what_it_is": "A benzene ring fused to a furan ring; the five-membered ring oxygen is furan-type (one lone pair in the aromatic system).",
+  "disambiguation": "vs benzothiophene (S in place of O) and indole (N-H in place of O); vs benzoxazole (the five-ring ALSO has an N at the 3-position, i.e. a fused 1,3-oxazole, whereas benzofuran has only O); vs isobenzofuran (benzo[c], O at the other position). The ring O is a weak H-bond acceptor and non-basic.",
+  "med_chem_notes": "Lipophilic and pi-excessive (electron-rich, like furan); weak H-bond acceptor at O; non-basic. Furan-type rings are a reactive-metabolite alert via epoxidation and ring-opening, and the benzofuran drugs amiodarone and benzbromarone both carry hepatotoxicity warnings, so treat the fused ring as a structural alert rather than a safe furan.",
+  "example": {
+    "name": "Amiodarone",
+    "smiles": "CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1",
+    "canonical_smiles": "CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1"
+  },
+  "example_drugs": [
+    "Amiodarone",
+    "Benzbromarone"
+  ],
+  "related_groups": [
+    "furan",
+    "benzothiophene",
+    "indole",
+    "benzoxazole"
+  ],
+  "mnemonic": "Benzofuran = benzene + furan (O). Swap O to S for benzothiophene, O to N-H for indole.",
+  "needs_review": true
+}

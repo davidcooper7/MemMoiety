@@ -1,0 +1,35 @@
+{
+  "id": "pyrrolidine",
+  "name": "Pyrrolidine",
+  "synonyms": [
+    "tetrahydropyrrole",
+    "azolidine"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CCNC1",
+  "canonical_smiles": "C1CCNC1",
+  "smarts": "[NX3r5]1[CX4r5][CX4r5][CX4r5][CX4r5]1",
+  "pronunciation": "pih-ROL-ih-deen",
+  "what_it_is": "A fully saturated five-membered ring with one N-H; i.e. a cyclic secondary aliphatic amine (reduced pyrrole).",
+  "disambiguation": "vs pyrrole (flat, aromatic, non-basic N-H donor) - pyrrolidine is saturated, puckered, and a strong aliphatic base (pKaH ~11.3). vs piperidine (the six-membered saturated amine), azetidine (four-membered), aziridine (three-membered). Proline is pyrrolidine-2-carboxylic acid.",
+  "med_chem_notes": "Strong aliphatic base when the nitrogen is free (pKaH ~11.3), cationic at physiological pH; adds sp3/3D character and defined exit vectors via ring pucker; N is an H-bond donor/acceptor. Basic + lipophilic analogs carry the usual hERG and clearance risks. Acylating the nitrogen removes the basicity entirely, which is why the proline-derived pyrrolidines of captopril and enalapril are neutral amides.",
+  "example": {
+    "name": "Nicotine",
+    "smiles": "CN1CCC[C@H]1c1cccnc1",
+    "canonical_smiles": "CN1CCC[C@H]1c1cccnc1"
+  },
+  "example_drugs": [
+    "Nicotine",
+    "Captopril",
+    "Enalapril"
+  ],
+  "related_groups": [
+    "pyrrole",
+    "piperidine",
+    "azetidine",
+    "morpholine",
+    "piperazine"
+  ],
+  "mnemonic": "Pyrrolidine = pyrrole + hydrogens: saturated five-ring, now a basic amine instead of an aromatic.",
+  "needs_review": true
+}

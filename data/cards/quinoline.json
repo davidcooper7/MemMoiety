@@ -1,0 +1,34 @@
+{
+  "id": "quinoline",
+  "name": "Quinoline",
+  "synonyms": [
+    "1-azanaphthalene",
+    "benzo[b]pyridine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2ncccc2c1",
+  "canonical_smiles": "c1ccc2ncccc2c1",
+  "smarts": "c1ccc2ncccc2c1",
+  "pronunciation": "KWIN-oh-leen",
+  "what_it_is": "Naphthalene with one ring CH replaced by N at the 1-position (benzo-fused pyridine); the N keeps an in-plane, basic lone pair.",
+  "disambiguation": "vs isoquinoline (N at the 2-position; quinoline's N is at 1, adjacent to the ring-fusion carbon). vs quinazoline (two N at 1,3), quinoxaline (two N at 1,4), cinnoline (two adjacent N at 1,2). vs indole, whose N sits in a five-membered ring and is an N-H donor; quinoline is all six-membered with a basic, acceptor N (pKaH ~4.9).",
+  "med_chem_notes": "Basic N (pKaH ~4.9) and H-bond acceptor; pi-deficient like pyridine; the N can chelate metal ions. A classic antiparasitic and antibacterial scaffold: chloroquine and quinine carry the aromatic ring, and montelukast and bedaquiline are modern examples. Note that the fluoroquinolone antibacterials are 4-quinolones, the 4-oxo-1,4-dihydro form, not this fully aromatic parent.",
+  "example": {
+    "name": "Chloroquine",
+    "smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
+    "canonical_smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12"
+  },
+  "example_drugs": [
+    "Chloroquine",
+    "Montelukast",
+    "Bedaquiline"
+  ],
+  "related_groups": [
+    "isoquinoline",
+    "pyridine",
+    "quinazoline",
+    "quinoxaline"
+  ],
+  "mnemonic": "QuiNoline: N at position 1 (alpha, right next to the fusion). IsoquiNoline slides it one over to 2.",
+  "needs_review": true
+}

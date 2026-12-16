@@ -1,0 +1,31 @@
+{
+  "id": "isoquinoline",
+  "name": "Isoquinoline",
+  "synonyms": [
+    "2-azanaphthalene",
+    "benzo[c]pyridine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2cnccc2c1",
+  "canonical_smiles": "c1ccc2cnccc2c1",
+  "smarts": "c1ccc2cnccc2c1",
+  "pronunciation": "eye-so-KWIN-oh-leen",
+  "what_it_is": "Naphthalene with a ring CH replaced by N at the 2-position; the N is one atom away from the ring-fusion carbon (benzo[c]pyridine).",
+  "disambiguation": "vs quinoline, which is identical except the N is at the 1-position (adjacent to the fusion carbon); isoquinoline's N is at 2 (beta). Both are benzopyridines, so the ONLY difference is where the single N sits. The saturated, strongly basic version is tetrahydroisoquinoline (THIQ).",
+  "med_chem_notes": "Basic N (pKaH ~5.4, slightly more basic than quinoline) and H-bond acceptor; pi-deficient six-membered N. A privileged alkaloid scaffold: papaverine keeps the aromatic ring, and the Rho-kinase inhibitor fasudil is a modern example. Many isoquinoline drugs are in fact the saturated tetrahydroisoquinoline (THIQ), which is a strong aliphatic base - check the oxidation state.",
+  "example": {
+    "name": "Papaverine",
+    "smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC",
+    "canonical_smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC"
+  },
+  "example_drugs": [
+    "Papaverine",
+    "Fasudil"
+  ],
+  "related_groups": [
+    "quinoline",
+    "pyridine"
+  ],
+  "mnemonic": "ISO = the N is shifted off the fusion to the 2-position (beta).",
+  "needs_review": true
+}

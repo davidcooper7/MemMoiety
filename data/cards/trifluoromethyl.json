@@ -1,0 +1,31 @@
+{
+  "id": "trifluoromethyl",
+  "name": "Trifluoromethyl",
+  "synonyms": [
+    "CF3 group"
+  ],
+  "class": "fluorine motif",
+  "smiles": "*C(F)(F)F",
+  "canonical_smiles": "*C(F)(F)F",
+  "smarts": "[#6][CX4](F)(F)F",
+  "pronunciation": "try-floor-oh-METH-ill",
+  "what_it_is": "A methyl group with all three hydrogens replaced by fluorine (-CF3), bonded directly to a carbon or aryl ring.",
+  "disambiguation": "vs trifluoromethoxy (-OCF3: an oxygen links the CF3 to the ring, raising lipophilicity and changing electronics/conformation), difluoromethyl (-CF2H, which IS a weak H-bond donor), and pentafluorosulfanyl (-SF5, bulkier and more strongly withdrawing). The key contrast is direct C-CF3 versus O-CF3.",
+  "med_chem_notes": "Strongly electron-withdrawing (-I) and lipophilic (raises logP/logD); metabolically robust, so it is used to block oxidative soft spots and to tune pKa and potency; it is NOT an H-bond donor (unlike CF2H).",
+  "example": {
+    "name": "Celecoxib",
+    "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",
+    "canonical_smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1"
+  },
+  "example_drugs": [
+    "Celecoxib",
+    "Fluoxetine",
+    "Sitagliptin"
+  ],
+  "related_groups": [
+    "trifluoromethoxy",
+    "pentafluorosulfanyl"
+  ],
+  "mnemonic": "CF3 = three F's straight on the carbon; insert an O and you get trifluoromethOxy.",
+  "needs_review": true
+}
