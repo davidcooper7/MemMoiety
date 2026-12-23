@@ -1,0 +1,36 @@
+{
+  "id": "benzisoxazole",
+  "name": "1,2-Benzisoxazole",
+  "synonyms": [
+    "benzo[d]isoxazole",
+    "1,2-benzoxazole",
+    "indoxazene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "o1ncc2ccccc12",
+  "canonical_smiles": "c1ccc2oncc2c1",
+  "smarts": "o1ncc2ccccc12",
+  "pronunciation": "ben-zye-SOX-uh-zole",
+  "what_it_is": "Benzene fused to an isoxazole with the ring oxygen (O1) and nitrogen (N2) adjacent, the O bonded to the ring-fusion carbon.",
+  "disambiguation": "vs benzoxazole: benzoxazole is O1/N3 (O and N 1,3, both bonded to the fusion carbons with C2 between them - an O-C=N amidine-type carbon); 1,2-benzisoxazole has the O-N bond adjacent (1,2) and at the ring fusion. vs 2,1-benzisoxazole (anthranil / benzo[c]isoxazole): the N-O ordering is reversed (N1/O2). vs indazole / benzisothiazole: N-N or S-N in place of the O-N. The weak N-O bond is the defining, reducible feature.",
+  "med_chem_notes": "The N-O bond is a reductive/metabolic liability (a masked ortho-hydroxyaryl ketone/oxime). Ring N is essentially non-basic. C3 is the standard attachment point - the 3-substituted scaffold of risperidone, paliperidone, iloperidone, and zonisamide (a 1,2-benzisoxazole-3-methanesulfonamide).",
+  "example": {
+    "name": "Zonisamide",
+    "smiles": "NS(=O)(=O)Cc1noc2ccccc12",
+    "canonical_smiles": "NS(=O)(=O)Cc1noc2ccccc12"
+  },
+  "example_drugs": [
+    "Zonisamide",
+    "Risperidone",
+    "Paliperidone"
+  ],
+  "related_groups": [
+    "isoxazole",
+    "benzoxazole",
+    "benzisothiazole",
+    "indazole",
+    "benzofuran"
+  ],
+  "mnemonic": "Benz-ISO-xazole: iso = O and N shoulder-to-shoulder (1,2); plain benzoxazole spreads them 1,3 with a carbon between.",
+  "needs_review": true
+}

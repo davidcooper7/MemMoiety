@@ -1,0 +1,35 @@
+{
+  "id": "pyrrolopyrimidine",
+  "name": "Pyrrolo[2,3-d]pyrimidine (7-deazapurine)",
+  "synonyms": [
+    "7-deazapurine",
+    "pyrrolo[2,3-d]pyrimidine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "C1=CC2=C(N1)N=CN=C2",
+  "canonical_smiles": "c1ncc2cc[nH]c2n1",
+  "smarts": "c1ncnc2nccc12",
+  "pronunciation": "PIR-oh-lo-py-RIM-i-deen",
+  "what_it_is": "A pyrrole ring fused to a pyrimidine; equivalently purine with the imidazole N7 replaced by carbon (a '7-deazapurine').",
+  "disambiguation": "vs purine (purine's 5-ring is an imidazole with an extra ring N; swapping N7->CH removes one H-bond acceptor and a tautomer); vs pyrazolo[3,4-d]pyrimidine (its 5-ring has two adjacent N, N-N, vs pyrrole's single N-H); vs 7-azaindole (pyrrole fused to a pyridine -- only one ring N besides the pyrrole N-H, not a pyrimidine).",
+  "med_chem_notes": "Privileged ATP-mimetic kinase hinge-binding scaffold: the pyrimidine N1 (acceptor) and pyrrole N-H (donor) mimic adenine's hinge contacts. Also the deazapurine of many nucleoside analogs.",
+  "example": {
+    "name": "Tofacitinib",
+    "smiles": "C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1ncnc2[nH]ccc12",
+    "canonical_smiles": "C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1ncnc2[nH]ccc12"
+  },
+  "example_drugs": [
+    "Tofacitinib",
+    "Ruxolitinib",
+    "Pemetrexed"
+  ],
+  "related_groups": [
+    "purine",
+    "pyrimidine",
+    "azaindole-7",
+    "imidazopyridine-1-2-a",
+    "pyrrole"
+  ],
+  "mnemonic": "7-deazapurine: take purine and knock out N7 (aza -> carbon). 'Pyrrolo' = a plain N-H 5-ring (no second N, unlike pyrazolo).",
+  "needs_review": true
+}

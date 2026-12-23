@@ -1,0 +1,36 @@
+{
+  "id": "amine",
+  "name": "Amine (aliphatic)",
+  "synonyms": [
+    "aliphatic amine",
+    "alkylamine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*N(*)*",
+  "canonical_smiles": "*N(*)*",
+  "smarts": "[NX3;!$(N[#6]=[OX1,SX1,NX2]);!$(N[SX4](=[OX1])=[OX1]);!$(Nc);!$(N=*);!$(N[OX2])][CX4]",
+  "pronunciation": "uh-MEEN",
+  "what_it_is": "An sp3 nitrogen with a lone pair bonded to carbon(s) and/or H (R-NH2, R2NH, R3N), not conjugated to a carbonyl or an aromatic ring.",
+  "disambiguation": "vs amide (an amide N sits on a carbonyl and loses its basicity; an amine N does not); vs aniline (aryl amine -- conjugation into the ring drops basicity by ~6 log units); vs ammonium/quaternary N (fully substituted, permanently cationic, no lone pair). Aliphatic amine conjugate-acid pKaH ~10-11.",
+  "med_chem_notes": "Basic (pKaH ~9.5-11 for alkyl 1deg/2deg/3deg), so largely protonated/cationic at pH 7.4 -> aids aqueous solubility and salt formation, but the cation can drive hERG binding and phospholipidosis and lower passive permeability. Strong H-bond donor and acceptor.",
+  "example": {
+    "name": "Diphenhydramine",
+    "smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1",
+    "canonical_smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1"
+  },
+  "example_drugs": [
+    "Diphenhydramine",
+    "Propranolol",
+    "Amlodipine"
+  ],
+  "related_groups": [
+    "aniline",
+    "amide",
+    "amidine",
+    "guanidine",
+    "piperidine",
+    "pyrrolidine"
+  ],
+  "mnemonic": "Amine = a free, basic N (pKaH ~10). Hang it on a C=O (amide) or a ring (aniline) and it loses its base.",
+  "needs_review": true
+}

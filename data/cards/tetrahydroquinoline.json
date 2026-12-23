@@ -1,0 +1,32 @@
+{
+  "id": "tetrahydroquinoline",
+  "name": "1,2,3,4-Tetrahydroquinoline",
+  "synonyms": [
+    "1,2,3,4-tetrahydroquinoline",
+    "THQ"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CCc2ccccc2N1",
+  "canonical_smiles": "c1ccc2c(c1)CCCN2",
+  "smarts": "[CX4]1[CX4][CX4]c2ccccc2[NX3]1",
+  "pronunciation": "TET-ruh-HY-droh-KWIN-oh-leen",
+  "what_it_is": "Quinoline with the pyridine ring reduced (positions 1-4 saturated): a benzene ortho-fused to a piperidine-like ring whose nitrogen is bonded directly to the benzene (an aniline nitrogen).",
+  "disambiguation": "vs quinoline (fully aromatic, sp2 pyridine-type N); vs 1,2,3,4-tetrahydroisoquinoline (THIQ -- the N is one position further from the fusion, a benzylic-region aliphatic amine, pKaH ~9); vs indoline (5-membered saturated ring). THQ's N is an aniline (aryl-N), so only weakly basic (pKaH ~5), unlike THIQ's much more basic amine.",
+  "med_chem_notes": "Aniline-type secondary amine, pKaH ~5 -- largely neutral at pH 7.4; the N-aryl aniline is a potential metabolic/idiosyncratic-tox consideration. The saturated ring adds sp3 character and a stereocenter at C2 when substituted; a common screening/scaffold core (e.g. oxamniquine).",
+  "example": {
+    "name": "Oxamniquine",
+    "smiles": "CC(C)NCC1CCc2cc(CO)c([N+](=O)[O-])cc2N1",
+    "canonical_smiles": "CC(C)NCC1CCc2cc(CO)c([N+](=O)[O-])cc2N1"
+  },
+  "example_drugs": [
+    "Oxamniquine"
+  ],
+  "related_groups": [
+    "quinoline",
+    "tetrahydroisoquinoline",
+    "indoline",
+    "aniline"
+  ],
+  "mnemonic": "THQ = quinoline's N-ring hydrogenated; the N touches the benzene (aniline) so it is a weak base -- contrast THIQ, where N is one carbon out and much more basic.",
+  "needs_review": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "thienopyridine",
+  "name": "Thienopyridine",
+  "synonyms": [
+    "thieno[3,2-c]pyridine",
+    "4,5,6,7-tetrahydrothieno[3,2-c]pyridine",
+    "thieno[2,3-b]pyridine"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "C1Cc2ccsc2CN1",
+  "canonical_smiles": "c1cc2c(s1)CNCC2",
+  "smarts": "[CX4]1[CX4]c2sccc2[CX4][NX3]1",
+  "pronunciation": "thee-EE-no-PEER-ih-deen",
+  "what_it_is": "A thiophene fused to a pyridine ring. In medicinal chemistry 'the thienopyridines' are the antiplatelet class built on a 4,5,6,7-tetrahydrothieno[3,2-c]pyridine (saturated N-ring); fully aromatic thieno[x,y-z]pyridine isomers also serve as scaffolds.",
+  "disambiguation": "vs thienopyrimidine (TWO N in the 6-ring -- a pyrimidine kinase-hinge scaffold; thienopyridine has one ring N); vs tetrahydroisoquinoline (benzo, not thiophene, fused); vs benzothiophene (no ring N). Several fusion isomers exist ([2,3-b], [3,2-b], [2,3-c], [3,2-c]); the P2Y12 drugs are specifically the tetrahydro-[3,2-c].",
+  "med_chem_notes": "The antiplatelet thienopyridines (ticlopidine, clopidogrel, prasugrel) are PRODRUGS -- CYP oxidation opens the thiophene to a reactive thiol that covalently blocks P2Y12. Flags: CYP2C19 variability (clopidogrel), thiophene bioactivation/idiosyncratic tox. The saturated ring N is a basic aliphatic amine.",
+  "example": {
+    "name": "Clopidogrel",
+    "smiles": "COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1",
+    "canonical_smiles": "COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1"
+  },
+  "example_drugs": [
+    "Clopidogrel",
+    "Ticlopidine",
+    "Prasugrel"
+  ],
+  "related_groups": [
+    "thienopyrimidine",
+    "thiophene",
+    "pyridine",
+    "tetrahydroisoquinoline"
+  ],
+  "mnemonic": "Thieno (S 5-ring) + pyridine (one N 6-ring); the antiplatelet 'thienopyridines' are the SATURATED [3,2-c] prodrugs that unmask a thiol onto P2Y12.",
+  "needs_review": true
+}

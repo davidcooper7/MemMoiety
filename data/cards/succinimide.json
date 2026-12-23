@@ -1,0 +1,33 @@
+{
+  "id": "succinimide",
+  "name": "Succinimide",
+  "synonyms": [
+    "pyrrolidine-2,5-dione",
+    "butanimide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CCC(=O)N1",
+  "canonical_smiles": "O=C1CCC(=O)N1",
+  "smarts": "[OX1]=[CX3]1[CX4][CX4][CX3](=[OX1])[NX3]1",
+  "pronunciation": "suk-SIN-ih-mide",
+  "what_it_is": "A five-membered cyclic imide -- two carbonyls flanking one nitrogen (the cyclic imide of succinic acid), with a saturated -CH2-CH2- backbone.",
+  "disambiguation": "vs maleimide (same ring but a C=C between the carbonyls -- a Michael-acceptor warhead; succinimide is saturated/non-electrophilic); vs glutarimide (6-membered imide); vs phthalimide (benzo-fused imide); vs a simple lactam (only ONE carbonyl on N). Signature: a saturated 5-ring with two carbonyls on one N and no alkene.",
+  "med_chem_notes": "Imide N-H weakly acidic (pKa ~9.5). Non-electrophilic, unlike maleimide. Anticonvulsants (ethosuximide, methsuximide); N-hydroxysuccinimide (NHS) esters are the standard amine-coupling reagents. Also forms as the aspartate-isomerization intermediate in peptide backbone degradation.",
+  "example": {
+    "name": "Ethosuximide",
+    "smiles": "CCC1(C)CC(=O)NC1=O",
+    "canonical_smiles": "CCC1(C)CC(=O)NC1=O"
+  },
+  "example_drugs": [
+    "Ethosuximide",
+    "Methsuximide"
+  ],
+  "related_groups": [
+    "maleimide",
+    "glutarimide",
+    "phthalimide",
+    "lactam"
+  ],
+  "mnemonic": "Succinimide = saturated maleimide: same 5-ring imide but NO C=C, so it is a mild acid, not a warhead.",
+  "needs_review": true
+}

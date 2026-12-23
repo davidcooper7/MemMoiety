@@ -1,0 +1,35 @@
+{
+  "id": "carbostyril",
+  "name": "Carbostyril",
+  "synonyms": [
+    "quinolin-2(1H)-one",
+    "2-quinolinone",
+    "2-hydroxyquinoline (tautomer)",
+    "2-oxo-1,2-dihydroquinoline"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=c1ccc2ccccc2[nH]1",
+  "canonical_smiles": "O=c1ccc2ccccc2[nH]1",
+  "smarts": "[OX1]=[#6]1[#6]~[#6]c2ccccc2[#7]1",
+  "pronunciation": "KAR-bo-STY-ril",
+  "what_it_is": "A benzo-fused 2-pyridone: the 2-oxo-1,2-dihydroquinoline lactam, i.e. the keto tautomer of 2-hydroxyquinoline.",
+  "disambiguation": "Carbostyril bears the carbonyl at the 2-position (adjacent to N1); the antibacterial 4-quinolone core bears it at the 4-position - same quinoline skeleton, different oxo position. Its lactam ring is 6-membered, unlike oxindole and isoindolinone whose lactam rings are 5-membered. It is the benzo-fused analogue of 2-pyridone (pyridinone).",
+  "med_chem_notes": "Scaffold in brexpiprazole; the lactam NH is a weak H-bond donor, the ring a rigid amide bioisostere with a minor 2-hydroxyquinoline tautomer; planar, lipophilic and metabolically stable. Watch the oxidation state: aripiprazole, cilostazol and carteolol are the 3,4-DIHYDRO version (C3-C4 saturated), not the unsaturated carbostyril drawn here.",
+  "example": {
+    "name": "Brexpiprazole",
+    "smiles": "O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1",
+    "canonical_smiles": "O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1"
+  },
+  "example_drugs": [
+    "Brexpiprazole"
+  ],
+  "related_groups": [
+    "quinolone",
+    "pyridinone",
+    "quinoline",
+    "oxindole",
+    "isoindolinone"
+  ],
+  "mnemonic": "Carbo-STYR-il: the 2-one quinolone (2-position carbonyl), not the 4-one of the antibacterial quinolones.",
+  "needs_review": true
+}

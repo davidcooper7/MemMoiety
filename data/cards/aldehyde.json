@@ -1,0 +1,33 @@
+{
+  "id": "aldehyde",
+  "name": "Aldehyde",
+  "synonyms": [
+    "formyl group",
+    "carbaldehyde"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C=O",
+  "canonical_smiles": "*C=O",
+  "smarts": "[CX3H1](=[OX1])[#6]",
+  "pronunciation": "AL-duh-hide",
+  "what_it_is": "A carbonyl (C=O) bearing one hydrogen and one carbon substituent (R-CHO).",
+  "disambiguation": "The lone H on the carbonyl carbon is the signature. vs ketone: carbonyl flanked by two carbons (no H), markedly less electrophilic and not easily oxidized. vs carboxylic acid: an -OH on the carbonyl. The C-H distinguishes aldehyde and makes it the most reactive of the simple carbonyls.",
+  "med_chem_notes": "Highly electrophilic — a reactivity/tox flag (Schiff-base formation with Lys, protein crosslinking); rarely retained in a final drug except as a deliberate warhead. Readily oxidized to the acid or reduced to a primary alcohol; forms hydrates and hemiacetals.",
+  "example": {
+    "name": "Streptomycin",
+    "smiles": "CN[C@@H]1[C@H](O[C@H]2[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](N=C(N)N)[C@@H](O)[C@@H]3N=C(N)N)O[C@@H](C)[C@]2(O)C=O)O[C@@H](CO)[C@H](O)[C@H]1O",
+    "canonical_smiles": "CN[C@@H]1[C@H](O[C@H]2[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](N=C(N)N)[C@@H](O)[C@@H]3N=C(N)N)O[C@@H](C)[C@]2(O)C=O)O[C@@H](CO)[C@H](O)[C@H]1O"
+  },
+  "example_drugs": [
+    "Streptomycin"
+  ],
+  "related_groups": [
+    "ketone",
+    "alcohol",
+    "carboxylic-acid",
+    "imine",
+    "acetal"
+  ],
+  "mnemonic": "aldehyde = 'add-H' to a carbonyl: the single H on C=O is its badge — and the reason it is so reactive.",
+  "needs_review": true
+}

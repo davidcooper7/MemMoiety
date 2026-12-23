@@ -1,0 +1,35 @@
+{
+  "id": "oxazolidinone",
+  "name": "Oxazolidinone (oxazolidin-2-one)",
+  "synonyms": [
+    "2-oxazolidinone",
+    "oxazolidin-2-one",
+    "1,3-oxazolidin-2-one"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1OCCN1",
+  "canonical_smiles": "O=C1NCCO1",
+  "smarts": "[OX1]=[CX3]1[OX2][CX4][CX4][NX3]1",
+  "pronunciation": "oks-az-oh-LID-ih-nohn",
+  "what_it_is": "A saturated five-membered ring with ring O and N and a carbonyl at C2 between them: a carbamate (-O-C(=O)-NH-) closed into a ring.",
+  "disambiguation": "vs oxazole / oxazoline: those are aromatic or unsaturated and lack the carbamate C=O. vs lactam: a lactam is a cyclic amide (C-C(=O)-N); oxazolidinone is a cyclic CARBAMATE (O-C(=O)-N). vs cyclic urea / imidazolidinone: the urea carbonyl sits between two N's, here it sits between O and N. vs hydantoin: hydantoin has two carbonyls and two N's. vs oxazolidine-2-thione: C=S not C=O.",
+  "med_chem_notes": "Carbamate N-H is a weak H-bond donor and the carbonyl O a good acceptor; more hydrolytically stable than an acyclic ester or carbamate. Non-basic ring. Pharmacophore of the oxazolidinone antibiotic class (linezolid) and a classic Evans chiral auxiliary.",
+  "example": {
+    "name": "Linezolid",
+    "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
+    "canonical_smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1"
+  },
+  "example_drugs": [
+    "Linezolid",
+    "Tedizolid",
+    "Rivaroxaban"
+  ],
+  "related_groups": [
+    "carbamate",
+    "lactam",
+    "hydantoin",
+    "urea"
+  ],
+  "mnemonic": "Oxazolidin-2-one = a carbamate rolled into a 5-ring: O-C(=O)-N locked in a loop (contrast the lactam's C-C(=O)-N).",
+  "needs_review": true
+}

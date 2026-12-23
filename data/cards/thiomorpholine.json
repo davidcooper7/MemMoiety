@@ -1,0 +1,27 @@
+{
+  "id": "thiomorpholine",
+  "name": "Thiomorpholine",
+  "synonyms": [
+    "1,4-thiazinane",
+    "tetrahydro-1,4-thiazine"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CSCCN1",
+  "canonical_smiles": "C1CSCCN1",
+  "smarts": "[NX3]1[CX4][CX4][SX2][CX4][CX4]1",
+  "pronunciation": "thy-oh-MOR-fuh-leen",
+  "what_it_is": "Six-membered saturated ring with sulfur at position 1 and an NH at position 4 - morpholine with its ring oxygen replaced by sulfur.",
+  "disambiguation": "vs morpholine: identical ring but O1 to S1, so thiomorpholine is more lipophilic and its sulfur is oxidizable (to sulfoxide and sulfone). vs piperazine: the second heteroatom is a basic NH, not S. vs thiane: thiane has no ring N. The ring N is a weakly basic secondary amine (comparable to morpholine, pKaH ~8.4); the sulfur, not the nitrogen, is what distinguishes it chemically and metabolically.",
+  "med_chem_notes": "Ring S is readily oxidized metabolically to the sulfoxide and sulfone; the thiomorpholine 1,1-dioxide (sulfone) is a more polar, metabolically hardened surrogate and is in fact the form that reaches the market (nifurtimox), which is why no plain-thiomorpholine example is shown here. More lipophilic than morpholine. Ring NH is weakly basic and an H-bond donor/acceptor.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "morpholine",
+    "piperazine",
+    "piperidine",
+    "sulfone",
+    "sulfoxide"
+  ],
+  "mnemonic": "Thio = sulfur: morpholine with its oxygen swapped for S (S at 1, N at 4).",
+  "needs_review": true
+}

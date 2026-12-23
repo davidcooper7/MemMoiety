@@ -1,0 +1,32 @@
+{
+  "id": "thiourea",
+  "name": "Thiourea",
+  "synonyms": [
+    "thiocarbamide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*NC(=S)N*",
+  "canonical_smiles": "*NC(=S)N*",
+  "smarts": "[#7][#6](=[SX1])[#7]",
+  "pronunciation": "thy-oh-yoo-REE-uh",
+  "what_it_is": "Urea with the carbonyl oxygen replaced by sulfur: a thiocarbonyl (C=S) flanked by two nitrogens.",
+  "disambiguation": "vs urea: C=S instead of C=O - thiourea is a stronger double H-bond donor and a far weaker acceptor, and (like urea) is essentially non-basic (pKaH ~ -1). vs guanidine: a C=NH centre that is strongly basic (pKaH ~13.6); thiourea is not basic. vs thioamide: only one N on the C=S. vs dithiocarbamate: S-C(=S)-N. The two syn N-H's forming a directional double H-bond donor array are the signature.",
+  "med_chem_notes": "Very weak base (pKaH ~ -1); the syn N-H pair is a strong directional double H-bond donor (basis of anion-binding organocatalysts). Liability-prone: thioureas are readily oxidised to reactive species, chelate soft metals, and commonly carry thyroid/hepatic-tox and PAINS/reactivity flags.",
+  "example": {
+    "name": "Methimazole",
+    "smiles": "Cn1cc[nH]c1=S",
+    "canonical_smiles": "Cn1cc[nH]c1=S"
+  },
+  "example_drugs": [
+    "Methimazole",
+    "Propylthiouracil"
+  ],
+  "related_groups": [
+    "urea",
+    "guanidine",
+    "thioamide",
+    "squaramide"
+  ],
+  "mnemonic": "Thiourea = urea's O swapped for S: stronger N-H donors, almost no basicity.",
+  "needs_review": true
+}

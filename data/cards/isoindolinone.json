@@ -1,0 +1,34 @@
+{
+  "id": "isoindolinone",
+  "name": "Isoindolinone",
+  "synonyms": [
+    "1-isoindolinone",
+    "isoindolin-1-one",
+    "2,3-dihydro-1H-isoindol-1-one",
+    "phthalimidine"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1NCc2ccccc21",
+  "canonical_smiles": "O=C1NCc2ccccc21",
+  "smarts": "[OX1]=[CX3]1[NX3][CX4]c2ccccc21",
+  "pronunciation": "EYE-so-in-DOH-lin-ohn",
+  "what_it_is": "A benzene fused to a five-membered lactam in which the carbonyl (C1) sits directly on the aromatic ring and an N-CH2 (C3) completes the ring - the mono-oxo isoindoline.",
+  "disambiguation": "vs oxindole (2-indolinone): same benzo-fused gamma-lactam atom count but swapped regiochemistry - in oxindole the N is directly on the benzene and the carbonyl is one CH2 away (at C2), whereas in isoindolinone the CARBONYL is directly on the benzene and the N is one CH2 away. vs phthalimide (isoindoline-1,3-dione): phthalimide has TWO carbonyls (C1 and C3) flanking the N; isoindolinone has one. vs isoindoline: fully reduced, no carbonyl.",
+  "med_chem_notes": "A rigid benzolactam presenting an amide H-bond donor/acceptor on a flat aromatic. Features in cereblon-binding / molecular-glue chemotypes (the IMiD isoindolinone, cf. the di-oxo phthalimide of thalidomide). Stable amide; the benzylic C3 can be substituted to set a stereocenter.",
+  "example": {
+    "name": "Chlorthalidone",
+    "smiles": "NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl",
+    "canonical_smiles": "NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl"
+  },
+  "example_drugs": [
+    "Chlorthalidone",
+    "Lenalidomide"
+  ],
+  "related_groups": [
+    "oxindole",
+    "indoline",
+    "lactam"
+  ],
+  "mnemonic": "ISO-indolinone = the carbonyl jumps onto the benzene ring (iso) and the N steps back a CH2; add a second C=O and you would have phthalimide.",
+  "needs_review": true
+}

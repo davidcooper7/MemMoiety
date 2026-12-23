@@ -1,0 +1,32 @@
+{
+  "id": "imidazopyridine-1-2-a",
+  "name": "Imidazo[1,2-a]pyridine",
+  "synonyms": [
+    "imidazo[1,2-a]pyridine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccn2ccnc2c1",
+  "canonical_smiles": "c1ccn2ccnc2c1",
+  "smarts": "c1ccn2ccnc2c1",
+  "pronunciation": "ih-MID-uh-zoh WON-TOO-AY PEER-ih-deen",
+  "what_it_is": "An imidazole fused to a pyridine across a shared bridgehead nitrogen: a flat 5-6 bicyclic aromatic with one bridgehead N and one pyridine-type N in the five-membered ring.",
+  "disambiguation": "vs indolizine: indolizine has only the bridgehead N (all-carbon otherwise); imidazo[1,2-a]pyridine adds a second, pyridine-type N (N1) in the 5-ring. vs imidazo[1,5-a]pyridine: the non-bridgehead N sits one position over (a 1,5- vs 1,2-fusion). vs purine / benzimidazole: those have their two ring N's arranged differently and no bridgehead N. The bridgehead N has no free lone pair, so the OTHER ring N (N1) is the basic / H-bond-accepting one.",
+  "med_chem_notes": "Weakly basic; protonation and H-bond acceptance occur at the non-bridgehead N1 (parent conjugate-acid pKaH ~6.8, substituent-dependent), while the bridgehead N is non-basic. Planar, lipophilic, privileged scaffold and a purine/benzimidazole/indole bioisostere (zolpidem, minodronic acid); some members carry reactive-metabolite / idiosyncratic-tox flags.",
+  "example": {
+    "name": "Zolpidem",
+    "smiles": "Cc1ccc(-c2nc3ccc(C)cn3c2CC(=O)N(C)C)cc1",
+    "canonical_smiles": "Cc1ccc(-c2nc3ccc(C)cn3c2CC(=O)N(C)C)cc1"
+  },
+  "example_drugs": [
+    "Zolpidem",
+    "Minodronic acid"
+  ],
+  "related_groups": [
+    "imidazole",
+    "benzimidazole",
+    "purine",
+    "azaindole-7"
+  ],
+  "mnemonic": "Bridgehead N has no lone pair to spare, so the free pyridine-type N does all the H-bonding; '[1,2-a]' = imidazole's 1,2-edge fused onto pyridine's 'a' bond.",
+  "needs_review": true
+}

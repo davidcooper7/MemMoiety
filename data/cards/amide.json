@@ -1,0 +1,36 @@
+{
+  "id": "amide",
+  "name": "Amide",
+  "synonyms": [
+    "carboxamide",
+    "acyl amide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)N(*)*",
+  "canonical_smiles": "*C(=O)N(*)*",
+  "smarts": "[#6][CX3](=[OX1])[NX3]",
+  "pronunciation": "AM-ide",
+  "what_it_is": "A carbonyl carbon bonded to nitrogen (R-C(=O)-NR2).",
+  "disambiguation": "vs ester (-O-R instead of -N<; ester is far more hydrolytically labile); vs amine (no carbonyl -- an amine N is basic, an amide N is not); vs carbamate (N-C(=O)-O, both N and O on the carbonyl); vs urea (two N on one carbonyl). The amide N lone pair is delocalized into the C=O, giving partial C-N double-bond character (restricted rotation, ~15-20 kcal/mol barrier -> cis/trans conformers).",
+  "med_chem_notes": "Planar; the C=O is a strong H-bond acceptor and the N-H a strong donor. The N is essentially non-basic (protonates on O; pKaH ~0) and the N-H is only weakly acidic (pKa ~17-18). Generally metabolically robust vs esters, though amidases/proteases can cleave; the dominant linkage in peptides.",
+  "example": {
+    "name": "Paracetamol",
+    "smiles": "CC(=O)Nc1ccc(O)cc1",
+    "canonical_smiles": "CC(=O)Nc1ccc(O)cc1"
+  },
+  "example_drugs": [
+    "Paracetamol",
+    "Lidocaine",
+    "Atorvastatin"
+  ],
+  "related_groups": [
+    "ester",
+    "carbamate",
+    "urea",
+    "lactam",
+    "sulfonamide",
+    "amine"
+  ],
+  "mnemonic": "amiNe keeps its basic N; amiDe's N is Drained into the C=O, so it is not basic.",
+  "needs_review": true
+}

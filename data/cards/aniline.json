@@ -1,0 +1,35 @@
+{
+  "id": "aniline",
+  "name": "Aniline",
+  "synonyms": [
+    "aminobenzene",
+    "phenylamine",
+    "aryl amine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "Nc1ccccc1",
+  "canonical_smiles": "Nc1ccccc1",
+  "smarts": "[NX3;!$(N[#6]=[OX1,SX1]);!$(N[SX4](=[OX1])=[OX1]);!$(N=*)]c",
+  "pronunciation": "AN-i-lin",
+  "what_it_is": "An amino group (-NH2/-NHR/-NR2) attached directly to an aromatic (benzene) ring.",
+  "disambiguation": "vs aliphatic amine (the aniline N lone pair conjugates into the ring, so aniline is ~10^6x less basic -- conjugate-acid pKaH ~4.6 vs ~10.6 for an alkylamine); vs benzylamine (a CH2 spacer restores full aliphatic-amine basicity and is NOT an aniline); vs amide. Ring substituents tune basicity (EWG lowers, EDG raises).",
+  "med_chem_notes": "Weakly basic (pKaH ~4.6), so largely neutral at pH 7.4. A well-known metabolic/tox liability: CYP N-oxidation to hydroxylamines/nitroso species and oxidation to reactive quinone-imines -> idiosyncratic toxicity; anilines are a common structural alert. Moderate H-bond donor.",
+  "example": {
+    "name": "Procaine",
+    "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1",
+    "canonical_smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1"
+  },
+  "example_drugs": [
+    "Procaine",
+    "Dapsone",
+    "Sulfamethoxazole"
+  ],
+  "related_groups": [
+    "amine",
+    "amide",
+    "nitro",
+    "phenol"
+  ],
+  "mnemonic": "Aniline = amine on a ring; the ring steals the lone pair, so it is a weak base (pKaH ~4.6, not ~10).",
+  "needs_review": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "phenol",
+  "name": "Phenol",
+  "synonyms": [
+    "hydroxybenzene",
+    "aryl alcohol (Ar-OH)",
+    "carbolic acid"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "Oc1ccccc1",
+  "canonical_smiles": "Oc1ccccc1",
+  "smarts": "[OX2H]c",
+  "pronunciation": "FEE-nol",
+  "what_it_is": "A hydroxyl group bonded directly to an aromatic (benzene) ring (Ar-OH).",
+  "disambiguation": "vs aliphatic alcohol (R-OH, pKa ~16): phenol's OH is on an aromatic ring and far more acidic (pKa ~10) because the phenolate is resonance-stabilized. vs enol: an enol OH sits on a C=C in equilibrium with a carbonyl, whereas phenol's 'enol' is locked aromatic and stable. vs catechol/resorcinol/hydroquinone: the di-hydroxybenzenes - catechol in particular is a metal chelator and metabolic liability. vs carboxylic acid: both acidic, but phenol lacks the C=O and is ~5 pKa units less acidic.",
+  "med_chem_notes": "Acidic OH (pKa ~10; partly ionized near pH 7.4 when electron-poor); strong H-bond donor and acceptor. Major metabolic site - rapid phase II glucuronidation/sulfation (clearance liability) and possible reactive quinone / quinone-methide formation (tox flag for electron-rich or para-substituted phenols). Often masked as an ether or prodrug to improve PK.",
+  "example": {
+    "name": "Propofol",
+    "smiles": "CC(C)c1cccc(C(C)C)c1O",
+    "canonical_smiles": "CC(C)c1cccc(C(C)C)c1O"
+  },
+  "example_drugs": [
+    "Propofol",
+    "Paracetamol",
+    "Morphine"
+  ],
+  "related_groups": [
+    "carboxylic-acid",
+    "aniline",
+    "enol-ether"
+  ],
+  "mnemonic": "PHENol = OH stuck straight on a PHENyl ring; the ring soaks up the negative charge, so it is ~a million times more acidic than an alcohol (pKa ~10 vs ~16).",
+  "needs_review": true
+}

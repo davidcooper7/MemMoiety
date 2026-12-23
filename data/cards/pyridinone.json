@@ -1,0 +1,35 @@
+{
+  "id": "pyridinone",
+  "name": "2-Pyridone",
+  "synonyms": [
+    "2-pyridinone",
+    "2(1H)-pyridinone",
+    "2-oxo-1,2-dihydropyridine",
+    "2-hydroxypyridine (lactim tautomer)"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "O=c1cccc[nH]1",
+  "canonical_smiles": "O=c1cccc[nH]1",
+  "smarts": "[OX1]=[#6]1[#6]~[#6][#6]~[#6][#7]1",
+  "pronunciation": "too-PIR-ih-dohn",
+  "what_it_is": "Pyridine bearing a carbonyl at the 2-position with an adjacent N-H: a cyclic vinylogous amide (lactam) in tautomeric equilibrium with 2-hydroxypyridine.",
+  "disambiguation": "vs 2-hydroxypyridine: these are tautomers (lactam C=O/N-H <-> lactim O-H). In water and the solid the 2-pyridone (lactam) form predominates (by ~2-3 orders of magnitude); the gas phase / nonpolar solvent favors 2-hydroxypyridine. vs pyridine: pyridone carries an N-H and a carbonyl, is only a very weak base (not the pKaH ~5 basic pyridine N) and a weak N-H acid (pKa ~11). vs 4-pyridone: carbonyl para to N instead of adjacent. vs 2-piperidinone (delta-valerolactam): that ring is saturated, pyridone retains unsaturation/aromatic-amide character.",
+  "med_chem_notes": "Acts as a paired H-bond donor (N-H) and acceptor (C=O) - a versatile hinge-binder and amide/heteroarene bioisostere. Weak base, metabolically robust. Tautomer-aware: register/draw the dominant 2-pyridone form in aqueous media.",
+  "example": {
+    "name": "Pirfenidone",
+    "smiles": "Cc1ccc(=O)n(-c2ccccc2)c1",
+    "canonical_smiles": "Cc1ccc(=O)n(-c2ccccc2)c1"
+  },
+  "example_drugs": [
+    "Pirfenidone",
+    "Milrinone",
+    "Ciclopirox"
+  ],
+  "related_groups": [
+    "pyridine",
+    "lactam",
+    "quinolone"
+  ],
+  "mnemonic": "2-PyridONE = pyridine wearing a carbonyl hat at C2; in water it keeps the H ON the Nitrogen (lactam), not on the oxygen.",
+  "needs_review": true
+}

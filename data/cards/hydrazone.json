@@ -1,0 +1,31 @@
+{
+  "id": "hydrazone",
+  "name": "Hydrazone",
+  "synonyms": [
+    "acylhydrazone (when made from a hydrazide)"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C(*)=NN(*)*",
+  "canonical_smiles": "*C(*)=NN(*)*",
+  "smarts": "[CX3]=[NX2][NX3]",
+  "pronunciation": "HY-druh-zohn",
+  "what_it_is": "The condensation product of a carbonyl (aldehyde or ketone) with a hydrazine: a C=N double bond whose nitrogen is itself bonded to a second (amino) nitrogen (C=N-N).",
+  "disambiguation": "vs imine / Schiff base (C=N-C or C=N-H): the hydrazone has an extra N-N bond (C=N-NR2); the adjacent nitrogen lone pair stabilizes the C=N, so hydrazones are much more hydrolytically stable than simple imines. vs oxime (C=N-O): N-N vs N-O on the imine nitrogen. vs azo (-N=N-): hydrazone is C=N-N, azo is N=N. vs hydrazide (R-C(=O)-NH-NH2): a hydrazide has a carbonyl and a saturated N-N and no C=N; an acylhydrazone is the hydrazone made from a hydrazide.",
+  "med_chem_notes": "The C=N-N (especially acylhydrazone) is a pH-sensitive cleavable linkage - hydrolyzes faster at acidic pH, exploited as an acid-labile linker for endosomal/lysosomal payload release (ADCs, prodrugs). Often flagged as a potentially reactive/metabolically labile (PAINS-adjacent) motif and avoided as a permanent pharmacophore unless stabilized.",
+  "example": {
+    "name": "Nitrofurantoin",
+    "smiles": "O=C1CN(/N=C/c2ccc([N+](=O)[O-])o2)C(=O)N1",
+    "canonical_smiles": "O=C1CN(/N=C/c2ccc([N+](=O)[O-])o2)C(=O)N1"
+  },
+  "example_drugs": [
+    "Nitrofurantoin",
+    "Nifurtimox"
+  ],
+  "related_groups": [
+    "hydrazide",
+    "oxime",
+    "amidoxime"
+  ],
+  "mnemonic": "HydraZONE = a C=N whose N drags a second N behind it (N-N); one extra nitrogen past an imine, one swap away from an oxime's oxygen.",
+  "needs_review": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "azepane",
+  "name": "Azepane (hexahydroazepine)",
+  "synonyms": [
+    "hexahydroazepine",
+    "homopiperidine",
+    "azacycloheptane",
+    "perhydroazepine"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CCCNCC1",
+  "canonical_smiles": "C1CCCNCC1",
+  "smarts": "[NX3r7]1[CX4r7][CX4r7][CX4r7][CX4r7][CX4r7][CX4r7]1",
+  "pronunciation": "AZ-eh-payn",
+  "what_it_is": "A fully saturated seven-membered ring containing one nitrogen -- piperidine ring-expanded by one CH2.",
+  "disambiguation": "vs piperidine (6-membered, one N); vs azepine (unsaturated 7-ring); vs azocane (8-membered) and pyrrolidine (5-membered); vs diazepane (two N in the 7-ring). Key: 7 ring atoms, exactly one N, fully saturated.",
+  "med_chem_notes": "Secondary aliphatic amine, pKaH ~11 - protonated/cationic at pH 7.4, like piperidine. The larger, more flexible ring samples more conformations than piperidine (an entropic cost, but it can reach deeper pockets). Marketed examples: the azepan-4-yl of azelastine and the azepan-1-yl of the sulfonylurea tolazamide. Informally 'homopiperidine'.",
+  "example": {
+    "name": "Azelastine",
+    "smiles": "CN1CCCC(n2nc(Cc3ccc(Cl)cc3)c3ccccc3c2=O)CC1",
+    "canonical_smiles": "CN1CCCC(n2nc(Cc3ccc(Cl)cc3)c3ccccc3c2=O)CC1"
+  },
+  "example_drugs": [
+    "Azelastine",
+    "Tolazamide"
+  ],
+  "related_groups": [
+    "piperidine",
+    "pyrrolidine",
+    "azetidine",
+    "morpholine"
+  ],
+  "mnemonic": "Aze (N) + pane (saturated 7-ring): piperidine plus one CH2 = homopiperidine -- same basic amine, bigger floppier ring.",
+  "needs_review": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "quinolone",
+  "name": "4-Quinolone",
+  "synonyms": [
+    "4-oxo-1,4-dihydroquinoline",
+    "4(1H)-quinolone",
+    "quinolin-4(1H)-one"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=c1cc[nH]c2ccccc12",
+  "canonical_smiles": "O=c1cc[nH]c2ccccc12",
+  "smarts": "[OX1]=[#6]1[#6]~[#6][#7]c2ccccc21",
+  "pronunciation": "KWIN-oh-lone",
+  "what_it_is": "A quinoline carrying a 4-oxo group with an NH at position 1; the carbonyl sits para to the ring nitrogen. The 3-carboxylic acid derivative is the fluoroquinolone antibiotic core.",
+  "disambiguation": "vs 2-quinolone (carbostyril / quinolin-2(1H)-one): in the 2-isomer the carbonyl is adjacent to N (a true lactam); in 4-quinolone it is para to N (a vinylogous amide / 4-pyridinone that exists as the 4-oxo tautomer, not 4-hydroxyquinoline). vs quinoline: no oxo. The medicinally important agents are 4-quinolone-3-carboxylic acids, not the 2-isomer.",
+  "med_chem_notes": "The 3-carboxylic acid plus 4-keto pair forms a bidentate Mg2+-chelating motif that anchors DNA gyrase/topoisomerase binding; the same chelation reduces oral absorption with di/trivalent cations (antacids, dairy, Fe). Exists predominantly as the 4-oxo tautomer. N1 carries the drug's substituent (e.g., cyclopropyl in ciprofloxacin).",
+  "example": {
+    "name": "Ciprofloxacin",
+    "smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O",
+    "canonical_smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O"
+  },
+  "example_drugs": [
+    "Ciprofloxacin",
+    "Levofloxacin",
+    "Moxifloxacin"
+  ],
+  "related_groups": [
+    "quinoline",
+    "pyridinone",
+    "naphthyridine-1-8",
+    "coumarin",
+    "carboxylic-acid"
+  ],
+  "mnemonic": "4-Quinolone: oxo at C4 (para to N) - the fluoroquinolone core; the 2-isomer (carbostyril) puts it next to N.",
+  "needs_review": true
+}

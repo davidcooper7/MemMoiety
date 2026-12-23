@@ -1,0 +1,33 @@
+{
+  "id": "azaindole-7",
+  "name": "7-Azaindole",
+  "synonyms": [
+    "1H-pyrrolo[2,3-b]pyridine",
+    "7-aza-1H-indole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "[nH]1ccc2cccnc12",
+  "canonical_smiles": "c1cnc2[nH]ccc2c1",
+  "smarts": "n1ccc2cccnc12",
+  "pronunciation": "SEV-en AY-zuh-IN-dohl",
+  "what_it_is": "Indole with the C7 carbon (the benzene carbon next to the ring-fusion carbon that bears the N-H) replaced by nitrogen; a pyrrolo[2,3-b]pyridine.",
+  "disambiguation": "vs indole: adds a pyridine-type N into the six-membered ring. vs the other azaindoles (4-/5-/6-aza): they differ only in which benzo carbon is N. In 7-azaindole the pyridine N sits peri to the pyrrole N-H (both on adjacent ring-fusion positions), giving an adjacent H-bond donor (N-H) / acceptor (N) pair that mimics an amide and binds kinase hinges; in 4-azaindole the N is across the ring from the N-H.",
+  "med_chem_notes": "Pyrrole-type N-H is a weak H-bond donor (N-H pKa ~17, like indole); the pyridine-type N is a weak base / H-bond acceptor. The adjacent donor-acceptor pair is a privileged kinase hinge-binding motif (e.g. the vemurafenib core). Aza-substitution lowers logP and can improve solubility vs indole.",
+  "example": {
+    "name": "Vemurafenib",
+    "smiles": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F",
+    "canonical_smiles": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F"
+  },
+  "example_drugs": [
+    "Vemurafenib",
+    "Pexidartinib"
+  ],
+  "related_groups": [
+    "indole",
+    "imidazopyridine-1-2-a",
+    "benzimidazole",
+    "purine"
+  ],
+  "mnemonic": "7-aza = the extra N is tucked at position 7, right beside the N-H; the two nitrogens together make the hinge-binding donor-acceptor pair.",
+  "needs_review": true
+}

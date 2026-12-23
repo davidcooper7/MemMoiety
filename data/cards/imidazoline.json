@@ -1,0 +1,34 @@
+{
+  "id": "imidazoline",
+  "name": "Imidazoline (2-imidazoline)",
+  "synonyms": [
+    "2-imidazoline",
+    "4,5-dihydro-1H-imidazole"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CN=CN1",
+  "canonical_smiles": "C1=NCCN1",
+  "smarts": "[#6][CX3]1=[NX2][CX4][CX4][NX3]1",
+  "pronunciation": "ih-MID-uh-zoh-leen",
+  "what_it_is": "The 4,5-dihydro form of imidazole: a five-membered ring with two nitrogens and a single C2=N amidine, the 4,5-positions saturated (-CH2-CH2-).",
+  "disambiguation": "vs imidazole (fully aromatic, pKaH ~7) -- 2-imidazoline is a non-aromatic cyclic AMIDINE and much more basic (2-alkyl pKaH ~11); vs imidazolidine (both C-N reduced -- a saturated aminal, not a basic amidine); vs oxazoline/thiazoline (O or S replacing one ring N). NOTE: clonidine-type 2-(arylamino)imidazolines are actually cyclic GUANIDINES (an extra N on C2), with aryl-modulated pKaH ~8.",
+  "med_chem_notes": "2-Alkyl-2-imidazolines are strong bases (amidine, pKaH ~11) -- cationic at pH 7.4. Core of alpha-adrenergic / imidazoline-receptor ligands (clonidine, oxymetazoline, naphazoline, tizanidine). Flags: CNS/cardiovascular effects; amidine metabolic stability generally good.",
+  "example": {
+    "name": "Naphazoline",
+    "smiles": "c1ccc2c(CC3=NCCN3)cccc2c1",
+    "canonical_smiles": "c1ccc2c(CC3=NCCN3)cccc2c1"
+  },
+  "example_drugs": [
+    "Naphazoline",
+    "Oxymetazoline",
+    "Xylometazoline"
+  ],
+  "related_groups": [
+    "imidazole",
+    "guanidine",
+    "amidine",
+    "oxazolidinone"
+  ],
+  "mnemonic": "2-Imidazoline = imidazole with its 4,5 bond saturated -> a cyclic amidine (one C=N), hence far MORE basic than aromatic imidazole.",
+  "needs_review": true
+}

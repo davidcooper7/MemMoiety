@@ -1,0 +1,35 @@
+{
+  "id": "phenylethanolamine",
+  "name": "Phenylethanolamine",
+  "synonyms": [
+    "2-amino-1-phenylethanol",
+    "beta-hydroxyphenethylamine",
+    "beta-hydroxy-phenylethylamine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "OC(CN*)c1ccccc1",
+  "canonical_smiles": "*NCC(O)c1ccccc1",
+  "smarts": "c[CX4]([OX2H])[CX4][NX3]",
+  "pronunciation": "FEN-il-eth-an-OL-a-meen",
+  "what_it_is": "A benzylic beta-aminoalcohol: a phenyl ring bearing a -CH(OH)-CH2-NH- chain (2-amino-1-phenylethanol); the beta-hydroxy-phenethylamine backbone of adrenergic agonists.",
+  "disambiguation": "Differs from phenethylamine by the benzylic beta-OH. Key contrast with aryloxypropanolamine (beta-blocker core): the agonist has the aminoalcohol attached DIRECTLY to the ring (Ar-CH(OH)-CH2-NH, an aminoethanol), whereas the blocker inserts an -O-CH2- spacer (Ar-O-CH2-CH(OH)-CH2-NH, an aminopropanol); that extra oxygen+carbon flips agonist pharmacology toward antagonism. Unlike plain ethanolamine it carries the aryl ring.",
+  "med_chem_notes": "Benzylic OH is a stereocenter (R absolute config is the active enantiomer for catecholamines) and H-bonds to the beta-adrenergic receptor; amine is basic (pKaH ~9-10), cationic at physiological pH; when the ring is a catechol the molecule is a COMT/MAO substrate (short duration) - saligenin or resorcinol ring replacements are used to block that metabolism.",
+  "example": {
+    "name": "Salmeterol",
+    "smiles": "OCc1cc(C(O)CNCCCCCCOCCCCc2ccccc2)ccc1O",
+    "canonical_smiles": "OCc1cc(C(O)CNCCCCCCOCCCCc2ccccc2)ccc1O"
+  },
+  "example_drugs": [
+    "Salmeterol",
+    "Salbutamol",
+    "Epinephrine"
+  ],
+  "related_groups": [
+    "catechol",
+    "resorcinol",
+    "saligenin",
+    "aryloxypropanolamine"
+  ],
+  "mnemonic": "Phenyl + ethanol + amine: ring, then a two-carbon bridge with OH on C1 and N on C2 - adrenaline's skeleton.",
+  "needs_review": true
+}

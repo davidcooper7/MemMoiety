@@ -1,0 +1,35 @@
+{
+  "id": "imine",
+  "name": "Imine (Schiff base)",
+  "synonyms": [
+    "Schiff base",
+    "azomethine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C=N*",
+  "canonical_smiles": "*C=N*",
+  "smarts": "[CX3;!$(C[NX3]);!$(C=[NX2][OX2]);!$(C=[NX2][NX3])]=[NX2;!$(N[OX2]);!$(N[NX3])]",
+  "pronunciation": "ih-MEEN",
+  "what_it_is": "A carbon-nitrogen double bond (C=N), typically formed by condensing a carbonyl with a primary amine (R2C=NR').",
+  "disambiguation": "A bare C=N with H/alkyl/aryl on N and no second heteroatom on either sp2 atom. vs enamine: N-C=C (N single-bonded to a vinylic carbon) — its tautomer. vs amidine: N-C=N (a second N on the sp2 carbon), basic. vs oxime: C=N-OH. vs hydrazone: C=N-NR2.",
+  "med_chem_notes": "Hydrolytically labile — reverts to amine + carbonyl — so a non-cyclic imine is usually a stability/tox flag; aldimines are especially fragile. Stabilized when aromatic (in a ring) or conjugated. The N is weakly basic and an H-bond acceptor.",
+  "example": {
+    "name": "Clonazepam",
+    "smiles": "O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1",
+    "canonical_smiles": "O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1"
+  },
+  "example_drugs": [
+    "Clonazepam",
+    "Diazepam"
+  ],
+  "related_groups": [
+    "enamine",
+    "amidine",
+    "oxime",
+    "hydrazone",
+    "aldehyde",
+    "amine"
+  ],
+  "mnemonic": "iMINE = C=N, the 'mine' of a Schiff base; decorate the N and you get oxime (N-OH) or hydrazone (N-N), or add a second N on C for an amidine.",
+  "needs_review": true
+}

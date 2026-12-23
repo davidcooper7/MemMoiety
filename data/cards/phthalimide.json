@@ -1,0 +1,36 @@
+{
+  "id": "phthalimide",
+  "name": "Phthalimide",
+  "synonyms": [
+    "1H-isoindole-1,3(2H)-dione",
+    "isoindole-1,3-dione",
+    "phthalic imide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*N1C(=O)c2ccccc2C1=O",
+  "canonical_smiles": "*N1C(=O)c2ccccc2C1=O",
+  "smarts": "[OX1]=[CX3]1[NX3][CX3](=[OX1])c2ccccc21",
+  "pronunciation": "THAL-ih-mide (ph is silent)",
+  "what_it_is": "A benzene ring ortho-fused to a five-membered cyclic imide (one nitrogen flanked by two carbonyls) — the imide of phthalic acid.",
+  "disambiguation": "Two C=O on one N plus a fused benzene. vs isoindolinone: only ONE carbonyl (a lactam), not an imide. vs glutarimide: a 6-membered ALIPHATIC imide with no fused benzene (glutarimide is the cereblon-binding ring of thalidomide/IMiDs). vs maleimide: a 5-membered imide with a C=C and no benzo fusion. Thalidomide = phthalimide end + glutarimide end.",
+  "med_chem_notes": "N-H is weakly acidic (pKa ~8.3 in water) due to the two flanking carbonyls; flat, lipophilic, π-stacking. Classic protected primary amine (Gabriel synthesis) and a recurring thalidomide/PROTAC-adjacent motif. Imide ring is a hydrolytic/metabolic liability (can open to phthalamic acid).",
+  "example": {
+    "name": "Thalidomide",
+    "smiles": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",
+    "canonical_smiles": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1"
+  },
+  "example_drugs": [
+    "Thalidomide",
+    "Pomalidomide",
+    "Apremilast"
+  ],
+  "related_groups": [
+    "isoindolinone",
+    "glutarimide",
+    "maleimide",
+    "hydantoin",
+    "oxazolidinone"
+  ],
+  "mnemonic": "PHthalimide = PHthalic acid's imide: benzene welded to a two-carbonyl imide (one N, two C=O).",
+  "needs_review": true
+}

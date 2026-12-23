@@ -1,0 +1,35 @@
+{
+  "id": "acrylamide",
+  "name": "Acrylamide (Michael acceptor)",
+  "synonyms": [
+    "prop-2-enamide",
+    "2-propenamide",
+    "vinyl amide",
+    "alpha,beta-unsaturated amide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "C=CC(=O)N(*)*",
+  "canonical_smiles": "*N(*)C(=O)C=C",
+  "smarts": "[CX3]=[CX3][CX3](=[OX1])[NX3]",
+  "pronunciation": "uh-KRILL-uh-mide",
+  "what_it_is": "An amide bearing a conjugated terminal vinyl group (C=C-C=O); the beta-carbon is electrophilic and undergoes Michael addition with soft nucleophiles.",
+  "disambiguation": "vs a plain (saturated) amide: the acrylamide has the alpha,beta-C=C conjugated to the carbonyl, making it a Michael acceptor; a saturated propanamide is not electrophilic. vs acrylate (ester) / acrylic acid: same vinyl-carbonyl but O instead of N - the amide is the preferred targeted-covalent warhead for its tempered reactivity and stability. vs vinyl sulfone / cyanoacrylamide and other Michael acceptors: different electron-withdrawing group tunes reactivity (cyanoacrylamides can be reversible covalent).",
+  "med_chem_notes": "Prototypical targeted covalent-inhibitor warhead: the beta-carbon forms a thioether with an active-site cysteine (irreversible, or reversible if alpha-cyano/substituted). Reactivity and off-target/glutathione liability are tuned by alpha/beta substitution and the attached heteroarene. Non-targeted/over-reactive acrylamides carry a genotoxicity tox flag, so selectivity for the proximal Cys is essential.",
+  "example": {
+    "name": "Ibrutinib",
+    "smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
+    "canonical_smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1"
+  },
+  "example_drugs": [
+    "Ibrutinib",
+    "Afatinib",
+    "Osimertinib"
+  ],
+  "related_groups": [
+    "nitrile",
+    "thioether",
+    "sulfone"
+  ],
+  "mnemonic": "ACRYL = vinyl glued to a carbonyl; the far (beta) carbon is the hook that grabs a cysteine SH - an amide with a warhead tail.",
+  "needs_review": true
+}

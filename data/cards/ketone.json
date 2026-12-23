@@ -1,0 +1,36 @@
+{
+  "id": "ketone",
+  "name": "Ketone",
+  "synonyms": [
+    "oxo group",
+    "dialkyl/diaryl carbonyl"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)*",
+  "canonical_smiles": "*C(*)=O",
+  "smarts": "[#6][CX3](=[OX1])[#6]",
+  "pronunciation": "KEE-tone",
+  "what_it_is": "A carbonyl (C=O) whose carbon is flanked by two other carbons.",
+  "disambiguation": "Carbonyl carbon bears two C's and NO H and NO heteroatom. vs aldehyde: one H on the carbonyl carbon (R-CHO) — more electrophilic and readily oxidized. vs carboxylic acid / ester / amide: the carbonyl carbon carries an O or N. Two C-C bonds to C=O = ketone.",
+  "med_chem_notes": "Electrophilic carbonyl and H-bond acceptor; less reactive than an aldehyde. Common metabolic soft spot (ketoreductase/AKR reduction to the secondary alcohol). Activated ketones (α-keto amides, α-fluoro) form hydrates/hemiketals and serve as reversible covalent or transition-state warheads.",
+  "example": {
+    "name": "Ketoprofen",
+    "smiles": "CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1",
+    "canonical_smiles": "CC(C(=O)O)c1cccc(C(=O)c2ccccc2)c1"
+  },
+  "example_drugs": [
+    "Ketoprofen",
+    "Haloperidol",
+    "Prednisolone"
+  ],
+  "related_groups": [
+    "aldehyde",
+    "alcohol",
+    "amide",
+    "ester",
+    "carboxylic-acid",
+    "imine"
+  ],
+  "mnemonic": "ketONE: the carbON=O boxed in by two carbons — no H, no heteroatom is what makes it 'just' a ketone.",
+  "needs_review": true
+}

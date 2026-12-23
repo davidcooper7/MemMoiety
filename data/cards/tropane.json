@@ -1,0 +1,33 @@
+{
+  "id": "tropane",
+  "name": "Tropane",
+  "synonyms": [
+    "8-methyl-8-azabicyclo[3.2.1]octane",
+    "N-methyl-8-azabicyclo[3.2.1]octane"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "CN1C2CCC1CCC2",
+  "canonical_smiles": "CN1C2CCCC1CC2",
+  "smarts": "[NX3]1[CX4]2[CX4][CX4][CX4]1[CX4][CX4][CX4]2",
+  "pronunciation": "TROH-pane",
+  "what_it_is": "An N-methylated azabicyclo[3.2.1]octane — a two-ring bridged system in which the N-methyl amine sits in the one-atom bridge (the scaffold of atropine, scopolamine and cocaine).",
+  "disambiguation": "The nitrogen is in a ONE-ATOM bridge, not at a bridgehead. vs quinuclidine (1-azabicyclo[2.2.2]octane), where N IS the bridgehead and the cage is more symmetric/rigid. vs piperidine, a simple monocyclic 6-ring amine with no bridge. Tropane's 3-substituent has defined exo/endo (3α vs 3β) stereochemistry.",
+  "med_chem_notes": "Tertiary amine, basic (pKaH ~9.5–10, e.g. atropine ~9.8); protonated at physiological pH. Privileged scaffold for muscarinic antagonists and monoamine-transporter ligands. The 3α/3β orientation of the ester/aryl substituent strongly modulates activity.",
+  "example": {
+    "name": "Atropine",
+    "smiles": "CN1[C@@H]2CC[C@H]1CC(OC(=O)C(CO)c1ccccc1)C2",
+    "canonical_smiles": "CN1[C@@H]2CC[C@H]1CC(OC(=O)C(CO)c1ccccc1)C2"
+  },
+  "example_drugs": [
+    "Atropine",
+    "Scopolamine"
+  ],
+  "related_groups": [
+    "quinuclidine",
+    "piperidine",
+    "pyrrolidine",
+    "azetidine"
+  ],
+  "mnemonic": "aTROPine, scopolamine, cocaine = TROPANE alkaloids: the bridged N-methyl amine whose N rides the short one-atom bridge.",
+  "needs_review": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "pteridine",
+  "name": "Pteridine",
+  "synonyms": [
+    "pyrazino[2,3-d]pyrimidine",
+    "pyrimido-pyrazine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1cnc2ncncc2n1",
+  "canonical_smiles": "c1cnc2ncncc2n1",
+  "smarts": "c1cnc2ncncc2n1",
+  "pronunciation": "TER-ih-deen",
+  "what_it_is": "A bicyclic aromatic system of a pyrimidine fused to a pyrazine, carrying four ring nitrogens; the core of pterins, folate and riboflavin.",
+  "disambiguation": "Both pteridine and purine are aromatic bicyclics with four nitrogens, but pteridine is a 6-6 fusion (two six-membered N-rings) whereas purine is 6-5 (pyrimidine fused to imidazole). Versus quinazoline/quinoxaline, one of whose rings is a benzene with only 2 N total, pteridine carries N in both rings (4 N). Its pyrimidine ring has 1,3-N, its pyrazine ring 1,4-N.",
+  "med_chem_notes": "Pterin/folate/dihydrofolate and methotrexate core, and the scaffold of the riboflavin and tetrahydrobiopterin cofactors; a frequent DHFR-inhibitor motif; electron-poor with several H-bond-acceptor nitrogens; biologically often present as the 2-amino-4-oxo (pterin) tautomer.",
+  "example": {
+    "name": "Triamterene",
+    "smiles": "Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1",
+    "canonical_smiles": "Nc1nc(N)c2nc(-c3ccccc3)c(N)nc2n1"
+  },
+  "example_drugs": [
+    "Triamterene",
+    "Methotrexate",
+    "Folic acid"
+  ],
+  "related_groups": [
+    "purine",
+    "pyrimidine",
+    "pyrazine",
+    "quinoxaline",
+    "xanthine"
+  ],
+  "mnemonic": "Pteridine = folate's wings (pteron = wing): a 6-6 four-N bicyclic (purine is the 6-5 cousin).",
+  "needs_review": true
+}

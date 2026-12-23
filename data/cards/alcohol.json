@@ -1,0 +1,34 @@
+{
+  "id": "alcohol",
+  "name": "Alcohol (aliphatic hydroxyl)",
+  "synonyms": [
+    "hydroxyl",
+    "hydroxy group"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*O",
+  "canonical_smiles": "*O",
+  "smarts": "[CX4][OX2H]",
+  "pronunciation": "AL-kuh-hol",
+  "what_it_is": "A hydroxyl (-OH) bonded to an sp3 (aliphatic) carbon.",
+  "disambiguation": "Neutral -OH on a plain carbon; acts as both H-bond donor and acceptor. vs phenol: -OH on an aromatic ring — far more acidic (pKa ~10 vs aliphatic ~16) and a stronger donor/conjugation site. vs ether: O-C with no H. vs carboxylic acid: -OH on a carbonyl (acidic).",
+  "med_chem_notes": "H-bond donor and acceptor; raises solubility and lowers logP. Common phase II handle (glucuronidation/sulfation) and oxidation site (-> ketone/aldehyde/acid), so it can help potency but may be a clearance liability. Chiral when on a stereocenter.",
+  "example": {
+    "name": "Ethambutol",
+    "smiles": "CC[C@@H](CO)NCCN[C@@H](CC)CO",
+    "canonical_smiles": "CC[C@@H](CO)NCCN[C@@H](CC)CO"
+  },
+  "example_drugs": [
+    "Ethambutol",
+    "Chloramphenicol",
+    "Salbutamol"
+  ],
+  "related_groups": [
+    "phenol",
+    "ether",
+    "ketone",
+    "carboxylic-acid"
+  ],
+  "mnemonic": "aliphatic ALcohol = -OH on an ordinary sp3 carbon; move that -OH onto a benzene ring and it becomes the much more acidic phenOL.",
+  "needs_review": true
+}

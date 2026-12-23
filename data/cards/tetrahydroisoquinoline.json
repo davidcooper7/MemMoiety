@@ -1,0 +1,32 @@
+{
+  "id": "tetrahydroisoquinoline",
+  "name": "1,2,3,4-Tetrahydroisoquinoline",
+  "synonyms": [
+    "THIQ",
+    "1,2,3,4-tetrahydroisoquinoline"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1NCCc2ccccc21",
+  "canonical_smiles": "c1ccc2c(c1)CCNC2",
+  "smarts": "[CX4]1[NX3][CX4][CX4]c2ccccc21",
+  "pronunciation": "TET-ra-HY-dro-EYE-so-KWIN-oh-leen",
+  "what_it_is": "Isoquinoline with the pyridine-type ring fully reduced: a benzene fused to a piperidine, bearing a secondary aliphatic amine at the 2-position.",
+  "disambiguation": "vs isoquinoline: that ring is fully aromatic with a weakly basic aromatic N (pKaH ~5.4); THIQ's N is a reduced secondary amine, pKaH ~9.5, so protonated/cationic at physiological pH. vs 1,2,3,4-tetrahydroquinoline: in THIQ the N sits one CH2 inside the ring (benzylic CH2 on both sides, N NOT on the aromatic ring), whereas in tetrahydroquinoline the N is an aniline-type nitrogen bonded directly to the benzene ring. vs tetralin (1,2,3,4-tetrahydronaphthalene): carbocyclic, no nitrogen.",
+  "med_chem_notes": "Basic secondary amine (pKaH ~9.5), cationic at pH 7.4 - good for salt bridges, cation-pi and aqueous solubility. Very common privileged scaffold. Benzylic C1 is a CYP oxidation hotspot; the secondary amine is an N-nitrosamine risk, so N is often capped as an amide/sulfonamide to damp basicity.",
+  "example": {
+    "name": "Quinapril",
+    "smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1Cc2ccccc2C[C@H]1C(=O)O",
+    "canonical_smiles": "CCOC(=O)[C@H](CCc1ccccc1)N[C@@H](C)C(=O)N1Cc2ccccc2C[C@H]1C(=O)O"
+  },
+  "example_drugs": [
+    "Quinapril",
+    "Solifenacin"
+  ],
+  "related_groups": [
+    "isoquinoline",
+    "piperidine",
+    "indoline"
+  ],
+  "mnemonic": "THIQ = isoQuinoline with the N-ring Tanked up with Hydrogen; the N sits a CH2 Inside the ring (iso), not on the benzene.",
+  "needs_review": true
+}

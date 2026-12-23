@@ -1,0 +1,35 @@
+{
+  "id": "benzodiazepine",
+  "name": "Benzodiazepine",
+  "synonyms": [
+    "1,4-benzodiazepine",
+    "1,3-dihydro-2H-1,4-benzodiazepin-2-one",
+    "benzo[e][1,4]diazepine"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1CN=Cc2ccccc2N1",
+  "canonical_smiles": "O=C1CN=Cc2ccccc2N1",
+  "smarts": "[OX1]=[CX3]1[CX4][NX2]=[CX3]c2ccccc2[NX3]1",
+  "pronunciation": "BEN-zoh-dy-AZ-uh-peen",
+  "what_it_is": "A benzene ring fused to a seven-membered 1,4-diazepine; the CNS pharmacophore is the 5-aryl-1,3-dihydro-2H-1,4-benzodiazepin-2-one (N1-H/C2=O lactam plus an N4=C5 imine bearing a 5-aryl).",
+  "disambiguation": "vs 1,5-benzodiazepines (clobazam: ring N at 1 and 5, not 1 and 4) -- locate where the two ring N sit; vs benzimidazole/benzoxazole (5-membered fusions) -- the diazepine ring is 7-membered. Hallmark: a 7-membered ring carrying a 2-lactam and a 4,5-imine. Triazolo members (alprazolam, triazolam) add a fused 1,2,4-triazole.",
+  "med_chem_notes": "Weakly basic -- the N4 imine protonates with pKaH ~3.4 (diazepam), so neutral at physiological pH; GABA-A positive allosteric modulators. The 7-membered ring is non-aromatic and puckered. Flags: CNS depression/dependence; triazolo members are CYP3A4 substrates.",
+  "example": {
+    "name": "Diazepam",
+    "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",
+    "canonical_smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21"
+  },
+  "example_drugs": [
+    "Diazepam",
+    "Clonazepam",
+    "Lorazepam"
+  ],
+  "related_groups": [
+    "lactam",
+    "imine",
+    "triazole-1-2-4",
+    "quinazolinone"
+  ],
+  "mnemonic": "Benzo + di-aze (two N) + pine (7-ring): benzene glued to a 7-membered ring with N at 1 and 4, a 2-one and a 5-aryl.",
+  "needs_review": true
+}

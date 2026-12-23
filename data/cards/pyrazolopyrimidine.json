@@ -1,0 +1,34 @@
+{
+  "id": "pyrazolopyrimidine",
+  "name": "Pyrazolopyrimidine",
+  "synonyms": [
+    "pyrazolo[3,4-d]pyrimidine",
+    "pyrazolo[1,5-a]pyrimidine",
+    "pyrazolo[4,3-d]pyrimidine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ncnc2[nH]ncc12",
+  "canonical_smiles": "c1ncc2cn[nH]c2n1",
+  "smarts": "c1ncnc2nncc12",
+  "pronunciation": "py-RAZ-oh-loh-py-RIM-ih-deen",
+  "what_it_is": "A pyrazole (adjacent N-N 5-ring) fused to a pyrimidine (1,3-diaza 6-ring). The [3,4-d] isomer is a close purine isostere; the [1,5-a] isomer is a bridgehead-N bicyclic.",
+  "disambiguation": "vs purine (imidazo[4,5-d]pyrimidine: the 5-ring N are 1,3 / NON-adjacent) -- pyrazolo[3,4-d] has its two 5-ring N ADJACENT (N-N); vs pyrrolopyrimidine / 7-deazapurine (only one N in the 5-ring); vs imidazo[1,2-a]pyrimidine. [1,5-a] vs [3,4-d]: [1,5-a] shares a bridgehead N (no free pyrazole N-H), [3,4-d] is a fused pair with an N-H.",
+  "med_chem_notes": "pyrazolo[3,4-d]pyrimidine is a purine/ATP-mimetic kinase hinge binder and xanthine-oxidase scaffold (allopurinol; ibrutinib, PP1/PP2). pyrazolo[1,5-a]pyrimidine underlies the 'Z-drug' hypnotics (zaleplon; GABA-A). Weakly basic ring N; flat and lipophilic.",
+  "example": {
+    "name": "Allopurinol",
+    "smiles": "O=c1[nH]cnc2[nH]ncc12",
+    "canonical_smiles": "O=c1[nH]cnc2[nH]ncc12"
+  },
+  "example_drugs": [
+    "Allopurinol",
+    "Ibrutinib"
+  ],
+  "related_groups": [
+    "purine",
+    "pyrrolopyrimidine",
+    "pyrimidine",
+    "pyrazole"
+  ],
+  "mnemonic": "Pyrazole (N-N) + pyrimidine; put the 5-ring N's ADJACENT and you get a purine look-alike ([3,4-d]) -- purine keeps them apart.",
+  "needs_review": true
+}

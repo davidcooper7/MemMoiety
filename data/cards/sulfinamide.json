@@ -1,0 +1,25 @@
+{
+  "id": "sulfinamide",
+  "name": "Sulfinamide",
+  "synonyms": [
+    "sulfinic acid amide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)N(*)*",
+  "canonical_smiles": "*N(*)S(*)=O",
+  "smarts": "[#6][SX3](=[OX1])[NX3]",
+  "pronunciation": "sul-FIN-uh-mide",
+  "what_it_is": "The amide of a sulfinic acid: a sulfur(IV) centre bearing one oxygen (S=O), one nitrogen and one carbon - pyramidal and potentially stereogenic at sulfur.",
+  "disambiguation": "Count the oxygens on sulfur: sulfenamide (S-N) 0, sulfinamide (O=S-N) 1, sulfonamide (O2S-N) 2. vs sulfoximine: S(VI) bearing both =O and =NR plus a carbon. vs sulfinic acid: -S(=O)-OH (O-H not N). The single S=O plus a lone pair makes sulfur a configurationally stable stereocentre (basis of tert-butanesulfinamide / Ellman's auxiliary).",
+  "med_chem_notes": "Chiral-at-sulfur; the hallmark use is as a chiral auxiliary / ammonia surrogate (tert-butanesulfinamide, Ellman's auxiliary) for asymmetric amine synthesis. N-H is weakly acidic. Readily oxidised up to the sulfonamide, and rare as a final pharmacophore - no marketed drug carries one, so no example structure is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "sulfonamide",
+    "sulfoxide",
+    "sulfoximine",
+    "sulfamate"
+  ],
+  "mnemonic": "Sulf-IN-amide = one O on S, in between sulfenamide (0) and sulfonamide (2); that single S=O makes sulfur chiral.",
+  "needs_review": true
+}

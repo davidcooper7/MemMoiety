@@ -1,0 +1,26 @@
+{
+  "id": "squaramide",
+  "name": "Squaramide",
+  "synonyms": [
+    "3,4-diaminocyclobut-3-ene-1,2-dione",
+    "squaric acid diamide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*NC1=C(N*)C(=O)C1=O",
+  "canonical_smiles": "*Nc1c(N*)c(=O)c1=O",
+  "smarts": "[NX3][CX3]1=[CX3]([NX3])[CX3](=[OX1])[CX3]1=[OX1]",
+  "pronunciation": "SKWAIR-uh-mide",
+  "what_it_is": "A four-membered cyclobutenedione ('squarate') core carrying two nitrogen substituents — a rigid, partially aromatic vinylogous diamide derived from squaric acid.",
+  "disambiguation": "Packs two N-H donors and two C=O acceptors on a rigid, planar 4-ring. vs urea: a single carbonyl between two N's, flexible and acyclic — squaramide is a more preorganized, stronger double H-bond donor and a urea bioisostere. vs amide: one C=O, one N. vs squaric acid: the di-hydroxy/di-one parent (no amine).",
+  "med_chem_notes": "Strong, directional double H-bond donor; urea/guanidine bioisostere and a workhorse motif in anion-binding organocatalysis. The N-H's are moderately acidic (deprotonation gains ring aromatic stabilization). Rigid spacer that fixes the two N substituents at a defined distance and angle; a good carboxylate-binding mimic. Still confined to tool compounds and clinical-stage chemotypes, so no marketed example is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "urea",
+    "amide",
+    "guanidine",
+    "thiourea"
+  ],
+  "mnemonic": "SQUAREamide = a literal square (4-membered ring) wearing two amides — a stiffer, stronger-H-bonding cousin of urea.",
+  "needs_review": true
+}

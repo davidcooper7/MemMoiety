@@ -1,0 +1,34 @@
+{
+  "id": "benzodioxole",
+  "name": "1,3-Benzodioxole",
+  "synonyms": [
+    "methylenedioxyphenyl",
+    "MDP",
+    "piperonyl (as the substituent)"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "C1Oc2ccccc2O1",
+  "canonical_smiles": "c1ccc2c(c1)OCO2",
+  "smarts": "[CX4]1[OX2]c2ccccc2[OX2]1",
+  "pronunciation": "ben-zoh-dy-OX-ole",
+  "what_it_is": "A benzene ring bridged across two adjacent positions by an O-CH2-O unit - a cyclic formaldehyde acetal fused to the ring (the methylenedioxyphenyl group).",
+  "disambiguation": "vs catechol: benzodioxole is the catechol's two ortho-OH groups cyclized (capped) by a single methylene, masking the free catechol. vs 1,4-benzodioxane (2,3-dihydro-1,4-benzodioxine): a SIX-membered O-CH2-CH2-O ring, not the five-membered O-CH2-O. vs benzofuran: one ring oxygen, not two. The acetal CH2 (the methylenedioxy) is the metabolically reactive handle.",
+  "med_chem_notes": "The methylenedioxy CH2 is oxidized by CYP (notably CYP3A4) to a carbene that chelates heme iron, forming a metabolic-intermediate complex (MIC) - a classic mechanism-based (time-dependent) CYP inhibition / structural-alert flag; metabolism can also unmask the catechol. Lipophilic and flat. Seen in paroxetine, tadalafil, and naturals (safrole, piperine).",
+  "example": {
+    "name": "Paroxetine",
+    "smiles": "Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1",
+    "canonical_smiles": "Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1"
+  },
+  "example_drugs": [
+    "Paroxetine",
+    "Tadalafil"
+  ],
+  "related_groups": [
+    "acetal",
+    "benzofuran",
+    "phenol",
+    "coumarin"
+  ],
+  "mnemonic": "Benzo-di-oxole: two O bridged by ONE CH2 across the ring - a capped catechol (methylenedioxy) that traps CYP.",
+  "needs_review": true
+}

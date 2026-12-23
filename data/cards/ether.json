@@ -1,0 +1,35 @@
+{
+  "id": "ether",
+  "name": "Ether (dialkyl)",
+  "synonyms": [
+    "dialkyl ether",
+    "alkoxy"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*O*",
+  "canonical_smiles": "*O*",
+  "smarts": "[#6;!$([CX3]=[OX1]);!$([CX4]([OX2])[OX2])][OX2][#6;!$([CX3]=[OX1]);!$([CX4]([OX2])[OX2])]",
+  "pronunciation": "EE-ther",
+  "what_it_is": "An oxygen single-bonded to two carbon substituents (C-O-C).",
+  "disambiguation": "A plain O bridging two carbons, no carbonyl and no O-H. vs ester: one side is a carbonyl, C(=O)-O-C. vs alcohol: an O-H with only one carbon. vs acetal: one carbon bears two O's. vs enol ether: the O is on an sp2 vinylic carbon (C=C-O-C).",
+  "med_chem_notes": "Weak H-bond acceptor (lone pairs), chemically fairly inert. Main liability is CYP-mediated O-dealkylation (methyl ethers -> phenol/alcohol + formaldehyde). Modestly improves solubility relative to a CH2.",
+  "example": {
+    "name": "Venlafaxine",
+    "smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",
+    "canonical_smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1"
+  },
+  "example_drugs": [
+    "Venlafaxine",
+    "Codeine",
+    "Metoprolol"
+  ],
+  "related_groups": [
+    "alcohol",
+    "ester",
+    "enol-ether",
+    "acetal",
+    "phenol"
+  ],
+  "mnemonic": "ETHER = two carbons tETHERed by one O — no H, no C=O: the plainest C-O-C.",
+  "needs_review": true
+}

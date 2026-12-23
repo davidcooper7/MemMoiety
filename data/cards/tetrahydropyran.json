@@ -1,0 +1,34 @@
+{
+  "id": "tetrahydropyran",
+  "name": "Tetrahydropyran (oxane)",
+  "synonyms": [
+    "oxane",
+    "tetrahydro-2H-pyran",
+    "THP"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CCOCC1",
+  "canonical_smiles": "C1CCOCC1",
+  "smarts": "[OX2r6]1[CX4r6][CX4r6][CX4r6][CX4r6][CX4r6]1",
+  "pronunciation": "TET-ruh-hy-droh-PY-ran (OKS-ayn)",
+  "what_it_is": "A saturated six-membered ring with a single ring oxygen: the fully reduced form of pyran, i.e. cyclohexane with one CH2 replaced by O.",
+  "disambiguation": "vs tetrahydrofuran: 6-membered vs 5-membered. vs 1,4-dioxane: one ring O vs two. vs piperidine / morpholine: those carry a basic ring N; tetrahydropyran's O is non-basic. vs pyran: pyran is unsaturated. Note: the 2-tetrahydropyranyl (THP) protecting group is this ring attached through C2, where it is an acid-labile O,O-acetal; that acetal, not the plain ring ether, is the protecting group.",
+  "med_chem_notes": "Non-basic H-bond-acceptor oxygen; lowers logP and adds solubility and sp3 / 3D character vs phenyl or cyclohexane. No ionization. Metabolic soft spots at the O-adjacent (alpha) C-H positions (CYP oxidation).",
+  "example": {
+    "name": "Empagliflozin",
+    "smiles": "OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O",
+    "canonical_smiles": "OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O"
+  },
+  "example_drugs": [
+    "Empagliflozin",
+    "Dapagliflozin"
+  ],
+  "related_groups": [
+    "tetrahydrofuran",
+    "morpholine",
+    "oxetane",
+    "piperidine"
+  ],
+  "mnemonic": "Oxane = cyclohexane with one carbon swapped for oxygen; 'tetrahydropyran' = pyran with four H's added (fully saturated).",
+  "needs_review": true
+}

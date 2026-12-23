@@ -1,0 +1,33 @@
+{
+  "id": "thioether",
+  "name": "Thioether (sulfide)",
+  "synonyms": [
+    "sulfide",
+    "organic sulfide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S*",
+  "canonical_smiles": "*S*",
+  "smarts": "[#6][SX2;!$(S[SX2]);!$(S[#7])][#6]",
+  "pronunciation": "THY-oh-EE-ther",
+  "what_it_is": "Two carbon substituents joined by a divalent sulfur (C-S-C): the sulfur analog of an ether.",
+  "disambiguation": "vs ether (C-O-C): S instead of O - thioether sulfur is larger, more polarizable, a softer donor/better metal ligand and, unlike ether oxygen, is readily oxidized. vs sulfoxide (R-S(=O)-R) and sulfone (R-S(=O)2-R): the mono- and di-oxidized forms of the same C-S-C core; a thioether has no S=O. vs disulfide (C-S-S-C): two sulfurs bonded to each other. vs thiol (C-S-H): a free S-H, not dialkylated.",
+  "med_chem_notes": "Metabolic soft spot: readily oxidized in vivo by CYP/FMO to the sulfoxide and then the sulfone (often the circulating or liability-bearing metabolite). Soft, polarizable sulfur can chelate metals and make weak S...O/pi contacts; adds lipophilicity. The sulfide->sulfoxide->sulfone oxidation ladder is a classic property-tuning handle.",
+  "example": {
+    "name": "Cimetidine",
+    "smiles": "CN=C(NC#N)NCCSCc1nc[nH]c1C",
+    "canonical_smiles": "CN=C(NC#N)NCCSCc1nc[nH]c1C"
+  },
+  "example_drugs": [
+    "Cimetidine",
+    "Azathioprine",
+    "Montelukast"
+  ],
+  "related_groups": [
+    "sulfoxide",
+    "sulfone",
+    "disulfide"
+  ],
+  "mnemonic": "THIO-ether = ether with Sulfur swapped for Oxygen; add oxygens up the ladder -> sulfOXIDE (one O) -> sulfONE (two O).",
+  "needs_review": true
+}

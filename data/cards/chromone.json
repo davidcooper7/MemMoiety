@@ -1,0 +1,35 @@
+{
+  "id": "chromone",
+  "name": "Chromone",
+  "synonyms": [
+    "4H-chromen-4-one",
+    "4H-1-benzopyran-4-one",
+    "1,4-benzopyrone",
+    "gamma-chromone"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=c1ccoc2ccccc12",
+  "canonical_smiles": "O=c1ccoc2ccccc12",
+  "smarts": "[OX1]=[#6]1[#6]~[#6][#8]c2ccccc21",
+  "pronunciation": "KROH-mohn",
+  "what_it_is": "A benzene ring fused to a 4-pyranone (gamma-pyranone): a benzopyran with ring oxygen at position 1 and a ketone carbonyl at position 4.",
+  "disambiguation": "Chromone and coumarin share the benzopyran skeleton but differ in carbonyl position and type: chromone = 4-one, a vinylogous ring KETONE not directly bonded to the ring O; coumarin = 2-one, a LACTONE with the carbonyl adjacent to the ring O (hydrolyzable). Flavone is 2-phenylchromone; chromanone is the 2,3-dihydro (non-aromatic) pyranone.",
+  "med_chem_notes": "Scaffold of flavones/isoflavones and of cromolyn and khellin; the 4-pyranone C=O is an H-bond acceptor in a conjugated (vinylogous) system; more hydrolytically stable than the coumarin lactone; a privileged scaffold hitting kinases and many other targets.",
+  "example": {
+    "name": "Cromoglicic acid",
+    "smiles": "O=C(O)c1cc(=O)c2c(OCC(O)COc3cccc4oc(C(=O)O)cc(=O)c34)cccc2o1",
+    "canonical_smiles": "O=C(O)c1cc(=O)c2c(OCC(O)COc3cccc4oc(C(=O)O)cc(=O)c34)cccc2o1"
+  },
+  "example_drugs": [
+    "Cromoglicic acid",
+    "Flavoxate"
+  ],
+  "related_groups": [
+    "coumarin",
+    "benzofuran",
+    "quinolone",
+    "xanthine"
+  ],
+  "mnemonic": "chrOMone: Oxygen at 1, ketONe at 4 - carbonyl at the 4-position (coumarin's is a lactone at 2).",
+  "needs_review": true
+}

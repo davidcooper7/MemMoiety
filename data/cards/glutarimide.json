@@ -1,0 +1,35 @@
+{
+  "id": "glutarimide",
+  "name": "Glutarimide",
+  "synonyms": [
+    "piperidine-2,6-dione",
+    "2,6-dioxopiperidine",
+    "glutaric imide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CCCC(=O)N1",
+  "canonical_smiles": "O=C1CCCC(=O)N1",
+  "smarts": "[OX1]=[CX3]1[CX4][CX4][CX4][CX3](=[OX1])[NX3]1",
+  "pronunciation": "gloo-TAR-im-ide",
+  "what_it_is": "A six-membered saturated ring bearing an imide - two carbonyls flanking a single NH (piperidine-2,6-dione), the cyclic imide of glutaric acid.",
+  "disambiguation": "Ring size and saturation tell the imides apart: glutarimide = 6-membered saturated, succinimide = 5-membered saturated, phthalimide = 5-membered imide fused to benzene (aromatic), maleimide = 5-membered UNSATURATED imide (Michael-acceptor warhead). Glutarimide is the saturated 6-ring with no alkene.",
+  "med_chem_notes": "The cereblon (CRBN)-binding warhead of thalidomide, lenalidomide and pomalidomide - the glutarimide inserts into the CRBN tri-tryptophan pocket, central to molecular glues and CRBN-recruiting PROTACs; imide NH is weakly acidic (pKa ~11-12) and an H-bond donor; the alpha-stereocenter next to N can epimerize/racemize in vivo.",
+  "example": {
+    "name": "Lenalidomide",
+    "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O",
+    "canonical_smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O"
+  },
+  "example_drugs": [
+    "Lenalidomide",
+    "Thalidomide",
+    "Pomalidomide"
+  ],
+  "related_groups": [
+    "phthalimide",
+    "maleimide",
+    "hydantoin",
+    "oxindole"
+  ],
+  "mnemonic": "Glutarimide = the 6-ring imide = thalidomide's cereblon glue (succinimide is its 5-ring cousin).",
+  "needs_review": true
+}

@@ -522,6 +522,414 @@
       "name": "Squaramide",
       "class": "carbonyl derivative",
       "priority": 5
+    },
+    {
+      "id": "tetrahydroisoquinoline",
+      "name": "1,2,3,4-Tetrahydroisoquinoline",
+      "class": "saturated N-heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "pyridinone",
+      "name": "2-Pyridone",
+      "class": "6-membered heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "bicyclopentane",
+      "name": "Bicyclo[1.1.1]pentane (BCP)",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "acrylamide",
+      "name": "Acrylamide (Michael acceptor)",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "oxindole",
+      "name": "Oxindole (2-indolinone)",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "isoindolinone",
+      "name": "Isoindolinone",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "indoline",
+      "name": "Indoline",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thiomorpholine",
+      "name": "Thiomorpholine",
+      "class": "saturated heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "quinuclidine",
+      "name": "Quinuclidine",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "quinolone",
+      "name": "4-Quinolone",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "naphthyridine-1-8",
+      "name": "1,8-Naphthyridine",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "benzisoxazole",
+      "name": "1,2-Benzisoxazole (benzo[d]isoxazole)",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "benzisothiazole",
+      "name": "1,2-Benzisothiazole (benzo[d]isothiazole)",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "tetrazine-1-2-4-5",
+      "name": "1,2,4,5-Tetrazine",
+      "class": "6-membered heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "coumarin",
+      "name": "Coumarin (2H-chromen-2-one)",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "benzodioxole",
+      "name": "1,3-Benzodioxole (methylenedioxyphenyl)",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thiazolidinedione",
+      "name": "Thiazolidine-2,4-dione (TZD)",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "aniline",
+      "name": "Aniline",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "phthalazine",
+      "name": "Phthalazine",
+      "class": "fused heteroaromatic",
+      "priority": 5
+    },
+    {
+      "id": "chromone",
+      "name": "Chromone (4H-chromen-4-one)",
+      "class": "fused heterocycle",
+      "priority": 5
+    },
+    {
+      "id": "amide",
+      "name": "Amide",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "ester",
+      "name": "Ester",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "amine",
+      "name": "Amine (aliphatic)",
+      "class": "nitrogen functional group",
+      "priority": 3
+    },
+    {
+      "id": "dihydropyridine",
+      "name": "1,4-Dihydropyridine",
+      "class": "saturated N-heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "pyrrolopyrimidine",
+      "name": "Pyrrolo[2,3-d]pyrimidine (7-deazapurine)",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "thienopyrimidine",
+      "name": "Thienopyrimidine",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "xanthine",
+      "name": "Xanthine",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "maleimide",
+      "name": "Maleimide",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "sulfonyl-fluoride",
+      "name": "Sulfonyl fluoride",
+      "class": "sulfur functional group",
+      "priority": 4
+    },
+    {
+      "id": "phthalimide",
+      "name": "Phthalimide",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "tropane",
+      "name": "Tropane",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "quinazolinone",
+      "name": "4(3H)-Quinazolinone",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "cinnoline",
+      "name": "Cinnoline",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "ketone",
+      "name": "Ketone",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "aldehyde",
+      "name": "Aldehyde",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "ether",
+      "name": "Ether (dialkyl)",
+      "class": "oxygen functional group",
+      "priority": 4
+    },
+    {
+      "id": "alcohol",
+      "name": "Alcohol (aliphatic hydroxyl)",
+      "class": "oxygen functional group",
+      "priority": 4
+    },
+    {
+      "id": "imine",
+      "name": "Imine (Schiff base)",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "glutarimide",
+      "name": "Glutarimide (piperidine-2,6-dione)",
+      "class": "carbonyl derivative",
+      "priority": 5
+    },
+    {
+      "id": "pteridine",
+      "name": "Pteridine",
+      "class": "fused heteroaromatic",
+      "priority": 5
+    },
+    {
+      "id": "phenothiazine",
+      "name": "Phenothiazine",
+      "class": "fused heteroaromatic",
+      "priority": 5
+    },
+    {
+      "id": "phenylethanolamine",
+      "name": "Phenylethanolamine",
+      "class": "nitrogen functional group",
+      "priority": 3
+    },
+    {
+      "id": "catechol",
+      "name": "Catechol (benzene-1,2-diol)",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "resorcinol",
+      "name": "Resorcinol (benzene-1,3-diol)",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "saligenin",
+      "name": "Saligenin (salicyl alcohol)",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "aryloxypropanolamine",
+      "name": "Aryloxypropanolamine",
+      "class": "nitrogen functional group",
+      "priority": 3
+    },
+    {
+      "id": "carbostyril",
+      "name": "Carbostyril (quinolin-2(1H)-one)",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "benzodiazepine",
+      "name": "Benzodiazepine",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "sulfonylurea",
+      "name": "Sulfonylurea",
+      "class": "sulfur functional group",
+      "priority": 3
+    },
+    {
+      "id": "tetrahydroquinoline",
+      "name": "1,2,3,4-Tetrahydroquinoline",
+      "class": "saturated N-heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "biguanide",
+      "name": "Biguanide",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "carbazole",
+      "name": "Carbazole",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "thienopyridine",
+      "name": "Thienopyridine",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "pyrazolopyrimidine",
+      "name": "Pyrazolopyrimidine",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "succinimide",
+      "name": "Succinimide",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "imidazoline",
+      "name": "Imidazoline (2-imidazoline)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "azepane",
+      "name": "Azepane (hexahydroazepine)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "diketopiperazine",
+      "name": "Diketopiperazine (piperazine-2,5-dione)",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "isatin",
+      "name": "Isatin (indoline-2,3-dione)",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "phosphoramidate",
+      "name": "Phosphoramidate",
+      "class": "phosphorus functional group",
+      "priority": 4
+    },
+    {
+      "id": "phosphate",
+      "name": "Phosphate ester",
+      "class": "phosphorus functional group",
+      "priority": 4
+    },
+    {
+      "id": "vinyl-sulfone",
+      "name": "Vinyl sulfone",
+      "class": "sulfur functional group",
+      "priority": 4
+    },
+    {
+      "id": "chromane",
+      "name": "Chromane (3,4-dihydro-2H-1-benzopyran)",
+      "class": "fused heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "oxime-ether",
+      "name": "Oxime ether (O-alkyl oxime)",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "trifluoromethyl-ketone",
+      "name": "Trifluoromethyl ketone",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "barbiturate",
+      "name": "Barbiturate (barbituric acid)",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "cubane",
+      "name": "Cubane",
+      "class": "carbocycle",
+      "priority": 4
+    },
+    {
+      "id": "cyanoguanidine",
+      "name": "Cyanoguanidine (N-cyanoguanidine)",
+      "class": "nitrogen functional group",
+      "priority": 5
     }
   ]
 }

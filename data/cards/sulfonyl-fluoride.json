@@ -1,0 +1,26 @@
+{
+  "id": "sulfonyl-fluoride",
+  "name": "Sulfonyl fluoride",
+  "synonyms": [
+    "sulfonic acid fluoride"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)F",
+  "canonical_smiles": "*S(=O)(=O)F",
+  "smarts": "[#6][SX4](=[OX1])(=[OX1])F",
+  "pronunciation": "SUL-fuh-nil FLOR-ide",
+  "what_it_is": "A sulfur(VI) center with two S=O bonds and an S-F bond attached to carbon (R-SO2F).",
+  "disambiguation": "vs sulfonamide (S-N instead of S-F; the sulfonamide is stable and unreactive, the sulfonyl fluoride is an electrophilic warhead); vs sulfonyl chloride (S-Cl is far more reactive and water-labile -- SO2F is uniquely balanced, stable to bulk water yet reactive to protein nucleophiles); vs sulfonate ester (S-O-R); vs sulfone (two carbons on S, no leaving group).",
+  "med_chem_notes": "The SuFEx 'privileged' covalent warhead: a latent electrophile relatively inert to water and glutathione that labels activated Ser/Thr/Tyr/Lys (and His) residues, giving tunable, context-dependent covalent inhibitors and chemical probes. Still a chemical-biology tool rather than a drug motif - no marketed drug carries one, so no example structure is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "sulfonamide",
+    "sulfone",
+    "sulfamate",
+    "acrylamide",
+    "maleimide"
+  ],
+  "mnemonic": "SO2F: swap sulfonamide's N for F and it wakes up -- a water-stable warhead that bites Ser/Tyr/Lys (SuFEx).",
+  "needs_review": true
+}

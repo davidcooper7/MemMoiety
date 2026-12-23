@@ -1,0 +1,33 @@
+{
+  "id": "resorcinol",
+  "name": "Resorcinol",
+  "synonyms": [
+    "benzene-1,3-diol",
+    "1,3-dihydroxybenzene",
+    "m-dihydroxybenzene"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "Oc1cccc(O)c1",
+  "canonical_smiles": "Oc1cccc(O)c1",
+  "smarts": "[OX2H]c1cccc([OX2H])c1",
+  "pronunciation": "ri-ZOR-si-nol",
+  "what_it_is": "A benzene ring with two hydroxyl groups in a 1,3 (meta) relationship.",
+  "disambiguation": "Of the benzenediols, resorcinol = 1,3 (meta), catechol = 1,2 (ortho, chelates a metal / forms an ortho-quinone), hydroquinone = 1,4 (para, forms a para-quinone). The 1,3 oxygens cannot chelate one metal in bidentate fashion nor collapse to a single-ring quinone, so resorcinol is far more metabolically stable than catechol (not the COMT liability). The two meta OH strongly activate the 2,4,6 ring positions to electrophilic substitution.",
+  "med_chem_notes": "Used as a COMT-resistant bioisostere of catechol to cut metabolic clearance - the marketed resorcinol beta-agonists terbutaline and fenoterol outlast the catecholamines for exactly this reason. Mildly acidic phenol (pKa ~9.4). The resorcinol motif is also a recurring Hsp90 ATP-site pharmacophore in clinical-stage compounds (ganetespib, onalespib).",
+  "example": {
+    "name": "Terbutaline",
+    "smiles": "CC(C)(C)NCC(O)c1cc(O)cc(O)c1",
+    "canonical_smiles": "CC(C)(C)NCC(O)c1cc(O)cc(O)c1"
+  },
+  "example_drugs": [
+    "Terbutaline",
+    "Fenoterol"
+  ],
+  "related_groups": [
+    "catechol",
+    "saligenin",
+    "phenol"
+  ],
+  "mnemonic": "ReSORcinol - the OHs are one carbon apart (meta, 1,3); the 'in-between' diol.",
+  "needs_review": true
+}

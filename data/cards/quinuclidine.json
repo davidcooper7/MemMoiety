@@ -1,0 +1,32 @@
+{
+  "id": "quinuclidine",
+  "name": "Quinuclidine",
+  "synonyms": [
+    "1-azabicyclo[2.2.2]octane",
+    "ABCO"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CN2CCC1CC2",
+  "canonical_smiles": "C1CN2CCC1CC2",
+  "smarts": "[NX3]12[CX4][CX4][CX4]([CX4][CX4]1)[CX4][CX4]2",
+  "pronunciation": "kwih-NOO-kli-deen",
+  "what_it_is": "A rigid bicyclo[2.2.2]octane cage with a bridgehead nitrogen - a caged, conformationally locked tertiary amine.",
+  "disambiguation": "vs DABCO (1,4-diazabicyclo[2.2.2]octane): DABCO has nitrogen at BOTH bridgeheads; quinuclidine has only one. vs tropane/granatane: larger azabicyclic cages with an N in a bridge, not a true bridgehead N. vs piperidine: quinuclidine's N is caged, exposing an unhindered lone pair. The bridgehead tertiary amine is unusually strong and nucleophilic (pKaH ~11), more basic than most acyclic tertiary amines.",
+  "med_chem_notes": "Strongly basic, unhindered, nucleophilic tertiary amine (pKaH ~11); rigid 3D vector-defining scaffold. Core of solifenacin, aclidinium, mequitazine, and the quinine/cinchona alkaloids. Also a potent nucleophilic Lewis-base organocatalyst (like DABCO).",
+  "example": {
+    "name": "Solifenacin",
+    "smiles": "O=C(O[C@H]1CN2CCC1CC2)N1CCc2ccccc2[C@@H]1c1ccccc1",
+    "canonical_smiles": "O=C(O[C@H]1CN2CCC1CC2)N1CCc2ccccc2[C@@H]1c1ccccc1"
+  },
+  "example_drugs": [
+    "Solifenacin",
+    "Quinine"
+  ],
+  "related_groups": [
+    "piperidine",
+    "pyrrolidine",
+    "bicyclopentane"
+  ],
+  "mnemonic": "Quinuclidine = quinine's caged amine: a [2.2.2] cage with N at ONE bridgehead (DABCO has two).",
+  "needs_review": true
+}

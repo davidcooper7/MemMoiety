@@ -1,0 +1,30 @@
+{
+  "id": "difluoromethyl",
+  "name": "Difluoromethyl",
+  "synonyms": [
+    "CF2H group"
+  ],
+  "class": "fluorine motif",
+  "smiles": "*C(F)F",
+  "canonical_smiles": "*C(F)F",
+  "smarts": "[#6][CX4H1](F)F",
+  "pronunciation": "dy-FLOOR-oh-METH-il",
+  "what_it_is": "A methyl group with two of its hydrogens replaced by fluorine (-CHF2); one polarized C-H remains.",
+  "disambiguation": "vs trifluoromethyl (-CF3): no H, a purely lipophilic electron-withdrawing acceptor. vs fluoromethyl (-CH2F): only one F. vs difluoromethoxy (-OCHF2): O-linked. vs difluoromethylene (-CF2-): internal, no H. The distinguishing feature is the retained, acidified C-H: unlike CF3, CF2H can act as a lipophilic hydrogen-bond DONOR.",
+  "med_chem_notes": "Recognised lipophilic hydrogen-bond donor (donor strength comparable to a thiol or weak alcohol) and a bioisostere for OH, SH and NH - it keeps an H-bond donor while raising lipophilicity and blocking metabolism at that carbon.",
+  "example": {
+    "name": "Eflornithine",
+    "smiles": "NCCCC(N)(C(=O)O)C(F)F",
+    "canonical_smiles": "NCCCC(N)(C(=O)O)C(F)F"
+  },
+  "example_drugs": [
+    "Eflornithine"
+  ],
+  "related_groups": [
+    "trifluoromethyl",
+    "trifluoromethoxy",
+    "pentafluorosulfanyl"
+  ],
+  "mnemonic": "CF2H keeps one H, and that H still donates a hydrogen bond - so difluoromethyl is a 'lipophilic OH mimic', unlike the inert CF3.",
+  "needs_review": true
+}

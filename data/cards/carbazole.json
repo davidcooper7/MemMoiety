@@ -1,0 +1,33 @@
+{
+  "id": "carbazole",
+  "name": "Carbazole",
+  "synonyms": [
+    "9H-carbazole",
+    "dibenzo[b,d]pyrrole",
+    "dibenzopyrrole"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2c(c1)[nH]c1ccccc12",
+  "canonical_smiles": "c1ccc2c(c1)[nH]c1ccccc12",
+  "smarts": "c1ccc2c(c1)nc1ccccc12",
+  "pronunciation": "KAR-buh-zohl",
+  "what_it_is": "A tricyclic aromatic: a central pyrrole flanked by two fused benzene rings, with a single N-H at position 9.",
+  "disambiguation": "vs dibenzofuran (O at 9) and dibenzothiophene (S at 9) -- carbazole has the N-H; vs fluorene (CH2 at 9, no heteroatom); vs acridine (central ring is a 6-membered pyridine with a BASIC N, not a 5-membered pyrrole N-H). The pyrrole-type N-H is a weakly acidic donor, NOT basic.",
+  "med_chem_notes": "Pyrrole-type N -- non-basic; the N-H is weakly acidic (pKa ~17, water estimate; ~19.9 in DMSO). Large, flat, lipophilic tricyclic -> high logP with a DNA-intercalation/aggregation flag. Drugs: carvedilol, carprofen.",
+  "example": {
+    "name": "Carvedilol",
+    "smiles": "COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12",
+    "canonical_smiles": "COc1ccccc1OCCNCC(O)COc1cccc2[nH]c3ccccc3c12"
+  },
+  "example_drugs": [
+    "Carvedilol",
+    "Carprofen"
+  ],
+  "related_groups": [
+    "pyrrole",
+    "indole",
+    "phenothiazine"
+  ],
+  "mnemonic": "Carbazole = two benzenes clamped onto a pyrrole (dibenzopyrrole); the lone N-H points out at position 9 -- acidic, not basic.",
+  "needs_review": true
+}

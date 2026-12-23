@@ -1,0 +1,33 @@
+{
+  "id": "cinnoline",
+  "name": "Cinnoline",
+  "synonyms": [
+    "1,2-diazanaphthalene",
+    "benzo[c]pyridazine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2nnccc2c1",
+  "canonical_smiles": "c1ccc2nnccc2c1",
+  "smarts": "c1ccc2nnccc2c1",
+  "pronunciation": "SIN-oh-leen",
+  "what_it_is": "Naphthalene with two adjacent ring nitrogens at the 1,2-positions (a benzene-fused pyridazine).",
+  "disambiguation": "One of the four benzodiazines; tell them apart by where the two N's sit. Cinnoline 1,2 (adjacent, N-N bond, next to the ring fusion). Phthalazine 2,3 (adjacent, N-N bond, but away from the fusion). Quinazoline 1,3 (NO N-N bond, a CH between them). Quinoxaline 1,4 (NO N-N bond, N's across the ring). Cinnoline and phthalazine both keep the N-N bond; cinnoline's is at 1,2.",
+  "med_chem_notes": "π-deficient diazine; the adjacent N-N (pyridazine-type) gives weakly basic, mediocre-H-bond-accepting nitrogens. Less common than quinazoline/quinoxaline but appears in some kinase and PDE scaffolds (e.g. cinnoline-3-carboxamides). Often built via diazonium cyclizations.",
+  "example": {
+    "name": "Cinoxacin",
+    "smiles": "CCn1nc(C(=O)O)c(=O)c2cc3c(cc21)OCO3",
+    "canonical_smiles": "CCn1nc(C(=O)O)c(=O)c2cc3c(cc21)OCO3"
+  },
+  "example_drugs": [
+    "Cinoxacin"
+  ],
+  "related_groups": [
+    "phthalazine",
+    "quinazoline",
+    "quinoxaline",
+    "pyridazine",
+    "naphthyridine-1-8"
+  ],
+  "mnemonic": "CINnoline = N's SIN together at 1,2, hugging the ring fusion; phthalazine slides the adjacent pair out to 2,3.",
+  "needs_review": true
+}

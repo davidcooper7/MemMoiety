@@ -1,0 +1,33 @@
+{
+  "id": "hydrazide",
+  "name": "Hydrazide (acylhydrazide)",
+  "synonyms": [
+    "acid hydrazide",
+    "acylhydrazide",
+    "carbohydrazide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)NN",
+  "canonical_smiles": "*C(=O)NN",
+  "smarts": "[#6][CX3](=[OX1])[NX3][NX3]",
+  "pronunciation": "HY-druh-zyde",
+  "what_it_is": "The product of a carboxylic acid (or ester) with hydrazine: an amide whose nitrogen carries a second, terminal NH2 (acyl-NH-NH2), containing an N-N single bond.",
+  "disambiguation": "vs amide: a hydrazide has the extra N-N. vs hydrazine: a hydrazide adds the acyl C=O. vs hydrazone: a hydrazone is C=N-N, the condensation product of a hydrazide with an aldehyde or ketone. vs hydroxamic acid: C(=O)-NH-OH is an N-O bond, not N-N. vs semicarbazide: H2N-NH-C(=O)-NH2. The carbonyl-adjacent N-N single bond with a nucleophilic terminal NH2 is the signature.",
+  "med_chem_notes": "Terminal NH2 is nucleophilic and condenses with carbonyls to hydrazones (acylhydrazone conjugation / dynamic chemistry). Often flagged as PAINS/reactive and metabolically labile; aromatic hydrazides (e.g. isoniazid) can carry hepatotoxic / reactive-metabolite liabilities. Weakly basic terminal N.",
+  "example": {
+    "name": "Isoniazid",
+    "smiles": "NNC(=O)c1ccncc1",
+    "canonical_smiles": "NNC(=O)c1ccncc1"
+  },
+  "example_drugs": [
+    "Isoniazid",
+    "Isocarboxazid"
+  ],
+  "related_groups": [
+    "hydrazone",
+    "carboxylic-acid",
+    "hydroxamic-acid"
+  ],
+  "mnemonic": "Hydrazide = acid + hydrazine -> C(=O)-N-N; add a ketone to the tail and it becomes a hydrazone.",
+  "needs_review": true
+}

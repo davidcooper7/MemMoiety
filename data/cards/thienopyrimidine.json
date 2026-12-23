@@ -1,0 +1,33 @@
+{
+  "id": "thienopyrimidine",
+  "name": "Thienopyrimidine",
+  "synonyms": [
+    "thieno[2,3-d]pyrimidine",
+    "thieno[3,2-d]pyrimidine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "C1=CC2=C(S1)N=CN=C2",
+  "canonical_smiles": "c1ncc2ccsc2n1",
+  "smarts": "c1ncnc2ccsc12",
+  "pronunciation": "thee-EE-no-py-RIM-i-deen",
+  "what_it_is": "A thiophene ring fused to a pyrimidine; a sulfur bioisostere of the pyrrolo[2,3-d]pyrimidine/quinazoline cores.",
+  "disambiguation": "vs quinazoline (benzo-fused pyrimidine -- thienopyrimidine swaps the benzo ring for a smaller, electron-rich thiophene); vs pyrrolo[2,3-d]pyrimidine (the pyrrole N-H donor is replaced by thiophene S, so the hinge N-H donor is lost); the [2,3-d] and [3,2-d] isomers differ only in sulfur orientation.",
+  "med_chem_notes": "Common kinase/PI3K hinge-binding scaffold and quinazoline bioisostere; the pyrimidine N1 is the key hinge acceptor. Thiophene adds lipophilicity and a possible S-oxidation metabolic consideration.",
+  "example": {
+    "name": "Olmutinib",
+    "smiles": "C=CC(=O)Nc1cccc(Oc2nc(Nc3ccc(N4CCN(C)CC4)cc3)nc3ccsc23)c1",
+    "canonical_smiles": "C=CC(=O)Nc1cccc(Oc2nc(Nc3ccc(N4CCN(C)CC4)cc3)nc3ccsc23)c1"
+  },
+  "example_drugs": [
+    "Olmutinib"
+  ],
+  "related_groups": [
+    "pyrrolopyrimidine",
+    "quinazoline",
+    "pyrimidine",
+    "thiophene",
+    "benzothiophene"
+  ],
+  "mnemonic": "Thieno = thiophene (S) fused to pyrimidine: take quinazoline and swap its benzene for a sulfur 5-ring.",
+  "needs_review": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "saligenin",
+  "name": "Saligenin",
+  "synonyms": [
+    "salicyl alcohol",
+    "2-hydroxybenzyl alcohol",
+    "2-(hydroxymethyl)phenol"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "OCc1ccccc1O",
+  "canonical_smiles": "OCc1ccccc1O",
+  "smarts": "[OX2H][CX4]c1ccccc1[OX2H]",
+  "pronunciation": "sal-ih-JEN-in",
+  "what_it_is": "A benzene ring carrying a phenolic OH and, ortho to it, a -CH2OH (hydroxymethyl) group; 2-(hydroxymethyl)phenol.",
+  "disambiguation": "Unlike catechol (two phenolic OH directly on the ring), saligenin has one phenol plus one BENZYLIC CH2OH set one carbon off the ring. Differs from salicylic acid (ortho -CO2H) and salicylaldehyde (ortho -CHO) by the oxidation state of that one-carbon substituent (alcohol, not acid or aldehyde).",
+  "med_chem_notes": "The salbutamol/albuterol ring: a COMT-resistant catechol bioisostere - the hydroxymethyl + phenol pair mimics the catechol H-bond donor/acceptor pattern at beta2 but is not O-methylated, giving longer duration than the catecholamines; phenol pKa ~9-10.",
+  "example": {
+    "name": "Salbutamol",
+    "smiles": "CC(C)(C)NCC(O)c1ccc(O)c(CO)c1",
+    "canonical_smiles": "CC(C)(C)NCC(O)c1ccc(O)c(CO)c1"
+  },
+  "example_drugs": [
+    "Salbutamol",
+    "Salmeterol"
+  ],
+  "related_groups": [
+    "catechol",
+    "resorcinol",
+    "phenol",
+    "phenylethanolamine"
+  ],
+  "mnemonic": "Sali- (salicyl) but -genin = the alcohol, not the acid: an ortho phenol next to a CH2OH (salbutamol's ring).",
+  "needs_review": true
+}

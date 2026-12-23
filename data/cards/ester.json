@@ -1,0 +1,34 @@
+{
+  "id": "ester",
+  "name": "Ester",
+  "synonyms": [
+    "carboxylic ester",
+    "carboxylate ester"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)O*",
+  "canonical_smiles": "*OC(*)=O",
+  "smarts": "[#6][CX3](=[OX1])[OX2][#6]",
+  "pronunciation": "ESS-ter",
+  "what_it_is": "A carbonyl carbon bonded to an -OR group (R-C(=O)-O-R').",
+  "disambiguation": "vs amide (-NR2 instead of -OR; the ester is much more hydrolytically labile and a weaker resonance donor, so its C=O is more electrophilic); vs carboxylic acid (-OH instead of -OR); vs carbonate (O-C(=O)-O, two oxygens); vs lactone (the cyclic version). The ester C=O is a moderate H-bond acceptor; it is NOT an H-bond donor.",
+  "med_chem_notes": "Hydrolytically labile and readily cleaved by ubiquitous esterases -> a classic prodrug handle (masks a carboxylic acid or alcohol to boost permeability) but also a metabolic soft spot limiting plasma stability.",
+  "example": {
+    "name": "Aspirin",
+    "smiles": "CC(=O)Oc1ccccc1C(=O)O",
+    "canonical_smiles": "CC(=O)Oc1ccccc1C(=O)O"
+  },
+  "example_drugs": [
+    "Aspirin",
+    "Atropine",
+    "Oseltamivir"
+  ],
+  "related_groups": [
+    "amide",
+    "carboxylic-acid",
+    "lactone",
+    "carbamate"
+  ],
+  "mnemonic": "Ester = the acid's -OH swapped for -OR; that 'R on O' is the esterase's cut site (prodrug trick).",
+  "needs_review": true
+}

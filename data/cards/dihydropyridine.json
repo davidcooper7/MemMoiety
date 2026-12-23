@@ -1,0 +1,33 @@
+{
+  "id": "dihydropyridine",
+  "name": "1,4-Dihydropyridine",
+  "synonyms": [
+    "1,4-DHP",
+    "DHP"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "N1C=CCC=C1",
+  "canonical_smiles": "C1=CNC=CC1",
+  "smarts": "[NX3]1[CX3]=[CX3][CX4][CX3]=[CX3]1",
+  "pronunciation": "dye-hy-dro-PEER-i-deen",
+  "what_it_is": "Pyridine reduced at N1 and C4: a non-aromatic ring with an N-H and an sp3 C4, flanked by two enamine-type C=C bonds.",
+  "disambiguation": "vs pyridine (fully aromatic, sp2 throughout, weakly basic N); the 1,4-DHP is non-aromatic with an N-H and an sp3 CH2 at C4 (para to N). vs 1,2-dihydropyridine (sp3 carbon at C2, adjacent to N). The 4-aryl-3,5-diester-1,4-DHP is the L-type calcium-channel-blocker pharmacophore.",
+  "med_chem_notes": "Core of the dihydropyridine calcium channel blockers (nifedipine, amlodipine, felodipine). Readily oxidized/aromatized back to the inactive pyridine -- photolability plus CYP3A4 metabolism -- a notable stability/metabolic liability. The N-H is weakly acidic, not basic.",
+  "example": {
+    "name": "Nifedipine",
+    "smiles": "COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]",
+    "canonical_smiles": "COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]"
+  },
+  "example_drugs": [
+    "Nifedipine",
+    "Amlodipine",
+    "Felodipine"
+  ],
+  "related_groups": [
+    "pyridine",
+    "pyridinone",
+    "enamine"
+  ],
+  "mnemonic": "1,4-DHP: H on N1, 'H-H' (sp3) on C4 (para). The calcium-blocker ring that keeps wanting to fall back to flat pyridine.",
+  "needs_review": true
+}

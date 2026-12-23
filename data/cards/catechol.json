@@ -1,0 +1,35 @@
+{
+  "id": "catechol",
+  "name": "Catechol",
+  "synonyms": [
+    "benzene-1,2-diol",
+    "pyrocatechol",
+    "1,2-dihydroxybenzene"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "Oc1ccccc1O",
+  "canonical_smiles": "Oc1ccccc1O",
+  "smarts": "[OX2H]c1ccccc1[OX2H]",
+  "pronunciation": "KAT-uh-kawl",
+  "what_it_is": "A benzene ring bearing two hydroxyl groups on adjacent (ortho, 1,2) carbons.",
+  "disambiguation": "One of three benzenediols: catechol = 1,2 (ortho), resorcinol = 1,3 (meta), hydroquinone = 1,4 (para). Only the 1,2 arrangement chelates a metal as a bidentate pair and oxidizes cleanly to an ortho-quinone; resorcinol's 1,3 oxygens do neither. Distinct from a simple phenol (one OH).",
+  "med_chem_notes": "Classic metabolic liability: rapid O-methylation by COMT plus glucuronidation/sulfation give poor oral exposure; readily oxidized to a reactive ortho-quinone (reactive-metabolite / tox flag); strong Fe(III) chelator; phenolic OH pKa ~9.5. Often swapped for a resorcinol or saligenin bioisostere to improve PK.",
+  "example": {
+    "name": "Levodopa",
+    "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O",
+    "canonical_smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O"
+  },
+  "example_drugs": [
+    "Levodopa",
+    "Dopamine",
+    "Entacapone"
+  ],
+  "related_groups": [
+    "resorcinol",
+    "saligenin",
+    "phenol",
+    "phenylethanolamine"
+  ],
+  "mnemonic": "Two eyes side by side - the OHs sit next to each other (ortho, 1,2).",
+  "needs_review": true
+}

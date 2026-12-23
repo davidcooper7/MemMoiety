@@ -1,0 +1,35 @@
+{
+  "id": "quinazolinone",
+  "name": "4(3H)-Quinazolinone",
+  "synonyms": [
+    "4-quinazolinone",
+    "quinazolin-4(3H)-one",
+    "3H-quinazolin-4-one"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1NC=Nc2ccccc21",
+  "canonical_smiles": "O=c1[nH]cnc2ccccc12",
+  "smarts": "[OX1]=[#6]1[#7][#6]~[#7]c2ccccc21",
+  "pronunciation": "kwin-AZ-oh-lin-ohn",
+  "what_it_is": "A quinazoline (benzene fused to a pyrimidine, N at 1 and 3) bearing a 4-oxo group, present as the lactam tautomer with an N3-H amide.",
+  "disambiguation": "Has TWO ring nitrogens (1 and 3) plus a C4 carbonyl. vs quinolone (4-quinolone): only ONE ring N (at position 1) — the rest is carbocyclic. vs quinazoline: fully aromatic, no carbonyl. vs quinoxaline: N at 1,4 and no carbonyl. The pair of N's plus the 4-one is the tell.",
+  "med_chem_notes": "The 4-one sits as a lactam: N3-H is an H-bond donor and weakly acidic; C4=O is an acceptor. Privileged, metabolically stable aromatic scaffold (e.g. methaqualone, raltitrexed/other folate and kinase cores). N3 and C2 are the main diversification points.",
+  "example": {
+    "name": "Idelalisib",
+    "smiles": "CC[C@H](Nc1ncnc2nc[nH]c12)c1nc2cccc(F)c2c(=O)n1-c1ccccc1",
+    "canonical_smiles": "CC[C@H](Nc1ncnc2nc[nH]c12)c1nc2cccc(F)c2c(=O)n1-c1ccccc1"
+  },
+  "example_drugs": [
+    "Idelalisib",
+    "Raltitrexed"
+  ],
+  "related_groups": [
+    "quinazoline",
+    "quinolone",
+    "quinoxaline",
+    "pyridinone",
+    "lactam"
+  ],
+  "mnemonic": "quinazolin-ONE = quinazoline + an -ONE at C4; the two aza (N1,N3) separate it from quinolone's single N.",
+  "needs_review": true
+}

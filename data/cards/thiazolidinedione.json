@@ -1,0 +1,34 @@
+{
+  "id": "thiazolidinedione",
+  "name": "Thiazolidine-2,4-dione",
+  "synonyms": [
+    "TZD",
+    "2,4-thiazolidinedione",
+    "glitazone head group"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CSC(=O)N1",
+  "canonical_smiles": "O=C1CSC(=O)N1",
+  "smarts": "[OX1]=[CX3]1[CX4][SX2][CX3](=[OX1])[NX3]1",
+  "pronunciation": "thy-uh-zoh-li-deen-DY-own",
+  "what_it_is": "A saturated thiazolidine ring (S1, N3) bearing carbonyls at C2 and C4; the acidic C5 methylene sits between the C4 carbonyl and the ring sulfur.",
+  "disambiguation": "vs hydantoin (imidazolidine-2,4-dione): the same 2,4-dione pattern but with TWO ring nitrogens (N1,N3) instead of TZD's S1/N3. vs oxazolidinedione: O1 in place of S1. vs rhodanine (2-thioxothiazolidin-4-one): C2 is a thiocarbonyl (C=S) rather than C=O - a notorious PAINS/frequent-hitter alert. The acidic C5-H (pKa ~6.5) marks the active glitazone pharmacophore.",
+  "med_chem_notes": "The C5 proton is acidic (pKa ~6.3-6.8) and largely ionized at physiological pH, serving as the anionic head group that engages PPAR-gamma (pioglitazone, rosiglitazone). TZDs carry an idiosyncratic hepatotoxicity history (troglitazone withdrawn); arylidene-TZD and rhodanine analogs are frequent assay interferers (PAINS). C5 is the substitution/benzylidene site.",
+  "example": {
+    "name": "Pioglitazone",
+    "smiles": "CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1",
+    "canonical_smiles": "CCc1ccc(CCOc2ccc(CC3SC(=O)NC3=O)cc2)nc1"
+  },
+  "example_drugs": [
+    "Pioglitazone",
+    "Rosiglitazone"
+  ],
+  "related_groups": [
+    "hydantoin",
+    "oxazolidinone",
+    "thiourea",
+    "thiazole"
+  ],
+  "mnemonic": "TZD: thiazolidine + two C=O at 2 and 4 - the acidic C5-H glitazone head that grabs PPAR-gamma.",
+  "needs_review": true
+}

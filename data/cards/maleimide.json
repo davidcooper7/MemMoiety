@@ -1,0 +1,26 @@
+{
+  "id": "maleimide",
+  "name": "Maleimide",
+  "synonyms": [
+    "2,5-pyrroledione",
+    "1H-pyrrole-2,5-dione"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1C=CC(=O)N1*",
+  "canonical_smiles": "*N1C(=O)C=CC1=O",
+  "smarts": "[OX1]=[CX3]1[CX3]=[CX3][CX3](=[OX1])[NX3]1",
+  "pronunciation": "MAY-lee-mide",
+  "what_it_is": "A five-membered cyclic imide (two carbonyls flanking the N) with an electron-poor C=C between the carbonyls -- an activated Michael acceptor.",
+  "disambiguation": "vs succinimide (the saturated ring, NO C=C, so not electrophilic and not a Michael acceptor); vs phthalimide (the C=C is replaced by a fused benzene, so it is not a thiol warhead); vs acrylamide (an acyclic Michael acceptor, generally slower/more tunable). The ring C=C conjugated to two C=O is what makes maleimide thiol-reactive.",
+  "med_chem_notes": "The workhorse thiol-Michael acceptor for cysteine bioconjugation (ADC linkers, chemical probes); fast and Cys-selective near pH 6.5-7.5. Liability: retro-Michael / thiol exchange and thiosuccinimide ring hydrolysis, addressed by self-hydrolyzing next-gen linkers. It is a conjugation reagent rather than a pharmacophore - it reaches patients inside antibody-drug conjugate linkers, not as a small-molecule drug, so no example structure is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "acrylamide",
+    "phthalimide",
+    "hydantoin",
+    "thioether"
+  ],
+  "mnemonic": "MaleIMIDE = an imide with a maleic (C=C) double bond -> the reactive one; saturate the C=C and it becomes harmless succinimide.",
+  "needs_review": true
+}

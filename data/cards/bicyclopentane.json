@@ -1,0 +1,25 @@
+{
+  "id": "bicyclopentane",
+  "name": "Bicyclo[1.1.1]pentane (BCP)",
+  "synonyms": [
+    "BCP",
+    "bicyclo[1.1.1]pentane"
+  ],
+  "class": "carbocycle",
+  "smiles": "*C12CC(*)(C1)C2",
+  "canonical_smiles": "*C12CC(*)(C1)C2",
+  "smarts": "[CX4]12[CX4][CX4]([CX4]1)[CX4]2",
+  "pronunciation": "by-SY-klo-one-one-one-PEN-tane (B-C-P)",
+  "what_it_is": "A strained cage of two bridgehead carbons joined by three CH2 bridges; the 1,3-disubstituted form presents its two exit vectors nearly linearly, like the 1,4 (para) vectors of a benzene ring.",
+  "disambiguation": "vs para-substituted benzene (phenyl): BCP is the saturated, non-aromatic, non-planar surrogate that mimics the 1,4 geometry but with no aromatic ring, no pi-stacking and higher Fsp3. vs cubane and bicyclo[2.2.2]octane (BCO): other rigid para-benzene surrogates with longer bridgehead-bridgehead distances (BCP is the shortest, ~1.9 A). vs a simple cyclopentane or spirocycle: BCP is a rigid bridged cage, not a flexible monocycle.",
+  "med_chem_notes": "The classic para-phenyl bioisostere: replacing a benzene with BCP typically raises solubility, lowers logP, removes aromatic C-H oxidation liabilities and increases Fsp3/3D character while preserving substituent geometry. Chemically and metabolically robust; made from [1.1.1]propellane. No marketed drug yet carries a BCP, so no example structure is shown here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "oxetane",
+    "azetidine",
+    "pentafluorosulfanyl"
+  ],
+  "mnemonic": "[1.1.1] = three one-carbon bridges between two bridgeheads; the 1,3 'poles' stand in for a benzene's para arms - a 3D plug for a flat ring.",
+  "needs_review": true
+}

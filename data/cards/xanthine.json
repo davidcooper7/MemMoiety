@@ -1,0 +1,34 @@
+{
+  "id": "xanthine",
+  "name": "Xanthine",
+  "synonyms": [
+    "3,7-dihydro-1H-purine-2,6-dione",
+    "2,6-dioxopurine"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "C1=NC2=C(N1)C(=O)NC(=O)N2",
+  "canonical_smiles": "O=c1[nH]c(=O)c2[nH]cnc2[nH]1",
+  "smarts": "[OX1]=[#6]1[#7][#6](=[OX1])[#6]2[#7][#6][#7][#6]2[#7]1",
+  "pronunciation": "ZAN-theen",
+  "what_it_is": "A purine bearing carbonyls at C2 and C6 (purine-2,6-dione); the scaffold of caffeine (1,3,7-trimethylxanthine), theophylline and theobromine.",
+  "disambiguation": "vs purine (xanthine is the dioxo/lactam form -- two C=O and extra N-H's, so it is H-bond-rich and only weakly basic, unlike the parent); vs hypoxanthine (6-oxopurine, only one carbonyl); vs uric acid (2,6,8-trioxopurine, an added C8 carbonyl).",
+  "med_chem_notes": "Methylxanthines are adenosine-receptor antagonists and PDE inhibitors (caffeine, theophylline). The imidazole N-H is weakly acidic (pKa ~8); the N-methylation pattern tunes activity. Xanthine is also the substrate oxidized by xanthine oxidase to uric acid.",
+  "example": {
+    "name": "Caffeine",
+    "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",
+    "canonical_smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O"
+  },
+  "example_drugs": [
+    "Caffeine",
+    "Theophylline",
+    "Pentoxifylline"
+  ],
+  "related_groups": [
+    "purine",
+    "pyrimidine",
+    "hydantoin",
+    "imidazole"
+  ],
+  "mnemonic": "Xanthine = purine with two O's (C2 and C6 =O) -- the caffeine core. Add an 8-O and you get uric acid.",
+  "needs_review": true
+}

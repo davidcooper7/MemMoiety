@@ -1,0 +1,36 @@
+{
+  "id": "aryloxypropanolamine",
+  "name": "Aryloxypropanolamine",
+  "synonyms": [
+    "aryloxy propanolamine",
+    "3-aryloxy-2-hydroxypropylamine",
+    "oxypropanolamine beta-blocker side chain"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*OCC(O)CN*",
+  "canonical_smiles": "*NCC(O)CO*",
+  "smarts": "c[OX2][CX4][CX4]([OX2H])[CX4][NX3]",
+  "pronunciation": "AR-il-OX-ee-pro-PAN-ol-a-meen",
+  "what_it_is": "An aryl ether joined to a 3-amino-2-hydroxypropyl chain: Ar-O-CH2-CH(OH)-CH2-NH-R; the oxypropanolamine side chain of beta-blockers.",
+  "disambiguation": "Versus the phenylethanolamine (beta-agonist) core, this inserts an -O-CH2- between the ring and the aminoalcohol, so the chain is an aryloxy-AMINOPROPANOL (ether O + 3 C) instead of an aryl-AMINOETHANOL (2 C) - that single homologation is what shifts agonist pharmacology to antagonism. The amine is usually a secondary isopropyl or tert-butyl amine.",
+  "med_chem_notes": "Defines the '-olol' beta-blockers (propranolol, metoprolol, atenolol); the beta-hydroxyl is a stereocenter (S is the eutomer); basic secondary amine pKaH ~9.5, cationic at physiological pH; the aryl ether linkage is metabolically more robust than a benzylic C-O.",
+  "example": {
+    "name": "Propranolol",
+    "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",
+    "canonical_smiles": "CC(C)NCC(O)COc1cccc2ccccc12"
+  },
+  "example_drugs": [
+    "Propranolol",
+    "Metoprolol",
+    "Atenolol"
+  ],
+  "related_groups": [
+    "phenylethanolamine",
+    "saligenin",
+    "catechol",
+    "ether",
+    "amine"
+  ],
+  "mnemonic": "Aryl-OXY-propanol-amine = the '-olol' drugs: the extra O pushes the aminoalcohol out one unit, turning an agonist into a blocker.",
+  "needs_review": true
+}
