@@ -1,0 +1,41 @@
+{
+  "id": "cyclohexane",
+  "name": "Cyclohexane",
+  "synonyms": [
+    "cyclohexyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "C1CCCCC1",
+  "canonical_smiles": "C1CCCCC1",
+  "smarts": "[CX4;R1]1[CX4;R1][CX4;R1][CX4;R1][CX4;R1][CX4;R1]1",
+  "pronunciation": "SY-kloh-HEK-sayn",
+  "what_it_is": "The six-membered saturated all-carbon ring, and the reference conformation of organic chemistry: the chair.",
+  "disambiguation": "It is benzene with six more hydrogens - same atom count, completely different shape, since cyclohexane is puckered and three-dimensional where benzene is flat. Against the rest of the series: cyclopropane (3, strained), cyclobutane (4, strained), cyclopentane (5, strain-free but floppy), cyclohexane (6, strain-free AND conformationally locked into a chair). Replace one CH2 with O, N or S and you get tetrahydropyran, piperidine or thiane.",
+  "med_chem": {
+    "physical": "Lipophilic, neutral, essentially strain-free. Unlike cyclopentane it sits in one well-defined chair, so substituents are cleanly axial or equatorial and large ones strongly prefer equatorial.",
+    "binding": "No H-bonding. Its value is three-dimensional shape: a 1,2-, 1,3- or 1,4-disubstituted cyclohexane presents vectors a flat ring simply cannot reach.",
+    "metabolism": "Plain CH2 groups, so CYP hydroxylation is the expected route, usually at the 4-position of a monosubstituted ring.",
+    "use": "The standard escape from flatland. Swapping a phenyl for a cyclohexane raises Fsp3, usually improves solubility and often removes an aromatic metabolic soft spot - at the cost of some logP.",
+    "watch": "cis/trans isomers are different compounds with different potency, and ring flip means the conformer you drew may not be the one that binds.",
+    "seen_in": "Antifibrinolytics (tranexamic acid), many kinase and protease inhibitors, and saturated bioisosteres throughout modern design."
+  },
+  "example": {
+    "name": "Tranexamic acid",
+    "smiles": "C1CC(CCC1CN)C(=O)O",
+    "canonical_smiles": "NCC1CCC(C(=O)O)CC1"
+  },
+  "example_drugs": [
+    "Tranexamic acid"
+  ],
+  "related_groups": [
+    "benzene",
+    "cyclopentane",
+    "cyclopropane",
+    "cyclobutane",
+    "tetrahydropyran",
+    "piperidine",
+    "tetralin"
+  ],
+  "mnemonic": "Six carbons in a chair: benzene's shape opposite, and the usual way out of flatland.",
+  "needs_review": true
+}

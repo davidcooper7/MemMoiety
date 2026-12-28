@@ -111,18 +111,26 @@
         ])));
   }
 
-  // The example drug is context, not the lesson: a thumbnail beside the name list.
+  // The example drug is context, not the lesson: names only.
   function seenInSection(c) {
-    const ex = c.example && c.example.name;
     const drugs = c.example_drugs || [];
-    if (!ex && !drugs.length) return null;
+    if (!drugs.length) return null;
     return el('section', { class: 'b-sec' },
       el('h3', { text: 'Seen in' }),
-      el('div', { class: 'seen-row' },
-        ex && el('figure', { class: 'struct thumb' },
-          structImg(c.id, '.example', `${ex}, with the ${c.name} highlighted`),
-          el('figcaption', { text: ex })),
-        drugs.length ? el('p', { class: 'seen-list', text: drugs.join(' \u00b7 ') }) : null));
+      el('p', { class: 'seen-list', text: drugs.join(' \u00b7 ') }));
+  }
+
+  /* "Tell it apart" is a list of contrasts, so render it as one - the single
+     densest block on the card, and the one worth scanning rather than reading. */
+  function tellApartSection(c) {
+    if (!c.disambiguation) return null;
+    const { intro, points } = window.Xref.splitPoints(c.disambiguation);
+    const seen = new Set();
+    if (points.length < 2) return section('Tell it apart', c.disambiguation, 'callout', c.id);
+    return el('section', { class: 'b-sec callout' },
+      el('h3', { text: 'Tell it apart' }),
+      intro ? el('p', { class: 'intro' }, ...prose(intro, c.id, seen)) : null,
+      el('ul', { class: 'points' }, ...points.map((p) => el('li', {}, ...prose(p, c.id, seen)))));
   }
 
   function backFace(c) {
@@ -137,8 +145,8 @@
           c.needs_review && el('span', { class: 'badge warn', title: 'Not yet checked by a human', text: 'Unreviewed' }))),
       el('figure', { class: 'struct hero' }, structImg(c.id, '', `Generic ${c.name} structure`)),
       section('What it is', c.what_it_is, '', c.id),
-      section('Tell it apart', c.disambiguation, 'callout', c.id),
-      section('Mnemonic', c.mnemonic, 'mnemo'),
+      tellApartSection(c),
+      section('Mnemonic', c.mnemonic, 'mnemo', c.id),
       medChemSection(c),
       seenInSection(c),
     ].filter(Boolean);

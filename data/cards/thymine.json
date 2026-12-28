@@ -1,0 +1,42 @@
+{
+  "id": "thymine",
+  "name": "Thymine",
+  "synonyms": [
+    "5-methyluracil",
+    "2,4-dioxo-5-methylpyrimidine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "Cc1c[nH]c(=O)[nH]c1=O",
+  "canonical_smiles": "Cc1c[nH]c(=O)[nH]c1=O",
+  "smarts": "Cc1c[nX3][#6](=[OX1])[nX3,NX3][#6]1=[OX1]",
+  "pronunciation": "THY-meen",
+  "what_it_is": "Uracil with a methyl group at C5: one of the two pyrimidine bases of DNA.",
+  "disambiguation": "The pyrimidinone bases differ by one substituent each. Uracil is the bare 2,4-dione; thymine is uracil plus a 5-methyl; cytosine replaces the C4 carbonyl with an amine, so it is a 4-amino-2-one and not a dione at all. That 5-methyl is the only difference between thymine and uracil, and it is how a cell tells DNA from RNA - and how it detects cytosine deamination damage.",
+  "med_chem": {
+    "physical": "Neutral across the physiological range, planar, with two N-H donors and two carbonyl acceptors. The 5-methyl adds a little lipophilicity.",
+    "binding": "The Watson-Crick face pairs with adenine through two hydrogen bonds; the methyl sits in the DNA major groove where proteins read it.",
+    "metabolism": "As a nucleoside analogue it must be phosphorylated to the triphosphate to act, and thymidine kinase is the usual first step - which is exactly how aciclovir achieves its selectivity.",
+    "use": "The recognition element of thymidine-analogue antivirals and anticancer agents; modify the sugar, keep the base.",
+    "watch": "Nucleoside analogues depend on host kinases, so resistance often comes from losing the activating kinase rather than from changing the target.",
+    "seen_in": "Nucleoside reverse-transcriptase inhibitors (zidovudine, stavudine) and thymidine-based antivirals."
+  },
+  "example": {
+    "name": "Zidovudine",
+    "smiles": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)N=[N+]=[N-]",
+    "canonical_smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O"
+  },
+  "example_drugs": [
+    "Zidovudine",
+    "Stavudine"
+  ],
+  "related_groups": [
+    "uracil",
+    "cytosine",
+    "pyrimidine",
+    "pyrimidinone",
+    "xanthine",
+    "purine"
+  ],
+  "mnemonic": "Uracil plus a methyl at C5. That one methyl is how DNA is told from RNA.",
+  "needs_review": true
+}

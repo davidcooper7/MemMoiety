@@ -1,0 +1,34 @@
+{
+  "id": "anthracene",
+  "name": "Anthracene",
+  "synonyms": [
+    "anthracenyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "c1ccc2cc3ccccc3cc2c1",
+  "canonical_smiles": "c1ccc2cc3ccccc3cc2c1",
+  "smarts": "c1ccc2cc3ccccc3cc2c1",
+  "pronunciation": "AN-thruh-seen",
+  "what_it_is": "Three benzene rings fused in a straight line - the linear tricyclic aromatic hydrocarbon.",
+  "disambiguation": "Linear, which is what separates it from phenanthrene, the angular three-ring isomer. Put a nitrogen in the central ring and you have acridine; put two in, phenazine; the angular version with one N is phenanthridine. Oxidise the central ring to two carbonyls and it becomes anthraquinone, which is the piece actually present in the anthracyclines - the parent hydrocarbon itself is not in any marketed drug, so this card has no example structure.",
+  "med_chem": {
+    "physical": "Very flat, very lipophilic, fully conjugated and fluorescent. No heteroatoms, so no ionisation and no H-bonding.",
+    "binding": "Large enough and flat enough to intercalate between DNA base pairs, which is the binding mode that matters for this shape.",
+    "metabolism": "A polycyclic aromatic hydrocarbon, so arene-oxide formation and the associated genotoxicity are the expected liabilities.",
+    "use": "Not a design element in its own right. It is the geometric parent you use to place acridine, phenazine and the anthraquinones.",
+    "watch": "Flat polycyclic aromatics intercalate DNA nonspecifically and are a general mutagenicity concern; they are also phototoxic.",
+    "seen_in": "As the anthraquinone oxidation state: anthracyclines (doxorubicin, daunorubicin), mitoxantrone, and the anthranoid laxatives."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "acridine",
+    "phenazine",
+    "phenanthridine",
+    "naphthalene",
+    "benzene",
+    "quinone"
+  ],
+  "mnemonic": "Three rings in a straight line. Drop a nitrogen into the middle one and you get acridine.",
+  "needs_review": true
+}

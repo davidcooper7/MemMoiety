@@ -1,0 +1,41 @@
+{
+  "id": "thioester",
+  "name": "Thioester",
+  "synonyms": [
+    "thiolester",
+    "S-acyl"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)S*",
+  "canonical_smiles": "*SC(*)=O",
+  "smarts": "[#6][CX3](=[OX1])[SX2][#6]",
+  "pronunciation": "THY-oh-ESS-ter",
+  "what_it_is": "An ester with sulfur in place of the single-bonded oxygen: R-C(=O)-S-R'.",
+  "disambiguation": "Do not confuse it with a thioamide or thiocarbonyl, where the sulfur replaces the DOUBLE-bonded oxygen. Here the C=O is intact and it is the ester oxygen that became sulfur. That distinction decides the reactivity: sulfur's 3p lone pair overlaps poorly with the carbonyl's 2p, so the usual ester resonance stabilisation is lost and a thioester is much more reactive to acyl transfer than an ordinary ester.",
+  "med_chem": {
+    "physical": "Neutral and more lipophilic than the oxygen ester. The weakened resonance also makes the carbonyl more ketone-like.",
+    "binding": "A weaker acceptor than an ester, and rarely the binding element - it is normally there to be cleaved.",
+    "metabolism": "Hydrolysed fast, both chemically and by esterases and thioesterases, releasing a free thiol. This is exactly how acetyl-CoA works and why thioesters are nature's acyl carriers.",
+    "use": "The standard way to mask a thiol: ship the thioester, let esterases unmask the free SH at the target. Spironolactone's active metabolite is formed this way.",
+    "watch": "Short plasma half-life, and the released thiol brings its own oxidation and odour problems. The acyl group transfers to protein nucleophiles too, not only to water.",
+    "seen_in": "Thiol prodrugs (spironolactone), ACE-inhibitor precursors, and the acyl-CoA chemistry of metabolism."
+  },
+  "example": {
+    "name": "Spironolactone",
+    "smiles": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@@]2([C@@H]3[C@@H]1[C@@H]4CC[C@]5([C@]4(CC3)C)CCC(=O)O5)C",
+    "canonical_smiles": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@H]2CC[C@@]3(C)[C@@H](CC[C@@]34CCC(=O)O4)[C@H]12"
+  },
+  "example_drugs": [
+    "Spironolactone"
+  ],
+  "related_groups": [
+    "ester",
+    "thioamide",
+    "thiocarbonyl",
+    "thiol",
+    "thioether",
+    "carbonyl"
+  ],
+  "mnemonic": "The ester oxygen became S, not the carbonyl one. No resonance, so it hands its acyl group over fast.",
+  "needs_review": true
+}

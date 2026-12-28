@@ -1254,6 +1254,102 @@
       "name": "Sulfate ester",
       "class": "sulfur functional group",
       "priority": 3
+    },
+    {
+      "id": "cyclohexane",
+      "name": "Cyclohexane",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "quinone",
+      "name": "Quinone",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "anthracene",
+      "name": "Anthracene",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "phenanthridine",
+      "name": "Phenanthridine",
+      "class": "fused heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "phenazine",
+      "name": "Phenazine",
+      "class": "fused heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "thiolane",
+      "name": "Thiolane (tetrahydrothiophene)",
+      "class": "saturated heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "thioester",
+      "name": "Thioester",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "rhodanine",
+      "name": "Rhodanine",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "thiazolidine",
+      "name": "Thiazolidine",
+      "class": "saturated heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "oxazolidine",
+      "name": "Oxazolidine",
+      "class": "saturated heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "imidazolidine",
+      "name": "Imidazolidine",
+      "class": "saturated N-heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "isoindoline",
+      "name": "Isoindoline",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "flavone",
+      "name": "Flavone",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "thymine",
+      "name": "Thymine",
+      "class": "6-membered heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "cytosine",
+      "name": "Cytosine",
+      "class": "6-membered heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "semicarbazide",
+      "name": "Semicarbazide",
+      "class": "nitrogen functional group",
+      "priority": 3
     }
   ]
 }

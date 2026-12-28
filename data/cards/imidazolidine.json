@@ -1,0 +1,35 @@
+{
+  "id": "imidazolidine",
+  "name": "Imidazolidine",
+  "synonyms": [
+    "tetrahydroimidazole",
+    "1,3-diazolidine"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CNCN1",
+  "canonical_smiles": "C1CNCN1",
+  "smarts": "[NX3]1[#6X4][NX3][#6X4][#6X4]1",
+  "pronunciation": "im-id-AZ-oh-lih-deen",
+  "what_it_is": "The fully saturated five-membered ring with two nitrogens at 1 and 3.",
+  "disambiguation": "The saturated end of the imidazole series: imidazole is aromatic and amphoteric, imidazoline keeps one C=N and is strongly basic, imidazolidine has neither double bond and is just two ordinary secondary amines. Adding carbonyls gives the familiar drug rings - one C2 carbonyl makes imidazolidinone, C2 and C4 carbonyls make hydantoin, and the thio version is thiohydantoin. The parent ring itself appears in no marketed drug, so this card has no example structure.",
+  "med_chem": {
+    "physical": "Two basic secondary amines on a small flexible ring, so it is very polar and dibasic - nothing like aromatic imidazole's single weakly basic N.",
+    "binding": "Two donors and two acceptors in a compact saturated frame, but it is rarely allowed to bind as the free amine.",
+    "metabolism": "An aminal at C2, which hydrolyses readily to the diamine plus a carbonyl - the same weakness as the oxazolidine, and worse.",
+    "use": "A synthetic intermediate and a protected diamine. In drugs you meet it as hydantoin or imidazolidinone, where the carbonyls remove both the basicity and the aminal.",
+    "watch": "Aminal hydrolysis means the parent ring is not a viable scaffold; the carbonyl-bearing versions are.",
+    "seen_in": "Not as the parent ring. As hydantoin: phenytoin and the antiandrogen thiohydantoins. As imidazolidinone: a common rigidified diamine in peptidomimetics."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "imidazole",
+    "imidazoline",
+    "hydantoin",
+    "thiohydantoin",
+    "oxazolidine",
+    "thiazolidine"
+  ],
+  "mnemonic": "Imidazole fully reduced: two plain amines and an aminal at C2 that water pulls apart.",
+  "needs_review": true
+}

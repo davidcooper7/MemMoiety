@@ -1,0 +1,43 @@
+{
+  "id": "quinone",
+  "name": "Quinone",
+  "synonyms": [
+    "benzoquinone",
+    "para-quinone",
+    "quinonoid"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1C=CC(=O)C=C1",
+  "canonical_smiles": "O=C1C=CC(=O)C=C1",
+  "smarts": "[OX1]=[#6]1[#6]=,:[#6][#6](=[OX1])[#6]=,:[#6]1",
+  "pronunciation": "KWIN-ohn",
+  "what_it_is": "A fully conjugated cyclohexadienedione: two carbonyls on a six-membered ring, 1,4 (para-quinone) or 1,2 (ortho-quinone).",
+  "disambiguation": "A quinone is NOT aromatic, which is the point - it is the two-electron oxidation product of hydroquinone (para) or catechol (ortho), and the pair interconvert. Resorcinol, being 1,3, has no quinone to go to. Do not read it as a ketone either: the ring C=C are polarised by both carbonyls, which makes the quinone a Michael acceptor as well as an oxidant.",
+  "med_chem": {
+    "physical": "Neutral, planar, strongly electron-poor and coloured. Readily reduced - the quinone/hydroquinone couple is a genuine redox pair with a well-defined potential.",
+    "binding": "A good acceptor and a strong pi-stacker, but in practice it more often reacts than binds.",
+    "metabolism": "Reduced by NQO1 to the hydroquinone, or by one electron to the semiquinone radical, which redox-cycles with oxygen to make superoxide. Both routes matter, and which one dominates decides whether the quinone is a toxin or a prodrug.",
+    "use": "Deliberately used where redox chemistry IS the mechanism - bioreductive alkylators and electron-transport agents - and otherwise avoided.",
+    "watch": "A top-tier structural alert. Quinones arylate protein and DNA through Michael addition and generate reactive oxygen species; a para-substituted phenol or aniline that can be oxidised to one is itself a flag.",
+    "seen_in": "Anthracyclines (doxorubicin), mitomycin, vitamin K and the K antagonists, ubiquinone-derived agents."
+  },
+  "example": {
+    "name": "Menadione",
+    "smiles": "CC1=CC(=O)C2=CC=CC=C2C1=O",
+    "canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O"
+  },
+  "example_drugs": [
+    "Menadione",
+    "Doxorubicin"
+  ],
+  "related_groups": [
+    "hydroquinone",
+    "catechol",
+    "resorcinol",
+    "phenol",
+    "carbonyl",
+    "alkene"
+  ],
+  "mnemonic": "Oxidise a hydroquinone and the ring loses its aromaticity: two C=O, a Michael acceptor and a redox cycler in one.",
+  "needs_review": true
+}

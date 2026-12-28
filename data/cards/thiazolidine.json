@@ -1,0 +1,42 @@
+{
+  "id": "thiazolidine",
+  "name": "Thiazolidine",
+  "synonyms": [
+    "tetrahydrothiazole",
+    "1,3-thiazolidine"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CSCN1",
+  "canonical_smiles": "C1CSCN1",
+  "smarts": "[NX3]1[#6X4][SX2][#6X4][#6X4]1",
+  "pronunciation": "thy-AZ-oh-lih-deen",
+  "what_it_is": "The fully saturated five-membered ring with S at 1 and N at 3 - thiazole with all three double bonds reduced.",
+  "disambiguation": "Count what is saturated. Thiazole is fully aromatic; thiazoline keeps one C=N; thiazolidine has none. Add carbonyls and you get the named derivatives: C2=O and C4=O is thiazolidinedione, C2=S and C4=O is rhodanine. Swap the ring sulfur for oxygen or NH and it is oxazolidine or imidazolidine. Its most important appearance is fused - the thiazolidine of every penicillin.",
+  "med_chem": {
+    "physical": "Non-planar and flexible, with a genuinely basic secondary amine (pKaH ~6-7, lowered by the neighbouring sulfur) rather than thiazole's weakly basic aromatic N.",
+    "binding": "An N-H donor plus a basic nitrogen and a polarisable sulfur - more H-bonding capability than the aromatic parent, in a three-dimensional shape.",
+    "metabolism": "Ring S-oxidation, and the C2 aminothiol equilibrium: a thiazolidine can ring-open to the free thiol plus the carbonyl, which is how thiazolidine prodrugs deliver cysteine.",
+    "use": "Carries the stereochemistry and the carboxylate vector in the penicillins; also a cysteine-masking device.",
+    "watch": "Ring-opening releases a free thiol, and the C2 centre can epimerise.",
+    "seen_in": "Penicillins (the penam core of amoxicillin and every other penicillin), and cysteine prodrugs."
+  },
+  "example": {
+    "name": "Amoxicillin",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+    "canonical_smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O"
+  },
+  "example_drugs": [
+    "Amoxicillin"
+  ],
+  "related_groups": [
+    "thiazole",
+    "thiazoline",
+    "thiazolidinedione",
+    "rhodanine",
+    "oxazolidine",
+    "imidazolidine",
+    "beta-lactam"
+  ],
+  "mnemonic": "Thiazole with nothing left unsaturated - and the other half of every penicillin.",
+  "needs_review": true
+}

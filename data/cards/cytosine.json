@@ -1,0 +1,42 @@
+{
+  "id": "cytosine",
+  "name": "Cytosine",
+  "synonyms": [
+    "4-aminopyrimidin-2(1H)-one",
+    "4-amino-2-oxopyrimidine"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "Nc1cc[nH]c(=O)n1",
+  "canonical_smiles": "Nc1cc[nH]c(=O)n1",
+  "smarts": "[NX3;!R][#6]1=,:[#6][#6]=,:[#7][#6](=[OX1])[#7]1",
+  "pronunciation": "SY-toh-seen",
+  "what_it_is": "4-Aminopyrimidin-2-one: the pyrimidine base that pairs with guanine, in both DNA and RNA.",
+  "disambiguation": "Unlike uracil and thymine, cytosine is NOT a dione - the C4 position carries an exocyclic amine instead of a carbonyl, which is what flips its Watson-Crick face from two-bond A-pairing to three-bond G-pairing. Hydrolytic deamination converts that C4 amine to a carbonyl and turns cytosine into uracil, which is the single most common spontaneous DNA lesion and the reason DNA uses thymine at all.",
+  "med_chem": {
+    "physical": "Weakly basic at N3 (pKaH ~4.6), so neutral at pH 7.4. Planar, with an N-H donor, the exocyclic NH2 donor and a carbonyl acceptor.",
+    "binding": "Three hydrogen bonds to guanine - donor, acceptor, donor - which is why GC pairs are the stronger ones.",
+    "metabolism": "Cytidine deaminase is the key enzyme and the main liability: it converts cytosine nucleoside analogues to their inactive uracil forms, which is why cytarabine is given by infusion and why deaminase inhibitors are co-dosed.",
+    "use": "The base of a large and successful nucleoside-analogue family; the 2'-sugar is where the design work happens.",
+    "watch": "Rapid deamination gives short half-lives and is a common resistance route; activation still depends on host kinases.",
+    "seen_in": "Antimetabolites (cytarabine, gemcitabine, azacitidine, decitabine) and antivirals (lamivudine, emtricitabine)."
+  },
+  "example": {
+    "name": "Cytarabine",
+    "smiles": "C1=CN(C(=O)N=C1N)[C@H]2[C@H]([C@@H]([C@H](O2)CO)O)O",
+    "canonical_smiles": "Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1"
+  },
+  "example_drugs": [
+    "Cytarabine",
+    "Lamivudine",
+    "Gemcitabine"
+  ],
+  "related_groups": [
+    "uracil",
+    "thymine",
+    "pyrimidine",
+    "pyrimidinone",
+    "purine"
+  ],
+  "mnemonic": "An amine at C4 instead of a carbonyl: three H-bonds to guanine, and one deamination away from uracil.",
+  "needs_review": true
+}

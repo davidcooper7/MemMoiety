@@ -1,0 +1,43 @@
+{
+  "id": "flavone",
+  "name": "Flavone",
+  "synonyms": [
+    "2-phenylchromone",
+    "2-phenyl-4H-chromen-4-one",
+    "2-phenyl-4H-1-benzopyran-4-one"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "canonical_smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+  "smarts": "O=c1cc(-[#6])oc2ccccc12",
+  "pronunciation": "FLAY-vohn",
+  "what_it_is": "A chromone carrying an aryl group at C2: the three-ring core of most plant flavonoids.",
+  "disambiguation": "The flavonoid family is told apart by what sits where on the C ring. Flavone has the 2-aryl group and the C4 carbonyl; isoflavone moves the aryl to C3; flavonol adds a 3-OH; flavanone saturates the 2,3 double bond; chromone is the parent with no aryl at all. Coumarin is the different one - its carbonyl is at C2, making it a lactone, not a vinylogous ester.",
+  "med_chem": {
+    "physical": "Planar, conjugated and neutral; the polyhydroxylated natural flavones are poorly soluble and poorly absorbed, which is the family's central pharmacokinetic problem.",
+    "binding": "The C4 carbonyl plus the ring oxygen give a defined acceptor pair, and the flat tricycle is an excellent ATP-site pi-stacker - which is why flavones keep turning up as kinase inhibitors.",
+    "metabolism": "Extensively glucuronidated and sulfated in the gut wall and liver, so oral bioavailability of the natural products is low. Several are CYP inhibitors.",
+    "use": "A privileged, readily available natural-product scaffold for kinase and other ATP-site targets.",
+    "watch": "Polyphenolic flavones are classic promiscuous screening hits - redox-active, aggregating and metal-chelating - so potency needs orthogonal confirmation.",
+    "seen_in": "Antispasmodics (flavoxate), venotonics (diosmin), and the flavonoid natural products (apigenin, luteolin, quercetin)."
+  },
+  "example": {
+    "name": "Flavoxate",
+    "smiles": "CC1=C(OC2=C(C1=O)C=CC=C2C(=O)OCCN3CCCCC3)C4=CC=CC=C4",
+    "canonical_smiles": "Cc1c(-c2ccccc2)oc2c(C(=O)OCCN3CCCCC3)cccc2c1=O"
+  },
+  "example_drugs": [
+    "Flavoxate",
+    "Diosmin"
+  ],
+  "related_groups": [
+    "chromone",
+    "chromane",
+    "chromanone",
+    "coumarin",
+    "benzofuran",
+    "quinone"
+  ],
+  "mnemonic": "Chromone with a phenyl at C2. Move that phenyl to C3 and it is an isoflavone.",
+  "needs_review": true
+}

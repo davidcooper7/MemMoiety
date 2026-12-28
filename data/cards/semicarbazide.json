@@ -1,0 +1,35 @@
+{
+  "id": "semicarbazide",
+  "name": "Semicarbazide",
+  "synonyms": [
+    "aminourea",
+    "hydrazinecarboxamide"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*NC(=O)NN",
+  "canonical_smiles": "*NC(=O)NN",
+  "smarts": "[NX3;H1,H2][NX3;H1,H2][CX3](=[OX1])[NX3]",
+  "pronunciation": "sem-ee-KAR-buh-zide",
+  "what_it_is": "A urea with one nitrogen replaced by a hydrazine: H2N-NH-C(=O)-NH2, three nitrogens in a row on a carbonyl.",
+  "disambiguation": "Urea has two nitrogens on the carbonyl; semicarbazide has three, because one of them carries a second NH2. Condense its terminal NH2 with an aldehyde or ketone and you get a semicarbazone, which is the form that actually appears in drugs. Replace the carbonyl oxygen with sulfur and it is a thiosemicarbazide. Compare acylhydrazide, which is R-C(=O)-NH-NH2 and has only two nitrogens.",
+  "med_chem": {
+    "physical": "Very polar and highly H-bonding, with multiple donors. The terminal hydrazine nitrogen is nucleophilic but only weakly basic.",
+    "binding": "A dense donor/acceptor array, though in practice the free reagent is too reactive to be a binding element.",
+    "metabolism": "The free hydrazine function is the problem: hydrazines are oxidised to reactive species and carry a well-known hepatotoxicity and carcinogenicity record.",
+    "use": "A reagent and a linker precursor rather than a drug motif. It is how semicarbazones and thiosemicarbazone chelators are made, so the parent has no marketed example and this card ships without an example structure.",
+    "watch": "Free hydrazines are a serious structural alert. Semicarbazide is also a known food contaminant and is regulated as such.",
+    "seen_in": "Not as the free reagent. As semicarbazone: nitrofural and the nitrofuran antimicrobials. As thiosemicarbazone: metal-chelating antivirals and anticancer agents."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "urea",
+    "semicarbazone",
+    "thiosemicarbazone",
+    "hydrazine",
+    "guanidine",
+    "hydrazide"
+  ],
+  "mnemonic": "Urea with a hydrazine on one side: three N in a row, and the free one is a tox alert.",
+  "needs_review": true
+}

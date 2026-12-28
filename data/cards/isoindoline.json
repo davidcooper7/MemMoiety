@@ -1,0 +1,33 @@
+{
+  "id": "isoindoline",
+  "name": "Isoindoline",
+  "synonyms": [
+    "2,3-dihydro-1H-isoindole"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "C1NCc2ccccc21",
+  "canonical_smiles": "c1ccc2c(c1)CNC2",
+  "smarts": "[#6X4]1[NX3][#6X4]c2ccccc21",
+  "pronunciation": "eye-soh-IN-doh-leen",
+  "what_it_is": "A benzene ring fused to a saturated five-membered ring whose nitrogen sits at the 2-position, between the two CH2 groups.",
+  "disambiguation": "Isoindoline puts N at position 2, symmetrically between two benzylic carbons; indoline puts N at position 1, directly on the ring-fusion carbon. That symmetry is the tell. Oxidise one CH2 to a carbonyl and you get isoindolinone, which is the ring in lenalidomide; oxidise both and it is phthalimide. The fully aromatic parent is isoindole. The unsubstituted amine itself is not in a marketed drug, so this card has no example structure.",
+  "med_chem": {
+    "physical": "A genuinely basic secondary amine (pKaH ~9), so protonated at physiological pH - unlike indoline, whose N is an aniline and barely basic.",
+    "binding": "A cationic N-H donor held in a rigid, symmetric, partly flat frame; a useful basic-centre scaffold.",
+    "metabolism": "Benzylic CH2 groups flanking a nitrogen are oxidised readily, giving the isoindolinone, and the amine is subject to N-dealkylation.",
+    "use": "A rigid, symmetric benzylic amine - the two attachment carbons are equivalent, which simplifies SAR.",
+    "watch": "Benzylic oxidation to the lactam is fast, so the isoindolinone is often the real circulating species.",
+    "seen_in": "As isoindolinone: lenalidomide and the IMiD class. As phthalimide: thalidomide and many linkers."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "indoline",
+    "isoindolinone",
+    "phthalimide",
+    "indole",
+    "imide"
+  ],
+  "mnemonic": "N in the middle, not at the fusion: isoindoline is symmetric where indoline is not.",
+  "needs_review": true
+}

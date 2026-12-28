@@ -1,0 +1,41 @@
+{
+  "id": "phenazine",
+  "name": "Phenazine",
+  "synonyms": [
+    "dibenzopyrazine",
+    "azophenylene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2nc3ccccc3nc2c1",
+  "canonical_smiles": "c1ccc2nc3ccccc3nc2c1",
+  "smarts": "c1ccc2nc3ccccc3nc2c1",
+  "pronunciation": "FEN-uh-zeen",
+  "what_it_is": "Two benzene rings fused to a central pyrazine: the linear tricyclic with TWO nitrogens, para to each other in the middle ring.",
+  "disambiguation": "Count the nitrogens in the central ring: anthracene has none, acridine one, phenazine two. The two N sit 1,4 across the middle ring, as in pyrazine, so they point in opposite directions and cannot chelate. The second nitrogen makes phenazine markedly less basic than acridine and far easier to reduce - phenazines are redox-active where acridines are not.",
+  "med_chem": {
+    "physical": "Flat, lipophilic and very weakly basic. Electron-poor and readily reduced to the semiquinone-like radical; natural phenazines are strongly coloured.",
+    "binding": "Two acceptor nitrogens on a large flat surface - pi-stacking plus accessible acceptors, and in the riminophenazines an extremely lipophilic membrane-partitioning scaffold.",
+    "metabolism": "Highly lipophilic phenazines accumulate in tissue rather than clear: clofazimine's half-life is measured in months and it visibly pigments skin.",
+    "use": "Used where redox cycling is the mechanism, and where extreme tissue accumulation is wanted rather than avoided.",
+    "watch": "Redox cycling generates reactive oxygen species, which is how bacterial phenazines such as pyocyanin damage host tissue. Tissue accumulation and pigmentation are dose-limiting.",
+    "seen_in": "Antimycobacterials (clofazimine, for leprosy and resistant TB) and bacterial virulence pigments such as pyocyanin."
+  },
+  "example": {
+    "name": "Clofazimine",
+    "smiles": "CC(C)N=C1C=C2C(=NC3=CC=CC=C3N2C4=CC=C(C=C4)Cl)C=C1NC5=CC=C(C=C5)Cl",
+    "canonical_smiles": "CC(C)N=c1cc2n(-c3ccc(Cl)cc3)c3ccccc3nc-2cc1Nc1ccc(Cl)cc1"
+  },
+  "example_drugs": [
+    "Clofazimine"
+  ],
+  "related_groups": [
+    "acridine",
+    "anthracene",
+    "phenanthridine",
+    "pyrazine",
+    "quinoxaline",
+    "phenothiazine"
+  ],
+  "mnemonic": "Anthracene with two N in the middle ring: one more than acridine, and redox-active because of it.",
+  "needs_review": true
+}

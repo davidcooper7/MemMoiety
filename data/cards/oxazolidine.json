@@ -1,0 +1,36 @@
+{
+  "id": "oxazolidine",
+  "name": "Oxazolidine",
+  "synonyms": [
+    "tetrahydrooxazole",
+    "1,3-oxazolidine"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1COCN1",
+  "canonical_smiles": "C1COCN1",
+  "smarts": "[NX3]1[#6X4][OX2][#6X4][#6X4]1",
+  "pronunciation": "ox-uh-ZOL-ih-deen",
+  "what_it_is": "The fully saturated five-membered ring with O at 1 and N at 3.",
+  "disambiguation": "The saturated end of the oxazole series: oxazole is aromatic, oxazoline keeps one C=N, oxazolidine has neither. Put a carbonyl at C2 and it becomes oxazolidinone, which is the ring that actually appears in drugs (linezolid) - the unsubstituted oxazolidine does not, so this card has no example structure. Swap the oxygen for S or NH and it is thiazolidine or imidazolidine.",
+  "med_chem": {
+    "physical": "A basic secondary amine and an ether oxygen on one small saturated ring, so it is polar and three-dimensional.",
+    "binding": "One donor and two acceptors in a compact non-planar frame.",
+    "metabolism": "The N,O-acetal at C2 is its weakness: it hydrolyses back to the aminoalcohol plus a carbonyl, so the ring is not stable in aqueous acid.",
+    "use": "Mostly a synthetic device - a protected aminoalcohol, and a chiral auxiliary. As a drug motif it almost always appears as the C2 carbonyl version.",
+    "watch": "Hydrolytic ring-opening makes the parent ring unsuitable as a scaffold; use the oxazolidinone instead.",
+    "seen_in": "Not as the parent ring. As oxazolidinone, the entire linezolid antibacterial class."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "oxazole",
+    "oxazoline",
+    "oxazolidinone",
+    "thiazolidine",
+    "imidazolidine",
+    "acetal",
+    "morpholine"
+  ],
+  "mnemonic": "Oxazole fully reduced. An N,O-acetal, so water takes it apart - which is why drugs use the C2=O version.",
+  "needs_review": true
+}

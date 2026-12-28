@@ -1,0 +1,43 @@
+{
+  "id": "thiolane",
+  "name": "Thiolane (tetrahydrothiophene)",
+  "synonyms": [
+    "tetrahydrothiophene",
+    "thiophane",
+    "thiacyclopentane"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CCSC1",
+  "canonical_smiles": "C1CCSC1",
+  "smarts": "[#6X4]1[#6X4][#6X4][#6X4][SX2]1",
+  "pronunciation": "THY-oh-layn",
+  "what_it_is": "The saturated five-membered ring with one sulfur: thiophene with four more hydrogens.",
+  "disambiguation": "Saturated, so unlike thiophene it has no aromaticity, no pi surface and a pyramidal rather than planar sulfur. It completes the saturated five-ring set with tetrahydrofuran (O), pyrrolidine (NH) and cyclopentane (CH2). Compare thietane, the strained four-membered sulfur ring. Oxidising the sulfur gives the sulfoxide and then the cyclic sulfone (sulfolane); thiophene does not oxidise that way.",
+  "med_chem": {
+    "physical": "Neutral, non-basic and lipophilic, more so than tetrahydrofuran. The sulfur is a weak acceptor at best - far weaker than THF's oxygen.",
+    "binding": "Little H-bonding. It contributes shape and a polarisable sulfur that can make favourable S-aromatic and S-carbonyl contacts.",
+    "metabolism": "The ring sulfur is readily S-oxidised to the sulfoxide and sulfone, which is usually the first metabolic step and a significant change in polarity.",
+    "use": "A lipophilic, non-basic, three-dimensional five-ring - useful when pyrrolidine's basicity is unwanted and THF is too polar.",
+    "watch": "S-oxidation is fast and nearly unavoidable, so plan for the sulfoxide as a circulating metabolite.",
+    "seen_in": "Biotin and biotin-conjugated agents; the penicillin and cephalosporin sulfur rings are the closely related thiazolidine and dihydrothiazine."
+  },
+  "example": {
+    "name": "Biotin",
+    "smiles": "C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2",
+    "canonical_smiles": "O=C(O)CCCC[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21"
+  },
+  "example_drugs": [
+    "Biotin"
+  ],
+  "related_groups": [
+    "thiophene",
+    "tetrahydrofuran",
+    "pyrrolidine",
+    "cyclopentane",
+    "thietane",
+    "thiazolidine",
+    "sulfoxide"
+  ],
+  "mnemonic": "Thiophene, saturated. No aromatics left - just a greasy ring whose S will be oxidised first.",
+  "needs_review": true
+}

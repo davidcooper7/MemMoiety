@@ -546,6 +546,40 @@
     "needs_review": true
   },
   {
+    "id": "anthracene",
+    "name": "Anthracene",
+    "synonyms": [
+      "anthracenyl"
+    ],
+    "class": "carbocycle",
+    "smiles": "c1ccc2cc3ccccc3cc2c1",
+    "canonical_smiles": "c1ccc2cc3ccccc3cc2c1",
+    "smarts": "c1ccc2cc3ccccc3cc2c1",
+    "pronunciation": "AN-thruh-seen",
+    "what_it_is": "Three benzene rings fused in a straight line - the linear tricyclic aromatic hydrocarbon.",
+    "disambiguation": "Linear, which is what separates it from phenanthrene, the angular three-ring isomer. Put a nitrogen in the central ring and you have acridine; put two in, phenazine; the angular version with one N is phenanthridine. Oxidise the central ring to two carbonyls and it becomes anthraquinone, which is the piece actually present in the anthracyclines - the parent hydrocarbon itself is not in any marketed drug, so this card has no example structure.",
+    "med_chem": {
+      "physical": "Very flat, very lipophilic, fully conjugated and fluorescent. No heteroatoms, so no ionisation and no H-bonding.",
+      "binding": "Large enough and flat enough to intercalate between DNA base pairs, which is the binding mode that matters for this shape.",
+      "metabolism": "A polycyclic aromatic hydrocarbon, so arene-oxide formation and the associated genotoxicity are the expected liabilities.",
+      "use": "Not a design element in its own right. It is the geometric parent you use to place acridine, phenazine and the anthraquinones.",
+      "watch": "Flat polycyclic aromatics intercalate DNA nonspecifically and are a general mutagenicity concern; they are also phototoxic.",
+      "seen_in": "As the anthraquinone oxidation state: anthracyclines (doxorubicin, daunorubicin), mitoxantrone, and the anthranoid laxatives."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "acridine",
+      "phenazine",
+      "phenanthridine",
+      "naphthalene",
+      "benzene",
+      "quinone"
+    ],
+    "mnemonic": "Three rings in a straight line. Drop a nitrogen into the middle one and you get acridine.",
+    "needs_review": true
+  },
+  {
     "id": "aryloxypropanolamine",
     "name": "Aryloxypropanolamine",
     "synonyms": [
@@ -1858,6 +1892,47 @@
     "needs_review": true
   },
   {
+    "id": "cyclohexane",
+    "name": "Cyclohexane",
+    "synonyms": [
+      "cyclohexyl"
+    ],
+    "class": "carbocycle",
+    "smiles": "C1CCCCC1",
+    "canonical_smiles": "C1CCCCC1",
+    "smarts": "[CX4;R1]1[CX4;R1][CX4;R1][CX4;R1][CX4;R1][CX4;R1]1",
+    "pronunciation": "SY-kloh-HEK-sayn",
+    "what_it_is": "The six-membered saturated all-carbon ring, and the reference conformation of organic chemistry: the chair.",
+    "disambiguation": "It is benzene with six more hydrogens - same atom count, completely different shape, since cyclohexane is puckered and three-dimensional where benzene is flat. Against the rest of the series: cyclopropane (3, strained), cyclobutane (4, strained), cyclopentane (5, strain-free but floppy), cyclohexane (6, strain-free AND conformationally locked into a chair). Replace one CH2 with O, N or S and you get tetrahydropyran, piperidine or thiane.",
+    "med_chem": {
+      "physical": "Lipophilic, neutral, essentially strain-free. Unlike cyclopentane it sits in one well-defined chair, so substituents are cleanly axial or equatorial and large ones strongly prefer equatorial.",
+      "binding": "No H-bonding. Its value is three-dimensional shape: a 1,2-, 1,3- or 1,4-disubstituted cyclohexane presents vectors a flat ring simply cannot reach.",
+      "metabolism": "Plain CH2 groups, so CYP hydroxylation is the expected route, usually at the 4-position of a monosubstituted ring.",
+      "use": "The standard escape from flatland. Swapping a phenyl for a cyclohexane raises Fsp3, usually improves solubility and often removes an aromatic metabolic soft spot - at the cost of some logP.",
+      "watch": "cis/trans isomers are different compounds with different potency, and ring flip means the conformer you drew may not be the one that binds.",
+      "seen_in": "Antifibrinolytics (tranexamic acid), many kinase and protease inhibitors, and saturated bioisosteres throughout modern design."
+    },
+    "example": {
+      "name": "Tranexamic acid",
+      "smiles": "C1CC(CCC1CN)C(=O)O",
+      "canonical_smiles": "NCC1CCC(C(=O)O)CC1"
+    },
+    "example_drugs": [
+      "Tranexamic acid"
+    ],
+    "related_groups": [
+      "benzene",
+      "cyclopentane",
+      "cyclopropane",
+      "cyclobutane",
+      "tetrahydropyran",
+      "piperidine",
+      "tetralin"
+    ],
+    "mnemonic": "Six carbons in a chair: benzene's shape opposite, and the usual way out of flatland.",
+    "needs_review": true
+  },
+  {
     "id": "cyclopentane",
     "name": "Cyclopentane",
     "synonyms": [
@@ -1937,6 +2012,48 @@
       "aziridine"
     ],
     "mnemonic": "'Prop' = 3 carbons (as in propane); cycloPROPane is the 3-membered carbon ring.",
+    "needs_review": true
+  },
+  {
+    "id": "cytosine",
+    "name": "Cytosine",
+    "synonyms": [
+      "4-aminopyrimidin-2(1H)-one",
+      "4-amino-2-oxopyrimidine"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "Nc1cc[nH]c(=O)n1",
+    "canonical_smiles": "Nc1cc[nH]c(=O)n1",
+    "smarts": "[NX3;!R][#6]1=,:[#6][#6]=,:[#7][#6](=[OX1])[#7]1",
+    "pronunciation": "SY-toh-seen",
+    "what_it_is": "4-Aminopyrimidin-2-one: the pyrimidine base that pairs with guanine, in both DNA and RNA.",
+    "disambiguation": "Unlike uracil and thymine, cytosine is NOT a dione - the C4 position carries an exocyclic amine instead of a carbonyl, which is what flips its Watson-Crick face from two-bond A-pairing to three-bond G-pairing. Hydrolytic deamination converts that C4 amine to a carbonyl and turns cytosine into uracil, which is the single most common spontaneous DNA lesion and the reason DNA uses thymine at all.",
+    "med_chem": {
+      "physical": "Weakly basic at N3 (pKaH ~4.6), so neutral at pH 7.4. Planar, with an N-H donor, the exocyclic NH2 donor and a carbonyl acceptor.",
+      "binding": "Three hydrogen bonds to guanine - donor, acceptor, donor - which is why GC pairs are the stronger ones.",
+      "metabolism": "Cytidine deaminase is the key enzyme and the main liability: it converts cytosine nucleoside analogues to their inactive uracil forms, which is why cytarabine is given by infusion and why deaminase inhibitors are co-dosed.",
+      "use": "The base of a large and successful nucleoside-analogue family; the 2'-sugar is where the design work happens.",
+      "watch": "Rapid deamination gives short half-lives and is a common resistance route; activation still depends on host kinases.",
+      "seen_in": "Antimetabolites (cytarabine, gemcitabine, azacitidine, decitabine) and antivirals (lamivudine, emtricitabine)."
+    },
+    "example": {
+      "name": "Cytarabine",
+      "smiles": "C1=CN(C(=O)N=C1N)[C@H]2[C@H]([C@@H]([C@H](O2)CO)O)O",
+      "canonical_smiles": "Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@@H]2O)c(=O)n1"
+    },
+    "example_drugs": [
+      "Cytarabine",
+      "Lamivudine",
+      "Gemcitabine"
+    ],
+    "related_groups": [
+      "uracil",
+      "thymine",
+      "pyrimidine",
+      "pyrimidinone",
+      "purine"
+    ],
+    "mnemonic": "An amine at C4 instead of a carbonyl: three H-bonds to guanine, and one deamination away from uracil.",
     "needs_review": true
   },
   {
@@ -2324,6 +2441,49 @@
       "phenol"
     ],
     "mnemonic": "ETHER = two carbons tETHERed by one O — no H, no C=O: the plainest C-O-C.",
+    "needs_review": true
+  },
+  {
+    "id": "flavone",
+    "name": "Flavone",
+    "synonyms": [
+      "2-phenylchromone",
+      "2-phenyl-4H-chromen-4-one",
+      "2-phenyl-4H-1-benzopyran-4-one"
+    ],
+    "class": "fused heterocycle",
+    "smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "canonical_smiles": "O=c1cc(-c2ccccc2)oc2ccccc12",
+    "smarts": "O=c1cc(-[#6])oc2ccccc12",
+    "pronunciation": "FLAY-vohn",
+    "what_it_is": "A chromone carrying an aryl group at C2: the three-ring core of most plant flavonoids.",
+    "disambiguation": "The flavonoid family is told apart by what sits where on the C ring. Flavone has the 2-aryl group and the C4 carbonyl; isoflavone moves the aryl to C3; flavonol adds a 3-OH; flavanone saturates the 2,3 double bond; chromone is the parent with no aryl at all. Coumarin is the different one - its carbonyl is at C2, making it a lactone, not a vinylogous ester.",
+    "med_chem": {
+      "physical": "Planar, conjugated and neutral; the polyhydroxylated natural flavones are poorly soluble and poorly absorbed, which is the family's central pharmacokinetic problem.",
+      "binding": "The C4 carbonyl plus the ring oxygen give a defined acceptor pair, and the flat tricycle is an excellent ATP-site pi-stacker - which is why flavones keep turning up as kinase inhibitors.",
+      "metabolism": "Extensively glucuronidated and sulfated in the gut wall and liver, so oral bioavailability of the natural products is low. Several are CYP inhibitors.",
+      "use": "A privileged, readily available natural-product scaffold for kinase and other ATP-site targets.",
+      "watch": "Polyphenolic flavones are classic promiscuous screening hits - redox-active, aggregating and metal-chelating - so potency needs orthogonal confirmation.",
+      "seen_in": "Antispasmodics (flavoxate), venotonics (diosmin), and the flavonoid natural products (apigenin, luteolin, quercetin)."
+    },
+    "example": {
+      "name": "Flavoxate",
+      "smiles": "CC1=C(OC2=C(C1=O)C=CC=C2C(=O)OCCN3CCCCC3)C4=CC=CC=C4",
+      "canonical_smiles": "Cc1c(-c2ccccc2)oc2c(C(=O)OCCN3CCCCC3)cccc2c1=O"
+    },
+    "example_drugs": [
+      "Flavoxate",
+      "Diosmin"
+    ],
+    "related_groups": [
+      "chromone",
+      "chromane",
+      "chromanone",
+      "coumarin",
+      "benzofuran",
+      "quinone"
+    ],
+    "mnemonic": "Chromone with a phenyl at C2. Move that phenyl to C3 and it is an isoflavone.",
     "needs_review": true
   },
   {
@@ -2815,6 +2975,41 @@
     "needs_review": false
   },
   {
+    "id": "imidazolidine",
+    "name": "Imidazolidine",
+    "synonyms": [
+      "tetrahydroimidazole",
+      "1,3-diazolidine"
+    ],
+    "class": "saturated N-heterocycle",
+    "smiles": "C1CNCN1",
+    "canonical_smiles": "C1CNCN1",
+    "smarts": "[NX3]1[#6X4][NX3][#6X4][#6X4]1",
+    "pronunciation": "im-id-AZ-oh-lih-deen",
+    "what_it_is": "The fully saturated five-membered ring with two nitrogens at 1 and 3.",
+    "disambiguation": "The saturated end of the imidazole series: imidazole is aromatic and amphoteric, imidazoline keeps one C=N and is strongly basic, imidazolidine has neither double bond and is just two ordinary secondary amines. Adding carbonyls gives the familiar drug rings - one C2 carbonyl makes imidazolidinone, C2 and C4 carbonyls make hydantoin, and the thio version is thiohydantoin. The parent ring itself appears in no marketed drug, so this card has no example structure.",
+    "med_chem": {
+      "physical": "Two basic secondary amines on a small flexible ring, so it is very polar and dibasic - nothing like aromatic imidazole's single weakly basic N.",
+      "binding": "Two donors and two acceptors in a compact saturated frame, but it is rarely allowed to bind as the free amine.",
+      "metabolism": "An aminal at C2, which hydrolyses readily to the diamine plus a carbonyl - the same weakness as the oxazolidine, and worse.",
+      "use": "A synthetic intermediate and a protected diamine. In drugs you meet it as hydantoin or imidazolidinone, where the carbonyls remove both the basicity and the aminal.",
+      "watch": "Aminal hydrolysis means the parent ring is not a viable scaffold; the carbonyl-bearing versions are.",
+      "seen_in": "Not as the parent ring. As hydantoin: phenytoin and the antiandrogen thiohydantoins. As imidazolidinone: a common rigidified diamine in peptidomimetics."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "imidazole",
+      "imidazoline",
+      "hydantoin",
+      "thiohydantoin",
+      "oxazolidine",
+      "thiazolidine"
+    ],
+    "mnemonic": "Imidazole fully reduced: two plain amines and an aminal at C2 that water pulls apart.",
+    "needs_review": true
+  },
+  {
     "id": "imidazoline",
     "name": "Imidazoline (2-imidazoline)",
     "synonyms": [
@@ -3174,6 +3369,39 @@
       "nitrile"
     ],
     "mnemonic": "ISO-cyanate ends in O: N=C=O. Swap the O for S and you get ISO-thio-cyanate.",
+    "needs_review": true
+  },
+  {
+    "id": "isoindoline",
+    "name": "Isoindoline",
+    "synonyms": [
+      "2,3-dihydro-1H-isoindole"
+    ],
+    "class": "fused heterocycle",
+    "smiles": "C1NCc2ccccc21",
+    "canonical_smiles": "c1ccc2c(c1)CNC2",
+    "smarts": "[#6X4]1[NX3][#6X4]c2ccccc21",
+    "pronunciation": "eye-soh-IN-doh-leen",
+    "what_it_is": "A benzene ring fused to a saturated five-membered ring whose nitrogen sits at the 2-position, between the two CH2 groups.",
+    "disambiguation": "Isoindoline puts N at position 2, symmetrically between two benzylic carbons; indoline puts N at position 1, directly on the ring-fusion carbon. That symmetry is the tell. Oxidise one CH2 to a carbonyl and you get isoindolinone, which is the ring in lenalidomide; oxidise both and it is phthalimide. The fully aromatic parent is isoindole. The unsubstituted amine itself is not in a marketed drug, so this card has no example structure.",
+    "med_chem": {
+      "physical": "A genuinely basic secondary amine (pKaH ~9), so protonated at physiological pH - unlike indoline, whose N is an aniline and barely basic.",
+      "binding": "A cationic N-H donor held in a rigid, symmetric, partly flat frame; a useful basic-centre scaffold.",
+      "metabolism": "Benzylic CH2 groups flanking a nitrogen are oxidised readily, giving the isoindolinone, and the amine is subject to N-dealkylation.",
+      "use": "A rigid, symmetric benzylic amine - the two attachment carbons are equivalent, which simplifies SAR.",
+      "watch": "Benzylic oxidation to the lactam is fast, so the isoindolinone is often the real circulating species.",
+      "seen_in": "As isoindolinone: lenalidomide and the IMiD class. As phthalimide: thalidomide and many linkers."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "indoline",
+      "isoindolinone",
+      "phthalimide",
+      "indole",
+      "imide"
+    ],
+    "mnemonic": "N in the middle, not at the fusion: isoindoline is symmetric where indoline is not.",
     "needs_review": true
   },
   {
@@ -3861,6 +4089,42 @@
     "needs_review": false
   },
   {
+    "id": "oxazolidine",
+    "name": "Oxazolidine",
+    "synonyms": [
+      "tetrahydrooxazole",
+      "1,3-oxazolidine"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1COCN1",
+    "canonical_smiles": "C1COCN1",
+    "smarts": "[NX3]1[#6X4][OX2][#6X4][#6X4]1",
+    "pronunciation": "ox-uh-ZOL-ih-deen",
+    "what_it_is": "The fully saturated five-membered ring with O at 1 and N at 3.",
+    "disambiguation": "The saturated end of the oxazole series: oxazole is aromatic, oxazoline keeps one C=N, oxazolidine has neither. Put a carbonyl at C2 and it becomes oxazolidinone, which is the ring that actually appears in drugs (linezolid) - the unsubstituted oxazolidine does not, so this card has no example structure. Swap the oxygen for S or NH and it is thiazolidine or imidazolidine.",
+    "med_chem": {
+      "physical": "A basic secondary amine and an ether oxygen on one small saturated ring, so it is polar and three-dimensional.",
+      "binding": "One donor and two acceptors in a compact non-planar frame.",
+      "metabolism": "The N,O-acetal at C2 is its weakness: it hydrolyses back to the aminoalcohol plus a carbonyl, so the ring is not stable in aqueous acid.",
+      "use": "Mostly a synthetic device - a protected aminoalcohol, and a chiral auxiliary. As a drug motif it almost always appears as the C2 carbonyl version.",
+      "watch": "Hydrolytic ring-opening makes the parent ring unsuitable as a scaffold; use the oxazolidinone instead.",
+      "seen_in": "Not as the parent ring. As oxazolidinone, the entire linezolid antibacterial class."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "oxazole",
+      "oxazoline",
+      "oxazolidinone",
+      "thiazolidine",
+      "imidazolidine",
+      "acetal",
+      "morpholine"
+    ],
+    "mnemonic": "Oxazole fully reduced. An N,O-acetal, so water takes it apart - which is why drugs use the C2=O version.",
+    "needs_review": true
+  },
+  {
     "id": "oxazolidinone",
     "name": "Oxazolidinone (oxazolidin-2-one)",
     "synonyms": [
@@ -4090,6 +4354,80 @@
       "sulfoximine"
     ],
     "mnemonic": "SF5 = 'super-CF3': take CF3 and trade the carbon-plus-three-F for a sulfur wearing five F.",
+    "needs_review": true
+  },
+  {
+    "id": "phenanthridine",
+    "name": "Phenanthridine",
+    "synonyms": [
+      "dibenzo[b,d]pyridine"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2c(c1)cnc1ccccc12",
+    "canonical_smiles": "c1ccc2c(c1)cnc1ccccc12",
+    "smarts": "c1ccc2c(c1)cnc1ccccc12",
+    "pronunciation": "fen-AN-thrih-deen",
+    "what_it_is": "The angular tricyclic with one nitrogen: two benzene rings fused to a central pyridine, bent rather than straight.",
+    "disambiguation": "Angular versus acridine's linear - both are dibenzopyridines with one ring N, and the shape is the whole difference. The nitrogen also sits differently: acridine's is at the central position of the linear system, phenanthridine's is in the bay region of the bent one, which makes it the less basic and the poorer intercalator of the two. Two ring nitrogens instead of one gives phenazine.",
+    "med_chem": {
+      "physical": "Flat, lipophilic and weakly basic (pKaH ~4.5), so neutral at physiological pH.",
+      "binding": "An acceptor nitrogen plus a large pi surface. The bent shape makes it a worse DNA intercalator than acridine but a better fit for curved pockets.",
+      "metabolism": "Arene-oxide formation on the carbocyclic rings, as for any fused aromatic.",
+      "use": "A rigid, bent, three-ring scaffold. Its best-known use is in fluorescent DNA stains rather than in therapeutics, and no marketed small-molecule drug is built on it, so this card has no example structure.",
+      "watch": "The same flat-polycyclic concerns as acridine - DNA intercalation and phototoxicity.",
+      "seen_in": "Nucleic-acid stains (ethidium, propidium) and the phenanthridine alkaloids; not a common therapeutic scaffold."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "acridine",
+      "anthracene",
+      "phenazine",
+      "quinoline",
+      "isoquinoline"
+    ],
+    "mnemonic": "Acridine bent. Same three rings, same one N, but angular instead of linear.",
+    "needs_review": true
+  },
+  {
+    "id": "phenazine",
+    "name": "Phenazine",
+    "synonyms": [
+      "dibenzopyrazine",
+      "azophenylene"
+    ],
+    "class": "fused heteroaromatic",
+    "smiles": "c1ccc2nc3ccccc3nc2c1",
+    "canonical_smiles": "c1ccc2nc3ccccc3nc2c1",
+    "smarts": "c1ccc2nc3ccccc3nc2c1",
+    "pronunciation": "FEN-uh-zeen",
+    "what_it_is": "Two benzene rings fused to a central pyrazine: the linear tricyclic with TWO nitrogens, para to each other in the middle ring.",
+    "disambiguation": "Count the nitrogens in the central ring: anthracene has none, acridine one, phenazine two. The two N sit 1,4 across the middle ring, as in pyrazine, so they point in opposite directions and cannot chelate. The second nitrogen makes phenazine markedly less basic than acridine and far easier to reduce - phenazines are redox-active where acridines are not.",
+    "med_chem": {
+      "physical": "Flat, lipophilic and very weakly basic. Electron-poor and readily reduced to the semiquinone-like radical; natural phenazines are strongly coloured.",
+      "binding": "Two acceptor nitrogens on a large flat surface - pi-stacking plus accessible acceptors, and in the riminophenazines an extremely lipophilic membrane-partitioning scaffold.",
+      "metabolism": "Highly lipophilic phenazines accumulate in tissue rather than clear: clofazimine's half-life is measured in months and it visibly pigments skin.",
+      "use": "Used where redox cycling is the mechanism, and where extreme tissue accumulation is wanted rather than avoided.",
+      "watch": "Redox cycling generates reactive oxygen species, which is how bacterial phenazines such as pyocyanin damage host tissue. Tissue accumulation and pigmentation are dose-limiting.",
+      "seen_in": "Antimycobacterials (clofazimine, for leprosy and resistant TB) and bacterial virulence pigments such as pyocyanin."
+    },
+    "example": {
+      "name": "Clofazimine",
+      "smiles": "CC(C)N=C1C=C2C(=NC3=CC=CC=C3N2C4=CC=C(C=C4)Cl)C=C1NC5=CC=C(C=C5)Cl",
+      "canonical_smiles": "CC(C)N=c1cc2n(-c3ccc(Cl)cc3)c3ccccc3nc-2cc1Nc1ccc(Cl)cc1"
+    },
+    "example_drugs": [
+      "Clofazimine"
+    ],
+    "related_groups": [
+      "acridine",
+      "anthracene",
+      "phenanthridine",
+      "pyrazine",
+      "quinoxaline",
+      "phenothiazine"
+    ],
+    "mnemonic": "Anthracene with two N in the middle ring: one more than acridine, and redox-active because of it.",
     "needs_review": true
   },
   {
@@ -5153,6 +5491,49 @@
     "needs_review": true
   },
   {
+    "id": "quinone",
+    "name": "Quinone",
+    "synonyms": [
+      "benzoquinone",
+      "para-quinone",
+      "quinonoid"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "O=C1C=CC(=O)C=C1",
+    "canonical_smiles": "O=C1C=CC(=O)C=C1",
+    "smarts": "[OX1]=[#6]1[#6]=,:[#6][#6](=[OX1])[#6]=,:[#6]1",
+    "pronunciation": "KWIN-ohn",
+    "what_it_is": "A fully conjugated cyclohexadienedione: two carbonyls on a six-membered ring, 1,4 (para-quinone) or 1,2 (ortho-quinone).",
+    "disambiguation": "A quinone is NOT aromatic, which is the point - it is the two-electron oxidation product of hydroquinone (para) or catechol (ortho), and the pair interconvert. Resorcinol, being 1,3, has no quinone to go to. Do not read it as a ketone either: the ring C=C are polarised by both carbonyls, which makes the quinone a Michael acceptor as well as an oxidant.",
+    "med_chem": {
+      "physical": "Neutral, planar, strongly electron-poor and coloured. Readily reduced - the quinone/hydroquinone couple is a genuine redox pair with a well-defined potential.",
+      "binding": "A good acceptor and a strong pi-stacker, but in practice it more often reacts than binds.",
+      "metabolism": "Reduced by NQO1 to the hydroquinone, or by one electron to the semiquinone radical, which redox-cycles with oxygen to make superoxide. Both routes matter, and which one dominates decides whether the quinone is a toxin or a prodrug.",
+      "use": "Deliberately used where redox chemistry IS the mechanism - bioreductive alkylators and electron-transport agents - and otherwise avoided.",
+      "watch": "A top-tier structural alert. Quinones arylate protein and DNA through Michael addition and generate reactive oxygen species; a para-substituted phenol or aniline that can be oxidised to one is itself a flag.",
+      "seen_in": "Anthracyclines (doxorubicin), mitomycin, vitamin K and the K antagonists, ubiquinone-derived agents."
+    },
+    "example": {
+      "name": "Menadione",
+      "smiles": "CC1=CC(=O)C2=CC=CC=C2C1=O",
+      "canonical_smiles": "CC1=CC(=O)c2ccccc2C1=O"
+    },
+    "example_drugs": [
+      "Menadione",
+      "Doxorubicin"
+    ],
+    "related_groups": [
+      "hydroquinone",
+      "catechol",
+      "resorcinol",
+      "phenol",
+      "carbonyl",
+      "alkene"
+    ],
+    "mnemonic": "Oxidise a hydroquinone and the ring loses its aromaticity: two C=O, a Michael acceptor and a redox cycler in one.",
+    "needs_review": true
+  },
+  {
     "id": "quinoxaline",
     "name": "Quinoxaline",
     "synonyms": [
@@ -5250,6 +5631,46 @@
     "needs_review": true
   },
   {
+    "id": "rhodanine",
+    "name": "Rhodanine",
+    "synonyms": [
+      "2-thioxothiazolidin-4-one",
+      "2-thioxo-1,3-thiazolidin-4-one"
+    ],
+    "class": "fused heterocycle",
+    "smiles": "O=C1CSC(=S)N1",
+    "canonical_smiles": "O=C1CSC(=S)N1",
+    "smarts": "[#6]1(=[SX1])[#7][#6](=[OX1])[#6][SX2]1",
+    "pronunciation": "ROH-duh-neen",
+    "what_it_is": "The thiazolidine ring carrying a C2 thiocarbonyl and a C4 carbonyl - a thiazolidinedione with one oxygen swapped for sulfur.",
+    "disambiguation": "Line up the 2,4-disubstituted thiazolidines by what sits at each position: thiazolidinedione is C2=O and C4=O, rhodanine is C2=S and C4=O, and thiohydantoin has N in place of the ring S. The C5 methylene is acidic in all of them and is almost always condensed to an arylidene, which is what turns rhodanine into a Michael acceptor.",
+    "med_chem": {
+      "physical": "The N-H is acidic and the C5 position more so; the thiocarbonyl adds lipophilicity and polarisability over the dione.",
+      "binding": "A compact donor/acceptor face, but in practice most reported rhodanine binding is not what it appears to be.",
+      "metabolism": "S-oxidation of the thiocarbonyl, plus the usual ring-opening hydrolysis of the lactam.",
+      "use": "Historically popular in screening hits, and now generally designed OUT rather than in. Epalrestat is the rare marketed example.",
+      "watch": "The canonical PAINS scaffold. The 5-arylidene form is a Michael acceptor that reacts with protein thiols, and rhodanines also aggregate and interfere with assay readouts, so a rhodanine hit needs orthogonal confirmation before anyone believes it.",
+      "seen_in": "Aldose reductase inhibitors (epalrestat, marketed in Japan); otherwise mostly a screening-deck liability."
+    },
+    "example": {
+      "name": "Epalrestat",
+      "smiles": "C/C(=C\\C1=CC=CC=C1)/C=C\\2/C(=O)N(C(=S)S2)CC(=O)O",
+      "canonical_smiles": "CC(/C=C1\\SC(=S)N(CC(=O)O)C1=O)=C\\c1ccccc1"
+    },
+    "example_drugs": [
+      "Epalrestat"
+    ],
+    "related_groups": [
+      "thiazolidinedione",
+      "thiohydantoin",
+      "thiazolidine",
+      "thiocarbonyl",
+      "imide"
+    ],
+    "mnemonic": "Thiazolidinedione with a C2=S. Famous less as a drug than as the PAINS scaffold that fools assays.",
+    "needs_review": true
+  },
+  {
     "id": "saligenin",
     "name": "Saligenin",
     "synonyms": [
@@ -5281,6 +5702,41 @@
       "phenylethanolamine"
     ],
     "mnemonic": "Sali- (salicyl) but -genin = the alcohol, not the acid: an ortho phenol next to a CH2OH (salbutamol's ring).",
+    "needs_review": true
+  },
+  {
+    "id": "semicarbazide",
+    "name": "Semicarbazide",
+    "synonyms": [
+      "aminourea",
+      "hydrazinecarboxamide"
+    ],
+    "class": "nitrogen functional group",
+    "smiles": "*NC(=O)NN",
+    "canonical_smiles": "*NC(=O)NN",
+    "smarts": "[NX3;H1,H2][NX3;H1,H2][CX3](=[OX1])[NX3]",
+    "pronunciation": "sem-ee-KAR-buh-zide",
+    "what_it_is": "A urea with one nitrogen replaced by a hydrazine: H2N-NH-C(=O)-NH2, three nitrogens in a row on a carbonyl.",
+    "disambiguation": "Urea has two nitrogens on the carbonyl; semicarbazide has three, because one of them carries a second NH2. Condense its terminal NH2 with an aldehyde or ketone and you get a semicarbazone, which is the form that actually appears in drugs. Replace the carbonyl oxygen with sulfur and it is a thiosemicarbazide. Compare acylhydrazide, which is R-C(=O)-NH-NH2 and has only two nitrogens.",
+    "med_chem": {
+      "physical": "Very polar and highly H-bonding, with multiple donors. The terminal hydrazine nitrogen is nucleophilic but only weakly basic.",
+      "binding": "A dense donor/acceptor array, though in practice the free reagent is too reactive to be a binding element.",
+      "metabolism": "The free hydrazine function is the problem: hydrazines are oxidised to reactive species and carry a well-known hepatotoxicity and carcinogenicity record.",
+      "use": "A reagent and a linker precursor rather than a drug motif. It is how semicarbazones and thiosemicarbazone chelators are made, so the parent has no marketed example and this card ships without an example structure.",
+      "watch": "Free hydrazines are a serious structural alert. Semicarbazide is also a known food contaminant and is regulated as such.",
+      "seen_in": "Not as the free reagent. As semicarbazone: nitrofural and the nitrofuran antimicrobials. As thiosemicarbazone: metal-chelating antivirals and anticancer agents."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "urea",
+      "semicarbazone",
+      "thiosemicarbazone",
+      "hydrazine",
+      "guanidine",
+      "hydrazide"
+    ],
+    "mnemonic": "Urea with a hydrazine on one side: three N in a row, and the free one is a tox alert.",
     "needs_review": true
   },
   {
@@ -6116,6 +6572,48 @@
     "needs_review": false
   },
   {
+    "id": "thiazolidine",
+    "name": "Thiazolidine",
+    "synonyms": [
+      "tetrahydrothiazole",
+      "1,3-thiazolidine"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1CSCN1",
+    "canonical_smiles": "C1CSCN1",
+    "smarts": "[NX3]1[#6X4][SX2][#6X4][#6X4]1",
+    "pronunciation": "thy-AZ-oh-lih-deen",
+    "what_it_is": "The fully saturated five-membered ring with S at 1 and N at 3 - thiazole with all three double bonds reduced.",
+    "disambiguation": "Count what is saturated. Thiazole is fully aromatic; thiazoline keeps one C=N; thiazolidine has none. Add carbonyls and you get the named derivatives: C2=O and C4=O is thiazolidinedione, C2=S and C4=O is rhodanine. Swap the ring sulfur for oxygen or NH and it is oxazolidine or imidazolidine. Its most important appearance is fused - the thiazolidine of every penicillin.",
+    "med_chem": {
+      "physical": "Non-planar and flexible, with a genuinely basic secondary amine (pKaH ~6-7, lowered by the neighbouring sulfur) rather than thiazole's weakly basic aromatic N.",
+      "binding": "An N-H donor plus a basic nitrogen and a polarisable sulfur - more H-bonding capability than the aromatic parent, in a three-dimensional shape.",
+      "metabolism": "Ring S-oxidation, and the C2 aminothiol equilibrium: a thiazolidine can ring-open to the free thiol plus the carbonyl, which is how thiazolidine prodrugs deliver cysteine.",
+      "use": "Carries the stereochemistry and the carboxylate vector in the penicillins; also a cysteine-masking device.",
+      "watch": "Ring-opening releases a free thiol, and the C2 centre can epimerise.",
+      "seen_in": "Penicillins (the penam core of amoxicillin and every other penicillin), and cysteine prodrugs."
+    },
+    "example": {
+      "name": "Amoxicillin",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+      "canonical_smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O"
+    },
+    "example_drugs": [
+      "Amoxicillin"
+    ],
+    "related_groups": [
+      "thiazole",
+      "thiazoline",
+      "thiazolidinedione",
+      "rhodanine",
+      "oxazolidine",
+      "imidazolidine",
+      "beta-lactam"
+    ],
+    "mnemonic": "Thiazole with nothing left unsaturated - and the other half of every penicillin.",
+    "needs_review": true
+  },
+  {
     "id": "thiazolidinedione",
     "name": "Thiazolidine-2,4-dione",
     "synonyms": [
@@ -6345,6 +6843,47 @@
     "needs_review": true
   },
   {
+    "id": "thioester",
+    "name": "Thioester",
+    "synonyms": [
+      "thiolester",
+      "S-acyl"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*C(=O)S*",
+    "canonical_smiles": "*SC(*)=O",
+    "smarts": "[#6][CX3](=[OX1])[SX2][#6]",
+    "pronunciation": "THY-oh-ESS-ter",
+    "what_it_is": "An ester with sulfur in place of the single-bonded oxygen: R-C(=O)-S-R'.",
+    "disambiguation": "Do not confuse it with a thioamide or thiocarbonyl, where the sulfur replaces the DOUBLE-bonded oxygen. Here the C=O is intact and it is the ester oxygen that became sulfur. That distinction decides the reactivity: sulfur's 3p lone pair overlaps poorly with the carbonyl's 2p, so the usual ester resonance stabilisation is lost and a thioester is much more reactive to acyl transfer than an ordinary ester.",
+    "med_chem": {
+      "physical": "Neutral and more lipophilic than the oxygen ester. The weakened resonance also makes the carbonyl more ketone-like.",
+      "binding": "A weaker acceptor than an ester, and rarely the binding element - it is normally there to be cleaved.",
+      "metabolism": "Hydrolysed fast, both chemically and by esterases and thioesterases, releasing a free thiol. This is exactly how acetyl-CoA works and why thioesters are nature's acyl carriers.",
+      "use": "The standard way to mask a thiol: ship the thioester, let esterases unmask the free SH at the target. Spironolactone's active metabolite is formed this way.",
+      "watch": "Short plasma half-life, and the released thiol brings its own oxidation and odour problems. The acyl group transfers to protein nucleophiles too, not only to water.",
+      "seen_in": "Thiol prodrugs (spironolactone), ACE-inhibitor precursors, and the acyl-CoA chemistry of metabolism."
+    },
+    "example": {
+      "name": "Spironolactone",
+      "smiles": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@@]2([C@@H]3[C@@H]1[C@@H]4CC[C@]5([C@]4(CC3)C)CCC(=O)O5)C",
+      "canonical_smiles": "CC(=O)S[C@@H]1CC2=CC(=O)CC[C@]2(C)[C@H]2CC[C@@]3(C)[C@@H](CC[C@@]34CCC(=O)O4)[C@H]12"
+    },
+    "example_drugs": [
+      "Spironolactone"
+    ],
+    "related_groups": [
+      "ester",
+      "thioamide",
+      "thiocarbonyl",
+      "thiol",
+      "thioether",
+      "carbonyl"
+    ],
+    "mnemonic": "The ester oxygen became S, not the carbonyl one. No resonance, so it hands its acyl group over fast.",
+    "needs_review": true
+  },
+  {
     "id": "thioether",
     "name": "Thioether (sulfide)",
     "synonyms": [
@@ -6452,6 +6991,49 @@
       "thiocarbonyl"
     ],
     "mnemonic": "Thiol = alcohol with sulfur: same shape, but acidic, soft, and always one step from a disulfide.",
+    "needs_review": true
+  },
+  {
+    "id": "thiolane",
+    "name": "Thiolane (tetrahydrothiophene)",
+    "synonyms": [
+      "tetrahydrothiophene",
+      "thiophane",
+      "thiacyclopentane"
+    ],
+    "class": "saturated heterocycle",
+    "smiles": "C1CCSC1",
+    "canonical_smiles": "C1CCSC1",
+    "smarts": "[#6X4]1[#6X4][#6X4][#6X4][SX2]1",
+    "pronunciation": "THY-oh-layn",
+    "what_it_is": "The saturated five-membered ring with one sulfur: thiophene with four more hydrogens.",
+    "disambiguation": "Saturated, so unlike thiophene it has no aromaticity, no pi surface and a pyramidal rather than planar sulfur. It completes the saturated five-ring set with tetrahydrofuran (O), pyrrolidine (NH) and cyclopentane (CH2). Compare thietane, the strained four-membered sulfur ring. Oxidising the sulfur gives the sulfoxide and then the cyclic sulfone (sulfolane); thiophene does not oxidise that way.",
+    "med_chem": {
+      "physical": "Neutral, non-basic and lipophilic, more so than tetrahydrofuran. The sulfur is a weak acceptor at best - far weaker than THF's oxygen.",
+      "binding": "Little H-bonding. It contributes shape and a polarisable sulfur that can make favourable S-aromatic and S-carbonyl contacts.",
+      "metabolism": "The ring sulfur is readily S-oxidised to the sulfoxide and sulfone, which is usually the first metabolic step and a significant change in polarity.",
+      "use": "A lipophilic, non-basic, three-dimensional five-ring - useful when pyrrolidine's basicity is unwanted and THF is too polar.",
+      "watch": "S-oxidation is fast and nearly unavoidable, so plan for the sulfoxide as a circulating metabolite.",
+      "seen_in": "Biotin and biotin-conjugated agents; the penicillin and cephalosporin sulfur rings are the closely related thiazolidine and dihydrothiazine."
+    },
+    "example": {
+      "name": "Biotin",
+      "smiles": "C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2",
+      "canonical_smiles": "O=C(O)CCCC[C@@H]1SC[C@@H]2NC(=O)N[C@@H]21"
+    },
+    "example_drugs": [
+      "Biotin"
+    ],
+    "related_groups": [
+      "thiophene",
+      "tetrahydrofuran",
+      "pyrrolidine",
+      "cyclopentane",
+      "thietane",
+      "thiazolidine",
+      "sulfoxide"
+    ],
+    "mnemonic": "Thiophene, saturated. No aromatics left - just a greasy ring whose S will be oxidised first.",
     "needs_review": true
   },
   {
@@ -6576,6 +7158,48 @@
       "squaramide"
     ],
     "mnemonic": "Thiourea = urea's O swapped for S: stronger N-H donors, almost no basicity.",
+    "needs_review": true
+  },
+  {
+    "id": "thymine",
+    "name": "Thymine",
+    "synonyms": [
+      "5-methyluracil",
+      "2,4-dioxo-5-methylpyrimidine"
+    ],
+    "class": "6-membered heteroaromatic",
+    "smiles": "Cc1c[nH]c(=O)[nH]c1=O",
+    "canonical_smiles": "Cc1c[nH]c(=O)[nH]c1=O",
+    "smarts": "Cc1c[nX3][#6](=[OX1])[nX3,NX3][#6]1=[OX1]",
+    "pronunciation": "THY-meen",
+    "what_it_is": "Uracil with a methyl group at C5: one of the two pyrimidine bases of DNA.",
+    "disambiguation": "The pyrimidinone bases differ by one substituent each. Uracil is the bare 2,4-dione; thymine is uracil plus a 5-methyl; cytosine replaces the C4 carbonyl with an amine, so it is a 4-amino-2-one and not a dione at all. That 5-methyl is the only difference between thymine and uracil, and it is how a cell tells DNA from RNA - and how it detects cytosine deamination damage.",
+    "med_chem": {
+      "physical": "Neutral across the physiological range, planar, with two N-H donors and two carbonyl acceptors. The 5-methyl adds a little lipophilicity.",
+      "binding": "The Watson-Crick face pairs with adenine through two hydrogen bonds; the methyl sits in the DNA major groove where proteins read it.",
+      "metabolism": "As a nucleoside analogue it must be phosphorylated to the triphosphate to act, and thymidine kinase is the usual first step - which is exactly how aciclovir achieves its selectivity.",
+      "use": "The recognition element of thymidine-analogue antivirals and anticancer agents; modify the sugar, keep the base.",
+      "watch": "Nucleoside analogues depend on host kinases, so resistance often comes from losing the activating kinase rather than from changing the target.",
+      "seen_in": "Nucleoside reverse-transcriptase inhibitors (zidovudine, stavudine) and thymidine-based antivirals."
+    },
+    "example": {
+      "name": "Zidovudine",
+      "smiles": "CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)N=[N+]=[N-]",
+      "canonical_smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O"
+    },
+    "example_drugs": [
+      "Zidovudine",
+      "Stavudine"
+    ],
+    "related_groups": [
+      "uracil",
+      "cytosine",
+      "pyrimidine",
+      "pyrimidinone",
+      "xanthine",
+      "purine"
+    ],
+    "mnemonic": "Uracil plus a methyl at C5. That one methyl is how DNA is told from RNA.",
     "needs_review": true
   },
   {

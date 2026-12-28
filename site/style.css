@@ -235,8 +235,12 @@ footer a { color: var(--accent); }
 }
 
 /* ---------- seen in ---------- */
-/* The drug is context, not the lesson, so it rides at the bottom as a thumbnail. */
-.seen-row { display: flex; gap: 12px; align-items: center; margin-top: 4px; }
-.seen-row .thumb { flex: 0 0 110px; margin: 0; }
-.seen-row .thumb figcaption { text-align: center; }
-.seen-list { margin: 0; min-width: 0; }
+/* The drug is context, not the lesson: names only, no structure. */
+.seen-list { margin: 0; }
+
+/* ---------- "Tell it apart" as a list of contrasts ---------- */
+.b-sec .intro { margin: 0 0 6px; }
+.points { margin: 0; padding-left: 1.1em; }
+.points li { margin: 0 0 5px; }
+.points li:last-child { margin-bottom: 0; }
+.points li::marker { color: var(--accent); }

@@ -104,6 +104,13 @@
         if (d) claimWeak(d, c.id);
       }
       claimWeak(fromId(c.id), c.id);
+      /* Prose closes up multiword names - the acyl-sulfonamide card is written
+         "acylsulfonamide" in running text. Claim the squashed form too, weakly,
+         so it only counts when exactly one card wants it. */
+      for (const t of [c.name, ...(c.synonyms || []), c.id]) {
+        const squashed = normKey(t).replace(/\s+/g, '');
+        if (squashed.length >= 6 && squashed !== normKey(t)) claimWeak(squashed, c.id);
+      }
     }
     const byTerm = new Map();
     for (const [k, ids] of weak) if (ids.size === 1) byTerm.set(k, [...ids][0]);
@@ -154,5 +161,57 @@
     return s;
   }
 
-  window.Xref = { buildIndex, buildRegex, annotate, firstSentence, normKey };
+  /* "Tell it apart" is a list of contrasts written as one block of prose. Break
+     it into points so it can be scanned.
+
+     Splitting is depth-aware: a '.' inside bicyclo[1.1.1]pentane, a ';' inside a
+     parenthetical, and the decimal in "pKaH ~5.6" must not cut the text. A
+     sentence only ends on '.' when a space and a capital follow, and never after
+     a known abbreviation. */
+  const ABBREV = /(?:^|[\s(])(?:vs|e\.g|i\.e|cf|approx|etc|no|fig|eq|ca|et al|[A-Z])$/i;
+
+  function splitPoints(text) {
+    if (!text) return { intro: '', points: [] };
+    let depth = 0, cut = -1;
+    // A short lead-in ending in a top-level colon introduces the list.
+    for (let k = 0; k < text.length; k++) {
+      const ch = text[k];
+      if ('([{'.includes(ch)) depth++;
+      else if (')]}'.includes(ch)) depth--;
+      else if (ch === ':' && depth === 0) { cut = k; break; }
+    }
+    let intro = '';
+    let body = text;
+    if (cut > 0 && cut <= 72) { intro = text.slice(0, cut + 1).trim(); body = text.slice(cut + 1).trim(); }
+
+    const points = [];
+    let start = 0;
+    depth = 0;
+    for (let k = 0; k < body.length; k++) {
+      const ch = body[k];
+      if ('([{'.includes(ch)) { depth++; continue; }
+      if (')]}'.includes(ch)) { depth--; continue; }
+      if (depth !== 0) continue;
+      let isBreak = false;
+      if (ch === ';') isBreak = true;
+      else if (ch === '.' && /\s/.test(body[k + 1] || ' ') && !ABBREV.test(body.slice(start, k))) {
+        const rest = body.slice(k + 1).replace(/^\s+/, '');
+        /* A capital starts a new sentence - but this deck opens contrasts in
+           lower case ("... in the central ring. vs phenanthridine ..."), so
+           those lead words count as a break too. */
+        if (/^[A-Z(]/.test(rest) || /^(?:vs|versus|unlike|not|compare|contrast|against|note|whereas|replace|swap)\b/i.test(rest)) isBreak = true;
+      }
+      if (!isBreak) continue;
+      const piece = body.slice(start, ch === '.' ? k + 1 : k).trim();
+      if (piece.length > 2) points.push(piece);
+      start = k + 1;
+    }
+    const tail = body.slice(start).trim();
+    if (tail.length > 2) points.push(tail);
+    // One point is not a list; let the caller fall back to a paragraph.
+    if (points.length < 2) return { intro: '', points: intro ? [text] : points.length ? points : [text] };
+    return { intro, points };
+  }
+
+  window.Xref = { buildIndex, buildRegex, annotate, firstSentence, normKey, splitPoints };
 })();

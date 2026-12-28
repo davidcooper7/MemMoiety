@@ -1,0 +1,40 @@
+{
+  "id": "rhodanine",
+  "name": "Rhodanine",
+  "synonyms": [
+    "2-thioxothiazolidin-4-one",
+    "2-thioxo-1,3-thiazolidin-4-one"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1CSC(=S)N1",
+  "canonical_smiles": "O=C1CSC(=S)N1",
+  "smarts": "[#6]1(=[SX1])[#7][#6](=[OX1])[#6][SX2]1",
+  "pronunciation": "ROH-duh-neen",
+  "what_it_is": "The thiazolidine ring carrying a C2 thiocarbonyl and a C4 carbonyl - a thiazolidinedione with one oxygen swapped for sulfur.",
+  "disambiguation": "Line up the 2,4-disubstituted thiazolidines by what sits at each position: thiazolidinedione is C2=O and C4=O, rhodanine is C2=S and C4=O, and thiohydantoin has N in place of the ring S. The C5 methylene is acidic in all of them and is almost always condensed to an arylidene, which is what turns rhodanine into a Michael acceptor.",
+  "med_chem": {
+    "physical": "The N-H is acidic and the C5 position more so; the thiocarbonyl adds lipophilicity and polarisability over the dione.",
+    "binding": "A compact donor/acceptor face, but in practice most reported rhodanine binding is not what it appears to be.",
+    "metabolism": "S-oxidation of the thiocarbonyl, plus the usual ring-opening hydrolysis of the lactam.",
+    "use": "Historically popular in screening hits, and now generally designed OUT rather than in. Epalrestat is the rare marketed example.",
+    "watch": "The canonical PAINS scaffold. The 5-arylidene form is a Michael acceptor that reacts with protein thiols, and rhodanines also aggregate and interfere with assay readouts, so a rhodanine hit needs orthogonal confirmation before anyone believes it.",
+    "seen_in": "Aldose reductase inhibitors (epalrestat, marketed in Japan); otherwise mostly a screening-deck liability."
+  },
+  "example": {
+    "name": "Epalrestat",
+    "smiles": "C/C(=C\\C1=CC=CC=C1)/C=C\\2/C(=O)N(C(=S)S2)CC(=O)O",
+    "canonical_smiles": "CC(/C=C1\\SC(=S)N(CC(=O)O)C1=O)=C\\c1ccccc1"
+  },
+  "example_drugs": [
+    "Epalrestat"
+  ],
+  "related_groups": [
+    "thiazolidinedione",
+    "thiohydantoin",
+    "thiazolidine",
+    "thiocarbonyl",
+    "imide"
+  ],
+  "mnemonic": "Thiazolidinedione with a C2=S. Famous less as a drug than as the PAINS scaffold that fools assays.",
+  "needs_review": true
+}

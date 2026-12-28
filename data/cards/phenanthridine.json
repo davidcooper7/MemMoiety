@@ -1,0 +1,33 @@
+{
+  "id": "phenanthridine",
+  "name": "Phenanthridine",
+  "synonyms": [
+    "dibenzo[b,d]pyridine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2c(c1)cnc1ccccc12",
+  "canonical_smiles": "c1ccc2c(c1)cnc1ccccc12",
+  "smarts": "c1ccc2c(c1)cnc1ccccc12",
+  "pronunciation": "fen-AN-thrih-deen",
+  "what_it_is": "The angular tricyclic with one nitrogen: two benzene rings fused to a central pyridine, bent rather than straight.",
+  "disambiguation": "Angular versus acridine's linear - both are dibenzopyridines with one ring N, and the shape is the whole difference. The nitrogen also sits differently: acridine's is at the central position of the linear system, phenanthridine's is in the bay region of the bent one, which makes it the less basic and the poorer intercalator of the two. Two ring nitrogens instead of one gives phenazine.",
+  "med_chem": {
+    "physical": "Flat, lipophilic and weakly basic (pKaH ~4.5), so neutral at physiological pH.",
+    "binding": "An acceptor nitrogen plus a large pi surface. The bent shape makes it a worse DNA intercalator than acridine but a better fit for curved pockets.",
+    "metabolism": "Arene-oxide formation on the carbocyclic rings, as for any fused aromatic.",
+    "use": "A rigid, bent, three-ring scaffold. Its best-known use is in fluorescent DNA stains rather than in therapeutics, and no marketed small-molecule drug is built on it, so this card has no example structure.",
+    "watch": "The same flat-polycyclic concerns as acridine - DNA intercalation and phototoxicity.",
+    "seen_in": "Nucleic-acid stains (ethidium, propidium) and the phenanthridine alkaloids; not a common therapeutic scaffold."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "acridine",
+    "anthracene",
+    "phenazine",
+    "quinoline",
+    "isoquinoline"
+  ],
+  "mnemonic": "Acridine bent. Same three rings, same one N, but angular instead of linear.",
+  "needs_review": true
+}
