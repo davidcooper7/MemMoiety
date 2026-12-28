@@ -1170,6 +1170,90 @@
       "name": "Nitrosamine (N-nitroso)",
       "class": "nitrogen functional group",
       "priority": 5
+    },
+    {
+      "id": "carbonyl",
+      "name": "Carbonyl (C=O)",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "benzene",
+      "name": "Benzene (phenyl)",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "thiol",
+      "name": "Thiol",
+      "class": "sulfur functional group",
+      "priority": 3
+    },
+    {
+      "id": "alkene",
+      "name": "Alkene",
+      "class": "hydrocarbon",
+      "priority": 3
+    },
+    {
+      "id": "imide",
+      "name": "Imide",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "thiocarbonyl",
+      "name": "Thiocarbonyl (C=S)",
+      "class": "sulfur functional group",
+      "priority": 3
+    },
+    {
+      "id": "hemiacetal",
+      "name": "Hemiacetal",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "orthoester",
+      "name": "Orthoester",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "gem-diol",
+      "name": "gem-Diol (carbonyl hydrate)",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "hydroquinone",
+      "name": "Hydroquinone (benzene-1,4-diol)",
+      "class": "oxygen functional group",
+      "priority": 3
+    },
+    {
+      "id": "naphthalene",
+      "name": "Naphthalene",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "cyclopentane",
+      "name": "Cyclopentane",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "beta-lactam",
+      "name": "beta-Lactam",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "sulfate-ester",
+      "name": "Sulfate ester",
+      "class": "sulfur functional group",
+      "priority": 3
     }
   ]
 }

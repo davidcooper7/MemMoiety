@@ -1,0 +1,42 @@
+{
+  "id": "alkene",
+  "name": "Alkene",
+  "synonyms": [
+    "olefin",
+    "vinyl"
+  ],
+  "class": "hydrocarbon",
+  "smiles": "*C=C*",
+  "canonical_smiles": "*C=C*",
+  "smarts": "[CX3]=[CX3]",
+  "pronunciation": "AL-keen",
+  "what_it_is": "A carbon-carbon double bond: two sp2 carbons, planar, with restricted rotation that gives E/Z isomerism.",
+  "disambiguation": "vs alkyne, which is a linear sp C#C whose terminal form carries an acidic C-H. vs an aromatic ring, where the double bonds are delocalised and do not behave as isolated alkenes. Conjugate an alkene to a carbonyl or a sulfonyl and it stops being innocent - it becomes a Michael acceptor, as in acrylamide and vinyl sulfone. An enol ether and an enamine are alkenes bearing O or N.",
+  "med_chem": {
+    "physical": "Neutral and lipophilic. Planar with restricted rotation, so E and Z are separate compounds that can differ enormously in potency.",
+    "binding": "No H-bonding; it works by holding substituents in fixed geometry and by filling lipophilic space.",
+    "metabolism": "CYP epoxidation is the main route, and the resulting epoxide can be a reactive, genotoxic metabolite - the reason isolated alkenes are usually avoided when there is an alternative.",
+    "use": "A rigid, flat, two-atom spacer that locks geometry; also the handle for metathesis and hydrogenation in synthesis.",
+    "watch": "Epoxidation liability, E/Z control, and - once conjugated to an electron-withdrawing group - unintended Michael reactivity with glutathione and protein thiols.",
+    "seen_in": "Retinoids, prostaglandin analogues, the triarylethylene SERMs such as tamoxifen, and many natural-product-derived drugs."
+  },
+  "example": {
+    "name": "Tamoxifen",
+    "smiles": "CC/C(=C(\\C1=CC=CC=C1)/C2=CC=C(C=C2)OCCN(C)C)/C3=CC=CC=C3",
+    "canonical_smiles": "CC/C(=C(\\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1"
+  },
+  "example_drugs": [
+    "Tamoxifen",
+    "Tretinoin"
+  ],
+  "related_groups": [
+    "alkyne",
+    "enol-ether",
+    "enamine",
+    "acrylamide",
+    "vinyl-sulfone",
+    "epoxide"
+  ],
+  "mnemonic": "'-ene' is one double bond. Hang an electron-withdrawing group off it and the innocent alkene turns into a Michael acceptor.",
+  "needs_review": true
+}

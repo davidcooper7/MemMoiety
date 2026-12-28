@@ -1,0 +1,42 @@
+{
+  "id": "hemiacetal",
+  "name": "Hemiacetal",
+  "synonyms": [
+    "hemiketal",
+    "lactol"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*C(*)(O)O*",
+  "canonical_smiles": "*OC(*)(*)O",
+  "smarts": "[CX4]([OX2][#6])[OX2H]",
+  "pronunciation": "HEM-ee-ASS-uh-tal",
+  "what_it_is": "One carbon bearing both an -OR and an -OH: the half-way point between a carbonyl and a full acetal.",
+  "disambiguation": "Count the oxygens on that one carbon. Hemiacetal is one OR plus one OH; acetal is two OR and no OH; orthoester is three OR; a gem-diol is two OH. The ketone-derived versions are the hemiketal and the ketal. A hemiacetal normally sits in equilibrium with the open-chain carbonyl plus alcohol, and is only isolable when a ring holds it shut - which is why sugars exist as cyclic lactols.",
+  "med_chem": {
+    "physical": "Neutral. The free OH is a donor and both oxygens are acceptors, so it is markedly more polar than the acetal it leads to.",
+    "binding": "Donor and acceptor on the same carbon; in carbohydrate-derived drugs the anomeric OH is often a key recognition point.",
+    "metabolism": "Labile chemically rather than enzymatically: it ring-opens to the aldehyde or ketone in water, and that open-chain carbonyl is the reactive species.",
+    "use": "Rarely designed in deliberately. It matters because it is what every reducing sugar actually is, and because it is the obligatory intermediate when an acetal prodrug hydrolyses.",
+    "watch": "The open-chain equilibrium exposes a free aldehyde, which can glycate protein - the chemistry behind reducing-sugar reactivity.",
+    "seen_in": "Sugar-derived drugs and laxatives (lactulose), the sugars of aminoglycosides and macrolides, and acarbose-type glycosidase inhibitors."
+  },
+  "example": {
+    "name": "Lactulose",
+    "smiles": "C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@@]([C@H]2O)(CO)O)CO)O)O)O)O",
+    "canonical_smiles": "OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O"
+  },
+  "example_drugs": [
+    "Lactulose"
+  ],
+  "related_groups": [
+    "acetal",
+    "orthoester",
+    "gem-diol",
+    "alcohol",
+    "ether",
+    "aldehyde",
+    "ketone"
+  ],
+  "mnemonic": "'Hemi' means half: half-way to an acetal, with one OR in place and one OH still to go.",
+  "needs_review": true
+}

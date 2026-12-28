@@ -1,0 +1,41 @@
+{
+  "id": "naphthalene",
+  "name": "Naphthalene",
+  "synonyms": [
+    "naphthyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "c1ccc2ccccc2c1",
+  "canonical_smiles": "c1ccc2ccccc2c1",
+  "smarts": "c1ccc2ccccc2c1",
+  "pronunciation": "NAF-thuh-leen",
+  "what_it_is": "Two benzene rings sharing an edge: a flat, all-carbon, 10-pi bicyclic aromatic.",
+  "disambiguation": "All-carbon, so it is the reference for every aza analogue. Put one N in and you have quinoline (N at 1) or isoquinoline (N at 2); two N gives the benzodiazines - cinnoline, phthalazine, quinazoline and quinoxaline. Saturate one ring and it is tetralin; saturate both and it is decalin. Fuse a five-membered heterocycle instead and you are at indole or benzofuran.",
+  "med_chem": {
+    "physical": "Large, flat and markedly lipophilic (parent logP ~3.3). No heteroatoms, so no ionisation and no H-bonding.",
+    "binding": "Pure pi-stacking and lipophilic contact. The 1- and 2-positions are genuinely different exit vectors and usually give different SAR.",
+    "metabolism": "A classic bioactivation substrate: CYP forms naphthalene 1,2-oxide, which rearranges to naphthol or is trapped by glutathione. That arene-oxide route is a real reactive-metabolite concern.",
+    "use": "Use it when you need a large rigid lipophilic surface. More often it is the thing being replaced - by a quinoline or an indole - to cut logP and buy an H-bond.",
+    "watch": "High logP, high flatness and arene-oxide formation all count against it: two fused benzenes is a lot of grease for no polarity.",
+    "seen_in": "NSAIDs (naproxen), beta-blockers (propranolol), allylamine antifungals (terbinafine)."
+  },
+  "example": {
+    "name": "Naproxen",
+    "smiles": "C[C@@H](C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O",
+    "canonical_smiles": "COc1ccc2cc([C@H](C)C(=O)O)ccc2c1"
+  },
+  "example_drugs": [
+    "Naproxen",
+    "Propranolol",
+    "Terbinafine"
+  ],
+  "related_groups": [
+    "benzene",
+    "quinoline",
+    "isoquinoline",
+    "tetralin",
+    "indane"
+  ],
+  "mnemonic": "Two benzenes welded at an edge. Swap one CH for N and you are into the quinolines.",
+  "needs_review": true
+}

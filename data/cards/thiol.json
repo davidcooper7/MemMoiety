@@ -1,0 +1,42 @@
+{
+  "id": "thiol",
+  "name": "Thiol",
+  "synonyms": [
+    "sulfhydryl",
+    "mercaptan"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*[SH]",
+  "canonical_smiles": "*S",
+  "smarts": "[SX2H]",
+  "pronunciation": "THY-ol",
+  "what_it_is": "An S-H group on carbon (R-SH): the sulfur analogue of an alcohol.",
+  "disambiguation": "vs alcohol (O-H): sulfur is larger, far more polarisable and much more acidic - thiol pKa ~8-10 against ~16 for an alcohol. vs thioether (R-S-R, no H) and disulfide (S-S). Oxidising a thiol gives first the disulfide and then the sulfenic, sulfinic and sulfonic acids; an alcohol does none of that.",
+  "med_chem": {
+    "physical": "Acidic, pKa ~8-10, so a real fraction exists as the thiolate at pH 7.4 - unlike an alcohol, which is never ionised in the body.",
+    "binding": "The thiolate is a soft, highly polarisable nucleophile and an outstanding metal ligand - the zinc-binding group in captopril and a strong chelator of heavy metals.",
+    "metabolism": "Oxidises readily to the disulfide, including mixed disulfides with albumin and glutathione, and is S-methylated. This is a genuine clearance and formulation problem, not a theoretical one.",
+    "use": "Reach for it when you need a strong soft metal binder or a reversible covalent partner; often installed as a masked thioester prodrug.",
+    "watch": "Odour, air oxidation, and promiscuous metal and thiol exchange. A free thiol is also a classic assay-interference and PAINS flag.",
+    "seen_in": "ACE inhibitors (captopril), chelators (penicillamine, dimercaprol), mucolytics (acetylcysteine), uroprotectants (mesna)."
+  },
+  "example": {
+    "name": "Captopril",
+    "smiles": "C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O",
+    "canonical_smiles": "C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O"
+  },
+  "example_drugs": [
+    "Captopril",
+    "Penicillamine",
+    "Acetylcysteine"
+  ],
+  "related_groups": [
+    "thioether",
+    "disulfide",
+    "alcohol",
+    "sulfonic-acid",
+    "thiocarbonyl"
+  ],
+  "mnemonic": "Thiol = alcohol with sulfur: same shape, but acidic, soft, and always one step from a disulfide.",
+  "needs_review": true
+}

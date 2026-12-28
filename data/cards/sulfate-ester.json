@@ -1,0 +1,41 @@
+{
+  "id": "sulfate-ester",
+  "name": "Sulfate ester",
+  "synonyms": [
+    "organosulfate",
+    "sulfuric acid ester"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*OS(=O)(=O)O*",
+  "canonical_smiles": "*OS(=O)(=O)O*",
+  "smarts": "[#6][OX2][SX4](=[OX1])(=[OX1])[OX2]",
+  "pronunciation": "SUL-fayt ESS-ter",
+  "what_it_is": "An ester of sulfuric acid: a tetrahedral S(VI) bearing two S=O bonds and oxygen on both of its single-bonded positions - and crucially no S-C bond.",
+  "disambiguation": "The tell is the absence of an S-C bond. A sulfonate ester has exactly one S-C and one S-O-C; a sulfate ester has oxygen on both sides of the sulfur. Replace one of those oxygens with nitrogen and it is a sulfamate. A monoester keeps a strongly acidic OH and is anionic at pH 7.4.",
+  "med_chem": {
+    "physical": "The monoester is a strong acid, pKa ~1, so it is permanently anionic at physiological pH and extremely polar.",
+    "binding": "The anionic tetrahedral sulfate is the recognition element for sulfotransferases, sulfatases and sulfate-binding pockets, and it makes strong salt bridges.",
+    "metabolism": "This IS phase II metabolism: sulfation by SULT enzymes is one of the two main conjugation routes for phenols and alcohols, and sulfatases run it backwards.",
+    "use": "Usually something the body installs rather than the chemist. When designed in, it is as a hydrophilic prodrug or to exploit steroid-sulfatase biology.",
+    "watch": "A permanent negative charge blocks passive permeability. Some benzylic and allylic sulfate conjugates ionise to reactive electrophiles, which makes sulfation a bioactivation route rather than a detoxification one.",
+    "seen_in": "Steroid sulfate prodrugs and conjugated estrogens, sulfated polysaccharide anticoagulants, and the sulfate conjugates of almost every phenolic drug."
+  },
+  "example": {
+    "name": "Estropipate",
+    "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CCC4=C3C=CC(=C4)OS(=O)(=O)O.C1CNCCN1",
+    "canonical_smiles": "C1CNCCN1.C[C@]12CC[C@@H]3c4ccc(OS(=O)(=O)O)cc4CC[C@H]3[C@@H]1CCC2=O"
+  },
+  "example_drugs": [
+    "Estropipate",
+    "Prasterone sulfate"
+  ],
+  "related_groups": [
+    "sulfonate-ester",
+    "sulfamate",
+    "sulfonic-acid",
+    "phosphate",
+    "phenol"
+  ],
+  "mnemonic": "No S-C bond at all: oxygen on both sides of the sulfur. One S-C and it is a sulfonate.",
+  "needs_review": true
+}

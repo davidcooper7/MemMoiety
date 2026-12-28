@@ -1,0 +1,43 @@
+{
+  "id": "gem-diol",
+  "name": "gem-Diol (carbonyl hydrate)",
+  "synonyms": [
+    "geminal diol",
+    "carbonyl hydrate",
+    "1,1-diol"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*C(*)(O)O",
+  "canonical_smiles": "*C(*)(O)O",
+  "smarts": "[CX4]([OX2H])[OX2H]",
+  "pronunciation": "jem-DY-ol",
+  "what_it_is": "Two hydroxyls on the same carbon - the water adduct of an aldehyde or ketone.",
+  "disambiguation": "Two OH on ONE carbon, which is what separates it from a 1,2-diol or glycol, where one OH sits on each of two neighbouring carbons and which is what a boronic acid binds. Against the rest of the single-carbon series: two OR is an acetal, one OR plus one OH a hemiacetal, three OR an orthoester. Most carbonyls sit overwhelmingly as the free C=O; only strongly electron-poor ones hydrate appreciably.",
+  "med_chem": {
+    "physical": "Neutral and very polar, with two donors and two acceptors. The hydration equilibrium is set by how electron-poor the carbonyl is: formaldehyde and trifluoromethyl ketones are largely hydrated, ordinary ketones barely at all.",
+    "binding": "Tetrahedral with two hydroxyls, so it mimics the transition state of ester and amide hydrolysis - precisely why hydrate-forming warheads inhibit serine hydrolases.",
+    "metabolism": "Less a metabolic species than a solution equilibrium: hydrate and carbonyl interconvert freely.",
+    "use": "Mostly something to account for rather than design. If the warhead is an aldehyde or a trifluoromethyl ketone you must know which form is in the assay, because the hydrate changes both potency and apparent solubility.",
+    "watch": "It is easy to misassign a structure or a potency when the species being measured is the hydrate and the species being drawn is the ketone.",
+    "seen_in": "Chloral hydrate is the classic isolable example; otherwise it is the resting state of aldehyde and trifluoromethyl-ketone protease and hydrolase inhibitors."
+  },
+  "example": {
+    "name": "Chloral hydrate",
+    "smiles": "C(C(Cl)(Cl)Cl)(O)O",
+    "canonical_smiles": "OC(O)C(Cl)(Cl)Cl"
+  },
+  "example_drugs": [
+    "Chloral hydrate"
+  ],
+  "related_groups": [
+    "acetal",
+    "hemiacetal",
+    "orthoester",
+    "aldehyde",
+    "ketone",
+    "trifluoromethyl-ketone",
+    "alcohol"
+  ],
+  "mnemonic": "'gem' means twins on one carbon: two OH on the same C is a carbonyl that swallowed water.",
+  "needs_review": true
+}

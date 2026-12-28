@@ -1,0 +1,41 @@
+{
+  "id": "cyclopentane",
+  "name": "Cyclopentane",
+  "synonyms": [
+    "cyclopentyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "C1CCCC1",
+  "canonical_smiles": "C1CCCC1",
+  "smarts": "[CX4;R1]1[CX4;R1][CX4;R1][CX4;R1][CX4;R1]1",
+  "pronunciation": "SY-kloh-PEN-tayn",
+  "what_it_is": "A five-membered saturated all-carbon ring.",
+  "disambiguation": "It completes the small-ring series: cyclopropane (3, highly strained, with partial pi character), cyclobutane (4, around 26 kcal/mol of strain), cyclopentane (5, essentially strain-free but flexible) and cyclohexane (6, the chair). Replace a CH2 with O, N or S and you get tetrahydrofuran, pyrrolidine or thiolane.",
+  "med_chem": {
+    "physical": "Lipophilic and essentially strain-free, but conformationally mobile: it puckers between envelope and twist forms rather than settling into one well-defined chair the way cyclohexane does.",
+    "binding": "No H-bonding. A compact lipophilic filler whose flexibility costs less entropy than an open chain but more than a rigid cage.",
+    "metabolism": "Ordinary CH2 groups, so it is a CYP hydroxylation site - usually at the least hindered carbon.",
+    "use": "A middle-sized lipophilic group for when a phenyl is too flat and a cyclohexane too big; a common substituent on kinase-inhibitor hinge binders.",
+    "watch": "Flexibility plus plain C-H bonds means it adds lipophilicity and a metabolic soft spot while contributing no polarity.",
+    "seen_in": "Prostaglandin analogues, where the cyclopentane IS the core; antiplatelet agents (ticagrelor); many kinase inhibitors."
+  },
+  "example": {
+    "name": "Latanoprost",
+    "smiles": "CC(C)OC(=O)CCC/C=C\\C[C@H]1[C@H](C[C@H]([C@@H]1CC[C@H](CCC2=CC=CC=C2)O)O)O",
+    "canonical_smiles": "CC(C)OC(=O)CCC/C=C\\C[C@@H]1[C@@H](CC[C@@H](O)CCc2ccccc2)[C@H](O)C[C@@H]1O"
+  },
+  "example_drugs": [
+    "Latanoprost",
+    "Ticagrelor"
+  ],
+  "related_groups": [
+    "cyclopropane",
+    "cyclobutane",
+    "tetrahydrofuran",
+    "pyrrolidine",
+    "bicyclopentane",
+    "indane"
+  ],
+  "mnemonic": "Five carbons, no strain, never flat: the comfortable ring of the series.",
+  "needs_review": true
+}

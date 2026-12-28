@@ -1,0 +1,42 @@
+{
+  "id": "beta-lactam",
+  "name": "beta-Lactam",
+  "synonyms": [
+    "azetidin-2-one",
+    "2-azetidinone"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CCN1",
+  "canonical_smiles": "O=C1CCN1",
+  "smarts": "[CX3](=[OX1])1[#6][#6][NX3]1",
+  "pronunciation": "BAY-tuh LAK-tam",
+  "what_it_is": "A four-membered cyclic amide: the strained lactam at the heart of the penicillins, cephalosporins, carbapenems and monobactams.",
+  "disambiguation": "It is a lactam, but ring size is everything. The four-membered ring forces the amide out of planarity, so the nitrogen lone pair cannot delocalise into the carbonyl and the usual amide resonance stabilisation is lost. That single fact is why a beta-lactam acylates serine while an ordinary amide, or a five- or six-membered lactam, simply does not. Compare azetidine, the same ring without the carbonyl.",
+  "med_chem": {
+    "physical": "Neutral and highly strained (~25 kcal/mol). The twisted, non-planar amide is the one structural fact that explains the whole class.",
+    "binding": "It does not merely bind, it acylates: the ring opens onto the active-site serine of a penicillin-binding protein, giving a stable covalent acyl-enzyme that blocks cell-wall cross-linking.",
+    "metabolism": "Hydrolysed chemically by acid - which is why many penicillins are not orally acid-stable - and destroyed enzymatically by beta-lactamases, the dominant resistance mechanism.",
+    "use": "The archetypal covalent warhead: a mechanism-based inhibitor that mimics the D-Ala-D-Ala substrate. Paired with a beta-lactamase inhibitor when resistance demands it.",
+    "watch": "beta-Lactamase-driven resistance, acid lability, and IgE-mediated hypersensitivity - the ring also opens onto lysine side chains and haptenates protein, which is the basis of penicillin allergy.",
+    "seen_in": "Penicillins, cephalosporins, carbapenems and monobactams - the largest antibacterial class in use."
+  },
+  "example": {
+    "name": "Amoxicillin",
+    "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+    "canonical_smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O"
+  },
+  "example_drugs": [
+    "Amoxicillin",
+    "Meropenem",
+    "Cefalexin"
+  ],
+  "related_groups": [
+    "lactam",
+    "azetidine",
+    "amide",
+    "imide",
+    "sultam"
+  ],
+  "mnemonic": "A four-ring amide is a bent amide: no resonance, all strain, so it acylates serine instead of sitting still.",
+  "needs_review": true
+}

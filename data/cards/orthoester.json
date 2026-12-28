@@ -1,0 +1,35 @@
+{
+  "id": "orthoester",
+  "name": "Orthoester",
+  "synonyms": [
+    "ortho ester",
+    "trialkoxymethane"
+  ],
+  "class": "oxygen functional group",
+  "smiles": "*C(O*)(O*)O*",
+  "canonical_smiles": "*OC(*)(O*)O*",
+  "smarts": "[CX4]([OX2][#6])([OX2][#6])[OX2][#6]",
+  "pronunciation": "OR-thoh-ESS-ter",
+  "what_it_is": "A single carbon carrying three -OR groups, RC(OR')3.",
+  "disambiguation": "Keep counting oxygens on the one carbon: an ether has one, an acetal two, an orthoester three. A carbonate ester also has three oxygens, but two of them sit on a C=O carbon rather than four single bonds on an sp3 carbon. An orthoester is far more acid-labile than an acetal - a trace of aqueous acid takes it straight to the ester.",
+  "med_chem": {
+    "physical": "Neutral and non-ionizable, but exceptionally sensitive to acid.",
+    "binding": "Three acceptor oxygens on one carbon, though in practice it is never present in a drug long enough to bind anything.",
+    "metabolism": "Hydrolysis is chemical rather than enzymatic and is fast at any acidic pH - stomach acid alone is enough. It gives the ester first, then the acid.",
+    "use": "A protecting group and synthetic intermediate, and occasionally an acid-triggered release mechanism in drug-delivery polymers.",
+    "watch": "Too labile to survive the gut, which is why it is absent from oral drugs.",
+    "seen_in": "No marketed small-molecule drug carries one, so this card ships without an example structure. It turns up in acid-degradable delivery polymers and as a building block."
+  },
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "acetal",
+    "hemiacetal",
+    "gem-diol",
+    "ester",
+    "ether",
+    "carbonate-ester"
+  ],
+  "mnemonic": "One, two, three: ether, acetal, orthoester. Three OR on one carbon - and acid eats it instantly.",
+  "needs_review": true
+}

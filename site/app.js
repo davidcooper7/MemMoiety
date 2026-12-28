@@ -306,7 +306,9 @@
     }
     if (idx < 0) return;
     S.i = idx;
-    setFlipped(false, false);
+    /* Land on the back. Following a cross-link is reading, not testing yourself:
+       you clicked the name because you wanted the explanation behind it. */
+    setFlipped(true, false);
     render();
   }
 

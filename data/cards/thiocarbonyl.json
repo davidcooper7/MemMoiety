@@ -1,0 +1,42 @@
+{
+  "id": "thiocarbonyl",
+  "name": "Thiocarbonyl (C=S)",
+  "synonyms": [
+    "thioxo group",
+    "thione"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*C(=S)*",
+  "canonical_smiles": "*C(*)=S",
+  "smarts": "[#6X3]=[SX1]",
+  "pronunciation": "THY-oh-KAR-buh-neel",
+  "what_it_is": "A carbon doubly bonded to sulfur - the sulfur analogue of a carbonyl.",
+  "disambiguation": "The same skeleton as the carbonyl family with O swapped for S, and the family names follow: thioamide, thiourea, thioester, thiocarbamate, thione. Do not confuse an exocyclic C=S with a ring sulfur: thiohydantoin has a C2=S thiocarbonyl, whereas thiazolidinedione has sulfur as a ring ATOM and two ordinary carbonyls.",
+  "med_chem": {
+    "physical": "Larger, softer and far more polarisable than C=O, and distinctly more lipophilic. Inside a ring it very often prefers the aromatic thione tautomer.",
+    "binding": "A poor H-bond acceptor next to C=O, but an excellent soft-metal ligand - what drives the chelating behaviour of thiosemicarbazones and dithiocarbamates.",
+    "metabolism": "A real liability. S-oxidation gives reactive S-oxides and can release sulfur that covalently modifies CYP and other proteins - the basis of thioamide hepatotoxicity.",
+    "use": "Chosen when you want a metal binder, extra lipophilicity, or a slower-exchanging analogue of an amide.",
+    "watch": "Bioactivation by S-oxidation is a recognised structural alert. Thioureas in particular carry a tox reputation, which is exactly why cyanoguanidine was developed to replace them.",
+    "seen_in": "Antithyroid drugs (propylthiouracil, methimazole), the thiohydantoin androgen-receptor antagonists (enzalutamide, apalutamide), chelating thiosemicarbazones."
+  },
+  "example": {
+    "name": "Propylthiouracil",
+    "smiles": "CCCC1=CC(=O)NC(=S)N1",
+    "canonical_smiles": "CCCc1cc(=O)[nH]c(=S)[nH]1"
+  },
+  "example_drugs": [
+    "Propylthiouracil",
+    "Methimazole"
+  ],
+  "related_groups": [
+    "thioamide",
+    "thiourea",
+    "thiohydantoin",
+    "thiosemicarbazone",
+    "carbonyl",
+    "thiol"
+  ],
+  "mnemonic": "Swap the carbonyl's O for S: softer, greasier, metal-hungry - and a metabolic alert.",
+  "needs_review": true
+}

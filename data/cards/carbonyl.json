@@ -1,0 +1,42 @@
+{
+  "id": "carbonyl",
+  "name": "Carbonyl (C=O)",
+  "synonyms": [
+    "oxo group",
+    "keto group"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)*",
+  "canonical_smiles": "*C(*)=O",
+  "smarts": "[CX3]=[OX1]",
+  "pronunciation": "KAR-buh-neel",
+  "what_it_is": "A carbon doubly bonded to oxygen. The parent unit of the whole carbonyl family - what you have before you ask what else is attached to that carbon.",
+  "disambiguation": "The group is named by what flanks the carbonyl carbon, not by the C=O itself: two carbons makes a ketone, one carbon plus H an aldehyde, plus OH a carboxylic acid, plus OR an ester, plus NR2 an amide. Swap the oxygen for sulfur and it is a thiocarbonyl; for nitrogen, an imine. Close it into a ring and an ester becomes a lactone, an amide a lactam.",
+  "med_chem": {
+    "physical": "Strongly polarised C(delta+)=O(delta-), so it carries a large dipole and raises polarity wherever it sits. Neutral in itself - any ionisation comes from the attached heteroatom.",
+    "binding": "The oxygen's two lone pairs make it the most dependable H-bond acceptor in medicinal chemistry and the acceptor at most kinase hinges. Acceptor strength tracks electron density on oxygen: amide > ester > ketone.",
+    "metabolism": "The carbon is electrophilic, and this is the handle hydrolases use. Stability runs acyl chloride << anhydride < ester < amide, which is why amides survive plasma and esters are picked when you want them not to.",
+    "use": "The default polar, planar, H-bond-accepting unit; choose the flanking atoms to set reactivity and hydrolytic stability.",
+    "watch": "Strongly electrophilic carbonyls - aldehydes, trifluoromethyl ketones, acyl halides - react with protein nucleophiles. Planarity also costs a rotatable bond.",
+    "seen_in": "Essentially every drug class; the most common functional group in the pharmacopoeia."
+  },
+  "example": {
+    "name": "Paracetamol",
+    "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+    "canonical_smiles": "CC(=O)Nc1ccc(O)cc1"
+  },
+  "example_drugs": [
+    "Paracetamol"
+  ],
+  "related_groups": [
+    "ketone",
+    "aldehyde",
+    "amide",
+    "ester",
+    "carboxylic-acid",
+    "thiocarbonyl",
+    "imine"
+  ],
+  "mnemonic": "C=O is the carbonyl. Everything else in the family is just a question of what hangs off that carbon.",
+  "needs_review": true
+}

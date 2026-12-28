@@ -240,6 +240,48 @@
     "needs_review": true
   },
   {
+    "id": "alkene",
+    "name": "Alkene",
+    "synonyms": [
+      "olefin",
+      "vinyl"
+    ],
+    "class": "hydrocarbon",
+    "smiles": "*C=C*",
+    "canonical_smiles": "*C=C*",
+    "smarts": "[CX3]=[CX3]",
+    "pronunciation": "AL-keen",
+    "what_it_is": "A carbon-carbon double bond: two sp2 carbons, planar, with restricted rotation that gives E/Z isomerism.",
+    "disambiguation": "vs alkyne, which is a linear sp C#C whose terminal form carries an acidic C-H. vs an aromatic ring, where the double bonds are delocalised and do not behave as isolated alkenes. Conjugate an alkene to a carbonyl or a sulfonyl and it stops being innocent - it becomes a Michael acceptor, as in acrylamide and vinyl sulfone. An enol ether and an enamine are alkenes bearing O or N.",
+    "med_chem": {
+      "physical": "Neutral and lipophilic. Planar with restricted rotation, so E and Z are separate compounds that can differ enormously in potency.",
+      "binding": "No H-bonding; it works by holding substituents in fixed geometry and by filling lipophilic space.",
+      "metabolism": "CYP epoxidation is the main route, and the resulting epoxide can be a reactive, genotoxic metabolite - the reason isolated alkenes are usually avoided when there is an alternative.",
+      "use": "A rigid, flat, two-atom spacer that locks geometry; also the handle for metathesis and hydrogenation in synthesis.",
+      "watch": "Epoxidation liability, E/Z control, and - once conjugated to an electron-withdrawing group - unintended Michael reactivity with glutathione and protein thiols.",
+      "seen_in": "Retinoids, prostaglandin analogues, the triarylethylene SERMs such as tamoxifen, and many natural-product-derived drugs."
+    },
+    "example": {
+      "name": "Tamoxifen",
+      "smiles": "CC/C(=C(\\C1=CC=CC=C1)/C2=CC=C(C=C2)OCCN(C)C)/C3=CC=CC=C3",
+      "canonical_smiles": "CC/C(=C(\\c1ccccc1)c1ccc(OCCN(C)C)cc1)c1ccccc1"
+    },
+    "example_drugs": [
+      "Tamoxifen",
+      "Tretinoin"
+    ],
+    "related_groups": [
+      "alkyne",
+      "enol-ether",
+      "enamine",
+      "acrylamide",
+      "vinyl-sulfone",
+      "epoxide"
+    ],
+    "mnemonic": "'-ene' is one double bond. Hang an electron-withdrawing group off it and the innocent alkene turns into a Michael acceptor.",
+    "needs_review": true
+  },
+  {
     "id": "alkyne",
     "name": "Alkyne (terminal)",
     "synonyms": [
@@ -764,6 +806,49 @@
     "needs_review": true
   },
   {
+    "id": "benzene",
+    "name": "Benzene (phenyl)",
+    "synonyms": [
+      "phenyl",
+      "benzene ring"
+    ],
+    "class": "carbocycle",
+    "smiles": "c1ccccc1",
+    "canonical_smiles": "c1ccccc1",
+    "smarts": "c1ccccc1",
+    "pronunciation": "BEN-zeen",
+    "what_it_is": "The six-carbon aromatic ring; as a substituent, a phenyl group. The reference aromatic against which every heteroaromatic in this deck is described.",
+    "disambiguation": "All-carbon, so no lone pair, no H-bond capability and no basicity - that is the entire difference from pyridine, which is benzene with one ring CH swapped for N. Fuse a second benzene and you get naphthalene; fuse it to a heterocycle and you get the benzo-fused systems such as indole, benzimidazole and quinoline. Saturate it and it is cyclohexane.",
+    "med_chem": {
+      "physical": "Neutral, non-ionizable and lipophilic (pi ~2.0 for phenyl). Flat, with a quadrupole that leaves the ring face electron-rich and its edge electron-poor.",
+      "binding": "No H-bonding whatsoever. It contributes by pi-stacking face-to-face and edge-to-face, by cation-pi, and by filling a lipophilic pocket.",
+      "metabolism": "CYP hydroxylates it, often through an arene-oxide intermediate, giving phenols. An unsubstituted para position is the usual soft spot, and the usual place to put fluorine or CF3.",
+      "use": "The cheap, rigid, flat spacer that fixes the geometry between two substituents - 1,2, 1,3 and 1,4 are entirely different exit vectors.",
+      "watch": "Plain benzene rings drive up logP and flatness, both of which track with poor solubility and promiscuity. Swapping one for a pyridine or a saturated bioisostere such as bicyclopentane or cubane is a standard fix.",
+      "seen_in": "Ubiquitous - the single most common ring in marketed drugs."
+    },
+    "example": {
+      "name": "Ibuprofen",
+      "smiles": "CC(C)CC1=CC=C(C=C1)C(C)C(=O)O",
+      "canonical_smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1"
+    },
+    "example_drugs": [
+      "Ibuprofen",
+      "Celecoxib"
+    ],
+    "related_groups": [
+      "naphthalene",
+      "pyridine",
+      "phenol",
+      "aniline",
+      "bicyclopentane",
+      "cubane",
+      "tetralin"
+    ],
+    "mnemonic": "Six carbons, one flat ring, zero lone pairs: benzene offers nothing but shape and grease.",
+    "needs_review": true
+  },
+  {
     "id": "benzimidazole",
     "name": "Benzimidazole",
     "synonyms": [
@@ -1105,6 +1190,48 @@
     "needs_review": true
   },
   {
+    "id": "beta-lactam",
+    "name": "beta-Lactam",
+    "synonyms": [
+      "azetidin-2-one",
+      "2-azetidinone"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "O=C1CCN1",
+    "canonical_smiles": "O=C1CCN1",
+    "smarts": "[CX3](=[OX1])1[#6][#6][NX3]1",
+    "pronunciation": "BAY-tuh LAK-tam",
+    "what_it_is": "A four-membered cyclic amide: the strained lactam at the heart of the penicillins, cephalosporins, carbapenems and monobactams.",
+    "disambiguation": "It is a lactam, but ring size is everything. The four-membered ring forces the amide out of planarity, so the nitrogen lone pair cannot delocalise into the carbonyl and the usual amide resonance stabilisation is lost. That single fact is why a beta-lactam acylates serine while an ordinary amide, or a five- or six-membered lactam, simply does not. Compare azetidine, the same ring without the carbonyl.",
+    "med_chem": {
+      "physical": "Neutral and highly strained (~25 kcal/mol). The twisted, non-planar amide is the one structural fact that explains the whole class.",
+      "binding": "It does not merely bind, it acylates: the ring opens onto the active-site serine of a penicillin-binding protein, giving a stable covalent acyl-enzyme that blocks cell-wall cross-linking.",
+      "metabolism": "Hydrolysed chemically by acid - which is why many penicillins are not orally acid-stable - and destroyed enzymatically by beta-lactamases, the dominant resistance mechanism.",
+      "use": "The archetypal covalent warhead: a mechanism-based inhibitor that mimics the D-Ala-D-Ala substrate. Paired with a beta-lactamase inhibitor when resistance demands it.",
+      "watch": "beta-Lactamase-driven resistance, acid lability, and IgE-mediated hypersensitivity - the ring also opens onto lysine side chains and haptenates protein, which is the basis of penicillin allergy.",
+      "seen_in": "Penicillins, cephalosporins, carbapenems and monobactams - the largest antibacterial class in use."
+    },
+    "example": {
+      "name": "Amoxicillin",
+      "smiles": "CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)[C@@H](C3=CC=C(C=C3)O)N)C(=O)O)C",
+      "canonical_smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O"
+    },
+    "example_drugs": [
+      "Amoxicillin",
+      "Meropenem",
+      "Cefalexin"
+    ],
+    "related_groups": [
+      "lactam",
+      "azetidine",
+      "amide",
+      "imide",
+      "sultam"
+    ],
+    "mnemonic": "A four-ring amide is a bent amide: no resonance, all strain, so it acylates serine instead of sitting still.",
+    "needs_review": true
+  },
+  {
     "id": "bicyclopentane",
     "name": "Bicyclo[1.1.1]pentane (BCP)",
     "synonyms": [
@@ -1304,6 +1431,48 @@
       "urea"
     ],
     "mnemonic": "Carbonate ester = carbonic acid double-esterified: O-CO-O - the prodrug linker sitting between ester and carbamate.",
+    "needs_review": true
+  },
+  {
+    "id": "carbonyl",
+    "name": "Carbonyl (C=O)",
+    "synonyms": [
+      "oxo group",
+      "keto group"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*C(=O)*",
+    "canonical_smiles": "*C(*)=O",
+    "smarts": "[CX3]=[OX1]",
+    "pronunciation": "KAR-buh-neel",
+    "what_it_is": "A carbon doubly bonded to oxygen. The parent unit of the whole carbonyl family - what you have before you ask what else is attached to that carbon.",
+    "disambiguation": "The group is named by what flanks the carbonyl carbon, not by the C=O itself: two carbons makes a ketone, one carbon plus H an aldehyde, plus OH a carboxylic acid, plus OR an ester, plus NR2 an amide. Swap the oxygen for sulfur and it is a thiocarbonyl; for nitrogen, an imine. Close it into a ring and an ester becomes a lactone, an amide a lactam.",
+    "med_chem": {
+      "physical": "Strongly polarised C(delta+)=O(delta-), so it carries a large dipole and raises polarity wherever it sits. Neutral in itself - any ionisation comes from the attached heteroatom.",
+      "binding": "The oxygen's two lone pairs make it the most dependable H-bond acceptor in medicinal chemistry and the acceptor at most kinase hinges. Acceptor strength tracks electron density on oxygen: amide > ester > ketone.",
+      "metabolism": "The carbon is electrophilic, and this is the handle hydrolases use. Stability runs acyl chloride << anhydride < ester < amide, which is why amides survive plasma and esters are picked when you want them not to.",
+      "use": "The default polar, planar, H-bond-accepting unit; choose the flanking atoms to set reactivity and hydrolytic stability.",
+      "watch": "Strongly electrophilic carbonyls - aldehydes, trifluoromethyl ketones, acyl halides - react with protein nucleophiles. Planarity also costs a rotatable bond.",
+      "seen_in": "Essentially every drug class; the most common functional group in the pharmacopoeia."
+    },
+    "example": {
+      "name": "Paracetamol",
+      "smiles": "CC(=O)NC1=CC=C(C=C1)O",
+      "canonical_smiles": "CC(=O)Nc1ccc(O)cc1"
+    },
+    "example_drugs": [
+      "Paracetamol"
+    ],
+    "related_groups": [
+      "ketone",
+      "aldehyde",
+      "amide",
+      "ester",
+      "carboxylic-acid",
+      "thiocarbonyl",
+      "imine"
+    ],
+    "mnemonic": "C=O is the carbonyl. Everything else in the family is just a question of what hangs off that carbon.",
     "needs_review": true
   },
   {
@@ -1686,6 +1855,47 @@
       "bicyclopentane"
     ],
     "mnemonic": "'But' = 4 carbons (as in butane); cycloBUTane is the 4-membered carbon ring.",
+    "needs_review": true
+  },
+  {
+    "id": "cyclopentane",
+    "name": "Cyclopentane",
+    "synonyms": [
+      "cyclopentyl"
+    ],
+    "class": "carbocycle",
+    "smiles": "C1CCCC1",
+    "canonical_smiles": "C1CCCC1",
+    "smarts": "[CX4;R1]1[CX4;R1][CX4;R1][CX4;R1][CX4;R1]1",
+    "pronunciation": "SY-kloh-PEN-tayn",
+    "what_it_is": "A five-membered saturated all-carbon ring.",
+    "disambiguation": "It completes the small-ring series: cyclopropane (3, highly strained, with partial pi character), cyclobutane (4, around 26 kcal/mol of strain), cyclopentane (5, essentially strain-free but flexible) and cyclohexane (6, the chair). Replace a CH2 with O, N or S and you get tetrahydrofuran, pyrrolidine or thiolane.",
+    "med_chem": {
+      "physical": "Lipophilic and essentially strain-free, but conformationally mobile: it puckers between envelope and twist forms rather than settling into one well-defined chair the way cyclohexane does.",
+      "binding": "No H-bonding. A compact lipophilic filler whose flexibility costs less entropy than an open chain but more than a rigid cage.",
+      "metabolism": "Ordinary CH2 groups, so it is a CYP hydroxylation site - usually at the least hindered carbon.",
+      "use": "A middle-sized lipophilic group for when a phenyl is too flat and a cyclohexane too big; a common substituent on kinase-inhibitor hinge binders.",
+      "watch": "Flexibility plus plain C-H bonds means it adds lipophilicity and a metabolic soft spot while contributing no polarity.",
+      "seen_in": "Prostaglandin analogues, where the cyclopentane IS the core; antiplatelet agents (ticagrelor); many kinase inhibitors."
+    },
+    "example": {
+      "name": "Latanoprost",
+      "smiles": "CC(C)OC(=O)CCC/C=C\\C[C@H]1[C@H](C[C@H]([C@@H]1CC[C@H](CCC2=CC=CC=C2)O)O)O",
+      "canonical_smiles": "CC(C)OC(=O)CCC/C=C\\C[C@@H]1[C@@H](CC[C@@H](O)CCc2ccccc2)[C@H](O)C[C@@H]1O"
+    },
+    "example_drugs": [
+      "Latanoprost",
+      "Ticagrelor"
+    ],
+    "related_groups": [
+      "cyclopropane",
+      "cyclobutane",
+      "tetrahydrofuran",
+      "pyrrolidine",
+      "bicyclopentane",
+      "indane"
+    ],
+    "mnemonic": "Five carbons, no strain, never flat: the comfortable ring of the series.",
     "needs_review": true
   },
   {
@@ -2181,6 +2391,49 @@
     "needs_review": false
   },
   {
+    "id": "gem-diol",
+    "name": "gem-Diol (carbonyl hydrate)",
+    "synonyms": [
+      "geminal diol",
+      "carbonyl hydrate",
+      "1,1-diol"
+    ],
+    "class": "oxygen functional group",
+    "smiles": "*C(*)(O)O",
+    "canonical_smiles": "*C(*)(O)O",
+    "smarts": "[CX4]([OX2H])[OX2H]",
+    "pronunciation": "jem-DY-ol",
+    "what_it_is": "Two hydroxyls on the same carbon - the water adduct of an aldehyde or ketone.",
+    "disambiguation": "Two OH on ONE carbon, which is what separates it from a 1,2-diol or glycol, where one OH sits on each of two neighbouring carbons and which is what a boronic acid binds. Against the rest of the single-carbon series: two OR is an acetal, one OR plus one OH a hemiacetal, three OR an orthoester. Most carbonyls sit overwhelmingly as the free C=O; only strongly electron-poor ones hydrate appreciably.",
+    "med_chem": {
+      "physical": "Neutral and very polar, with two donors and two acceptors. The hydration equilibrium is set by how electron-poor the carbonyl is: formaldehyde and trifluoromethyl ketones are largely hydrated, ordinary ketones barely at all.",
+      "binding": "Tetrahedral with two hydroxyls, so it mimics the transition state of ester and amide hydrolysis - precisely why hydrate-forming warheads inhibit serine hydrolases.",
+      "metabolism": "Less a metabolic species than a solution equilibrium: hydrate and carbonyl interconvert freely.",
+      "use": "Mostly something to account for rather than design. If the warhead is an aldehyde or a trifluoromethyl ketone you must know which form is in the assay, because the hydrate changes both potency and apparent solubility.",
+      "watch": "It is easy to misassign a structure or a potency when the species being measured is the hydrate and the species being drawn is the ketone.",
+      "seen_in": "Chloral hydrate is the classic isolable example; otherwise it is the resting state of aldehyde and trifluoromethyl-ketone protease and hydrolase inhibitors."
+    },
+    "example": {
+      "name": "Chloral hydrate",
+      "smiles": "C(C(Cl)(Cl)Cl)(O)O",
+      "canonical_smiles": "OC(O)C(Cl)(Cl)Cl"
+    },
+    "example_drugs": [
+      "Chloral hydrate"
+    ],
+    "related_groups": [
+      "acetal",
+      "hemiacetal",
+      "orthoester",
+      "aldehyde",
+      "ketone",
+      "trifluoromethyl-ketone",
+      "alcohol"
+    ],
+    "mnemonic": "'gem' means twins on one carbon: two OH on the same C is a carbonyl that swallowed water.",
+    "needs_review": true
+  },
+  {
     "id": "glutarimide",
     "name": "Glutarimide",
     "synonyms": [
@@ -2247,6 +2500,48 @@
     ],
     "mnemonic": "Guanidine = the tip of arginine: three N's on one C, resonance-stabilized cation, super-basic.",
     "needs_review": false
+  },
+  {
+    "id": "hemiacetal",
+    "name": "Hemiacetal",
+    "synonyms": [
+      "hemiketal",
+      "lactol"
+    ],
+    "class": "oxygen functional group",
+    "smiles": "*C(*)(O)O*",
+    "canonical_smiles": "*OC(*)(*)O",
+    "smarts": "[CX4]([OX2][#6])[OX2H]",
+    "pronunciation": "HEM-ee-ASS-uh-tal",
+    "what_it_is": "One carbon bearing both an -OR and an -OH: the half-way point between a carbonyl and a full acetal.",
+    "disambiguation": "Count the oxygens on that one carbon. Hemiacetal is one OR plus one OH; acetal is two OR and no OH; orthoester is three OR; a gem-diol is two OH. The ketone-derived versions are the hemiketal and the ketal. A hemiacetal normally sits in equilibrium with the open-chain carbonyl plus alcohol, and is only isolable when a ring holds it shut - which is why sugars exist as cyclic lactols.",
+    "med_chem": {
+      "physical": "Neutral. The free OH is a donor and both oxygens are acceptors, so it is markedly more polar than the acetal it leads to.",
+      "binding": "Donor and acceptor on the same carbon; in carbohydrate-derived drugs the anomeric OH is often a key recognition point.",
+      "metabolism": "Labile chemically rather than enzymatically: it ring-opens to the aldehyde or ketone in water, and that open-chain carbonyl is the reactive species.",
+      "use": "Rarely designed in deliberately. It matters because it is what every reducing sugar actually is, and because it is the obligatory intermediate when an acetal prodrug hydrolyses.",
+      "watch": "The open-chain equilibrium exposes a free aldehyde, which can glycate protein - the chemistry behind reducing-sugar reactivity.",
+      "seen_in": "Sugar-derived drugs and laxatives (lactulose), the sugars of aminoglycosides and macrolides, and acarbose-type glycosidase inhibitors."
+    },
+    "example": {
+      "name": "Lactulose",
+      "smiles": "C([C@@H]1[C@@H]([C@@H]([C@H]([C@@H](O1)O[C@@H]2[C@H](O[C@@]([C@H]2O)(CO)O)CO)O)O)O)O",
+      "canonical_smiles": "OC[C@H]1O[C@@H](O[C@@H]2[C@@H](CO)O[C@](O)(CO)[C@H]2O)[C@H](O)[C@@H](O)[C@H]1O"
+    },
+    "example_drugs": [
+      "Lactulose"
+    ],
+    "related_groups": [
+      "acetal",
+      "orthoester",
+      "gem-diol",
+      "alcohol",
+      "ether",
+      "aldehyde",
+      "ketone"
+    ],
+    "mnemonic": "'Hemi' means half: half-way to an acetal, with one OR in place and one OH still to go.",
+    "needs_review": true
   },
   {
     "id": "hydantoin",
@@ -2377,6 +2672,46 @@
       "amidoxime"
     ],
     "mnemonic": "HydraZONE = a C=N whose N drags a second N behind it (N-N); one extra nitrogen past an imine, one swap away from an oxime's oxygen.",
+    "needs_review": true
+  },
+  {
+    "id": "hydroquinone",
+    "name": "Hydroquinone (benzene-1,4-diol)",
+    "synonyms": [
+      "benzene-1,4-diol",
+      "1,4-dihydroxybenzene",
+      "quinol"
+    ],
+    "class": "oxygen functional group",
+    "smiles": "Oc1ccc(O)cc1",
+    "canonical_smiles": "Oc1ccc(O)cc1",
+    "smarts": "[OX2H]c1ccc([OX2H])cc1",
+    "pronunciation": "HY-droh-KWIN-ohn",
+    "what_it_is": "Two hydroxyls para (1,4) to each other on a benzene ring.",
+    "disambiguation": "Completes the set with catechol (1,2, ortho) and resorcinol (1,3, meta). Only the 1,2 and 1,4 patterns can oxidise to a quinone - catechol to an ortho-quinone, hydroquinone to a para-quinone - which is exactly why resorcinol is the metabolically safe one of the three. And unlike catechol it cannot chelate a metal with both oxygens, because they point in opposite directions.",
+    "med_chem": {
+      "physical": "Acidic phenols, pKa ~10 for the first OH, so largely neutral at pH 7.4. Two donors and two acceptors at opposite ends of the ring.",
+      "binding": "Two H-bonding groups held 1,4 apart - a long, linear donor/acceptor pair rather than a chelating pocket.",
+      "metabolism": "Readily oxidised to para-benzoquinone, and conjugated by glucuronidation and sulfation. The quinone is the reactive species.",
+      "use": "Electron-rich and easily oxidised, so it earns its place as a reducing or redox-cycling element rather than as a passive scaffold.",
+      "watch": "The quinone is both an electrophile and a redox cycler that generates reactive oxygen species. Hydroquinone itself is a recognised skin sensitiser and its topical use is restricted in several jurisdictions.",
+      "seen_in": "Topical depigmenting agents, and the quinone/hydroquinone redox couple in ubiquinone-derived agents and in anthracycline and mitomycin chemistry."
+    },
+    "example": {
+      "name": "Hydroquinone",
+      "smiles": "C1=CC(=CC=C1O)O",
+      "canonical_smiles": "Oc1ccc(O)cc1"
+    },
+    "example_drugs": [
+      "Hydroquinone"
+    ],
+    "related_groups": [
+      "catechol",
+      "resorcinol",
+      "phenol",
+      "benzene"
+    ],
+    "mnemonic": "Catechol 1,2, resorcinol 1,3, hydroquinone 1,4. Only ortho and para can flip to a quinone.",
     "needs_review": true
   },
   {
@@ -2543,6 +2878,49 @@
       "azaindole-7"
     ],
     "mnemonic": "Bridgehead N has no lone pair to spare, so the free pyridine-type N does all the H-bonding; '[1,2-a]' = imidazole's 1,2-edge fused onto pyridine's 'a' bond.",
+    "needs_review": true
+  },
+  {
+    "id": "imide",
+    "name": "Imide",
+    "synonyms": [
+      "dicarboximide"
+    ],
+    "class": "carbonyl derivative",
+    "smiles": "*C(=O)N(*)C(=O)*",
+    "canonical_smiles": "*C(=O)N(*)C(*)=O",
+    "smarts": "[CX3](=[OX1])[NX3][CX3]=[OX1]",
+    "pronunciation": "IM-ide",
+    "what_it_is": "A nitrogen flanked by two carbonyls, R-C(=O)-N(R')-C(=O)-R: the parent of the cyclic imides.",
+    "disambiguation": "One carbonyl on nitrogen is an amide; two makes an imide, and the second carbonyl changes everything, because it turns the N-H genuinely acidic. The common cases are cyclic and are named by ring size: succinimide is the 5-ring, glutarimide the 6-ring, phthalimide the benzo-fused 5-ring, maleimide the 5-ring carrying a C=C. An anhydride is the same arrangement with oxygen in place of the nitrogen.",
+    "med_chem": {
+      "physical": "The second carbonyl pulls hard on the nitrogen: an imide N-H has pKa ~9-10 against ~17 for an amide, so it is weakly acidic at physiological pH where an amide is not.",
+      "binding": "Two acceptors flanking one donor, all coplanar - a compact, rigid three-point recognition motif, which is why imides recur in protein-protein interaction ligands.",
+      "metabolism": "More electrophilic than an amide and so more open to hydrolytic ring-opening; the ring-opened acid is the usual metabolite.",
+      "use": "A rigid, planar, strongly H-bonding cap. The acidic N-H also gives a handle for alkylation and for tuning solubility.",
+      "watch": "Ring-opening hydrolysis, and for maleimide specifically a reactive C=C. Thalidomide's glutarimide is the cereblon-binding element behind the whole IMiD and molecular-glue class.",
+      "seen_in": "Immunomodulatory imide drugs (thalidomide, lenalidomide), antiepileptics (ethosuximide), antibody-drug-conjugate linkers (maleimide)."
+    },
+    "example": {
+      "name": "Thalidomide",
+      "smiles": "C1CC(=O)NC(=O)C1N2C(=O)C3=CC=CC=C3C2=O",
+      "canonical_smiles": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1"
+    },
+    "example_drugs": [
+      "Thalidomide",
+      "Lenalidomide",
+      "Ethosuximide"
+    ],
+    "related_groups": [
+      "amide",
+      "succinimide",
+      "glutarimide",
+      "phthalimide",
+      "maleimide",
+      "anhydride",
+      "lactam"
+    ],
+    "mnemonic": "Two carbonyls on one nitrogen. The second C=O is what makes the N-H acidic.",
     "needs_review": true
   },
   {
@@ -3179,6 +3557,47 @@
     "needs_review": true
   },
   {
+    "id": "naphthalene",
+    "name": "Naphthalene",
+    "synonyms": [
+      "naphthyl"
+    ],
+    "class": "carbocycle",
+    "smiles": "c1ccc2ccccc2c1",
+    "canonical_smiles": "c1ccc2ccccc2c1",
+    "smarts": "c1ccc2ccccc2c1",
+    "pronunciation": "NAF-thuh-leen",
+    "what_it_is": "Two benzene rings sharing an edge: a flat, all-carbon, 10-pi bicyclic aromatic.",
+    "disambiguation": "All-carbon, so it is the reference for every aza analogue. Put one N in and you have quinoline (N at 1) or isoquinoline (N at 2); two N gives the benzodiazines - cinnoline, phthalazine, quinazoline and quinoxaline. Saturate one ring and it is tetralin; saturate both and it is decalin. Fuse a five-membered heterocycle instead and you are at indole or benzofuran.",
+    "med_chem": {
+      "physical": "Large, flat and markedly lipophilic (parent logP ~3.3). No heteroatoms, so no ionisation and no H-bonding.",
+      "binding": "Pure pi-stacking and lipophilic contact. The 1- and 2-positions are genuinely different exit vectors and usually give different SAR.",
+      "metabolism": "A classic bioactivation substrate: CYP forms naphthalene 1,2-oxide, which rearranges to naphthol or is trapped by glutathione. That arene-oxide route is a real reactive-metabolite concern.",
+      "use": "Use it when you need a large rigid lipophilic surface. More often it is the thing being replaced - by a quinoline or an indole - to cut logP and buy an H-bond.",
+      "watch": "High logP, high flatness and arene-oxide formation all count against it: two fused benzenes is a lot of grease for no polarity.",
+      "seen_in": "NSAIDs (naproxen), beta-blockers (propranolol), allylamine antifungals (terbinafine)."
+    },
+    "example": {
+      "name": "Naproxen",
+      "smiles": "C[C@@H](C1=CC2=C(C=C1)C=C(C=C2)OC)C(=O)O",
+      "canonical_smiles": "COc1ccc2cc([C@H](C)C(=O)O)ccc2c1"
+    },
+    "example_drugs": [
+      "Naproxen",
+      "Propranolol",
+      "Terbinafine"
+    ],
+    "related_groups": [
+      "benzene",
+      "quinoline",
+      "isoquinoline",
+      "tetralin",
+      "indane"
+    ],
+    "mnemonic": "Two benzenes welded at an edge. Swap one CH for N and you are into the quinolines.",
+    "needs_review": true
+  },
+  {
     "id": "naphthyridine-1-8",
     "name": "1,8-Naphthyridine",
     "synonyms": [
@@ -3277,6 +3696,41 @@
       "amidoxime"
     ],
     "mnemonic": "Nitro = N wearing twO Os (two equal N-O bonds); one O short would be nitroso.",
+    "needs_review": true
+  },
+  {
+    "id": "orthoester",
+    "name": "Orthoester",
+    "synonyms": [
+      "ortho ester",
+      "trialkoxymethane"
+    ],
+    "class": "oxygen functional group",
+    "smiles": "*C(O*)(O*)O*",
+    "canonical_smiles": "*OC(*)(O*)O*",
+    "smarts": "[CX4]([OX2][#6])([OX2][#6])[OX2][#6]",
+    "pronunciation": "OR-thoh-ESS-ter",
+    "what_it_is": "A single carbon carrying three -OR groups, RC(OR')3.",
+    "disambiguation": "Keep counting oxygens on the one carbon: an ether has one, an acetal two, an orthoester three. A carbonate ester also has three oxygens, but two of them sit on a C=O carbon rather than four single bonds on an sp3 carbon. An orthoester is far more acid-labile than an acetal - a trace of aqueous acid takes it straight to the ester.",
+    "med_chem": {
+      "physical": "Neutral and non-ionizable, but exceptionally sensitive to acid.",
+      "binding": "Three acceptor oxygens on one carbon, though in practice it is never present in a drug long enough to bind anything.",
+      "metabolism": "Hydrolysis is chemical rather than enzymatic and is fast at any acidic pH - stomach acid alone is enough. It gives the ester first, then the acid.",
+      "use": "A protecting group and synthetic intermediate, and occasionally an acid-triggered release mechanism in drug-delivery polymers.",
+      "watch": "Too labile to survive the gut, which is why it is absent from oral drugs.",
+      "seen_in": "No marketed small-molecule drug carries one, so this card ships without an example structure. It turns up in acid-degradable delivery polymers and as a building block."
+    },
+    "example": null,
+    "example_drugs": [],
+    "related_groups": [
+      "acetal",
+      "hemiacetal",
+      "gem-diol",
+      "ester",
+      "ether",
+      "carbonate-ester"
+    ],
+    "mnemonic": "One, two, three: ether, acetal, orthoester. Three OR on one carbon - and acid eats it instantly.",
     "needs_review": true
   },
   {
@@ -4952,6 +5406,47 @@
     "needs_review": false
   },
   {
+    "id": "sulfate-ester",
+    "name": "Sulfate ester",
+    "synonyms": [
+      "organosulfate",
+      "sulfuric acid ester"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*OS(=O)(=O)O*",
+    "canonical_smiles": "*OS(=O)(=O)O*",
+    "smarts": "[#6][OX2][SX4](=[OX1])(=[OX1])[OX2]",
+    "pronunciation": "SUL-fayt ESS-ter",
+    "what_it_is": "An ester of sulfuric acid: a tetrahedral S(VI) bearing two S=O bonds and oxygen on both of its single-bonded positions - and crucially no S-C bond.",
+    "disambiguation": "The tell is the absence of an S-C bond. A sulfonate ester has exactly one S-C and one S-O-C; a sulfate ester has oxygen on both sides of the sulfur. Replace one of those oxygens with nitrogen and it is a sulfamate. A monoester keeps a strongly acidic OH and is anionic at pH 7.4.",
+    "med_chem": {
+      "physical": "The monoester is a strong acid, pKa ~1, so it is permanently anionic at physiological pH and extremely polar.",
+      "binding": "The anionic tetrahedral sulfate is the recognition element for sulfotransferases, sulfatases and sulfate-binding pockets, and it makes strong salt bridges.",
+      "metabolism": "This IS phase II metabolism: sulfation by SULT enzymes is one of the two main conjugation routes for phenols and alcohols, and sulfatases run it backwards.",
+      "use": "Usually something the body installs rather than the chemist. When designed in, it is as a hydrophilic prodrug or to exploit steroid-sulfatase biology.",
+      "watch": "A permanent negative charge blocks passive permeability. Some benzylic and allylic sulfate conjugates ionise to reactive electrophiles, which makes sulfation a bioactivation route rather than a detoxification one.",
+      "seen_in": "Steroid sulfate prodrugs and conjugated estrogens, sulfated polysaccharide anticoagulants, and the sulfate conjugates of almost every phenolic drug."
+    },
+    "example": {
+      "name": "Estropipate",
+      "smiles": "C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CCC4=C3C=CC(=C4)OS(=O)(=O)O.C1CNCCN1",
+      "canonical_smiles": "C1CNCCN1.C[C@]12CC[C@@H]3c4ccc(OS(=O)(=O)O)cc4CC[C@H]3[C@@H]1CCC2=O"
+    },
+    "example_drugs": [
+      "Estropipate",
+      "Prasterone sulfate"
+    ],
+    "related_groups": [
+      "sulfonate-ester",
+      "sulfamate",
+      "sulfonic-acid",
+      "phosphate",
+      "phenol"
+    ],
+    "mnemonic": "No S-C bond at all: oxygen on both sides of the sulfur. One S-C and it is a sulfonate.",
+    "needs_review": true
+  },
+  {
     "id": "sulfinamide",
     "name": "Sulfinamide",
     "synonyms": [
@@ -5808,6 +6303,48 @@
     "needs_review": true
   },
   {
+    "id": "thiocarbonyl",
+    "name": "Thiocarbonyl (C=S)",
+    "synonyms": [
+      "thioxo group",
+      "thione"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*C(=S)*",
+    "canonical_smiles": "*C(*)=S",
+    "smarts": "[#6X3]=[SX1]",
+    "pronunciation": "THY-oh-KAR-buh-neel",
+    "what_it_is": "A carbon doubly bonded to sulfur - the sulfur analogue of a carbonyl.",
+    "disambiguation": "The same skeleton as the carbonyl family with O swapped for S, and the family names follow: thioamide, thiourea, thioester, thiocarbamate, thione. Do not confuse an exocyclic C=S with a ring sulfur: thiohydantoin has a C2=S thiocarbonyl, whereas thiazolidinedione has sulfur as a ring ATOM and two ordinary carbonyls.",
+    "med_chem": {
+      "physical": "Larger, softer and far more polarisable than C=O, and distinctly more lipophilic. Inside a ring it very often prefers the aromatic thione tautomer.",
+      "binding": "A poor H-bond acceptor next to C=O, but an excellent soft-metal ligand - what drives the chelating behaviour of thiosemicarbazones and dithiocarbamates.",
+      "metabolism": "A real liability. S-oxidation gives reactive S-oxides and can release sulfur that covalently modifies CYP and other proteins - the basis of thioamide hepatotoxicity.",
+      "use": "Chosen when you want a metal binder, extra lipophilicity, or a slower-exchanging analogue of an amide.",
+      "watch": "Bioactivation by S-oxidation is a recognised structural alert. Thioureas in particular carry a tox reputation, which is exactly why cyanoguanidine was developed to replace them.",
+      "seen_in": "Antithyroid drugs (propylthiouracil, methimazole), the thiohydantoin androgen-receptor antagonists (enzalutamide, apalutamide), chelating thiosemicarbazones."
+    },
+    "example": {
+      "name": "Propylthiouracil",
+      "smiles": "CCCC1=CC(=O)NC(=S)N1",
+      "canonical_smiles": "CCCc1cc(=O)[nH]c(=S)[nH]1"
+    },
+    "example_drugs": [
+      "Propylthiouracil",
+      "Methimazole"
+    ],
+    "related_groups": [
+      "thioamide",
+      "thiourea",
+      "thiohydantoin",
+      "thiosemicarbazone",
+      "carbonyl",
+      "thiol"
+    ],
+    "mnemonic": "Swap the carbonyl's O for S: softer, greasier, metal-hungry - and a metabolic alert.",
+    "needs_review": true
+  },
+  {
     "id": "thioether",
     "name": "Thioether (sulfide)",
     "synonyms": [
@@ -5873,6 +6410,48 @@
       "diketopiperazine"
     ],
     "mnemonic": "Thio-hydantoin = hydantoin with the C2 oxygen swapped for Sulfur; the enza-/apalu-tamide ring.",
+    "needs_review": true
+  },
+  {
+    "id": "thiol",
+    "name": "Thiol",
+    "synonyms": [
+      "sulfhydryl",
+      "mercaptan"
+    ],
+    "class": "sulfur functional group",
+    "smiles": "*[SH]",
+    "canonical_smiles": "*S",
+    "smarts": "[SX2H]",
+    "pronunciation": "THY-ol",
+    "what_it_is": "An S-H group on carbon (R-SH): the sulfur analogue of an alcohol.",
+    "disambiguation": "vs alcohol (O-H): sulfur is larger, far more polarisable and much more acidic - thiol pKa ~8-10 against ~16 for an alcohol. vs thioether (R-S-R, no H) and disulfide (S-S). Oxidising a thiol gives first the disulfide and then the sulfenic, sulfinic and sulfonic acids; an alcohol does none of that.",
+    "med_chem": {
+      "physical": "Acidic, pKa ~8-10, so a real fraction exists as the thiolate at pH 7.4 - unlike an alcohol, which is never ionised in the body.",
+      "binding": "The thiolate is a soft, highly polarisable nucleophile and an outstanding metal ligand - the zinc-binding group in captopril and a strong chelator of heavy metals.",
+      "metabolism": "Oxidises readily to the disulfide, including mixed disulfides with albumin and glutathione, and is S-methylated. This is a genuine clearance and formulation problem, not a theoretical one.",
+      "use": "Reach for it when you need a strong soft metal binder or a reversible covalent partner; often installed as a masked thioester prodrug.",
+      "watch": "Odour, air oxidation, and promiscuous metal and thiol exchange. A free thiol is also a classic assay-interference and PAINS flag.",
+      "seen_in": "ACE inhibitors (captopril), chelators (penicillamine, dimercaprol), mucolytics (acetylcysteine), uroprotectants (mesna)."
+    },
+    "example": {
+      "name": "Captopril",
+      "smiles": "C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O",
+      "canonical_smiles": "C[C@H](CS)C(=O)N1CCC[C@H]1C(=O)O"
+    },
+    "example_drugs": [
+      "Captopril",
+      "Penicillamine",
+      "Acetylcysteine"
+    ],
+    "related_groups": [
+      "thioether",
+      "disulfide",
+      "alcohol",
+      "sulfonic-acid",
+      "thiocarbonyl"
+    ],
+    "mnemonic": "Thiol = alcohol with sulfur: same shape, but acidic, soft, and always one step from a disulfide.",
     "needs_review": true
   },
   {

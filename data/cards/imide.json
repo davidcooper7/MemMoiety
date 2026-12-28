@@ -1,0 +1,43 @@
+{
+  "id": "imide",
+  "name": "Imide",
+  "synonyms": [
+    "dicarboximide"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)N(*)C(=O)*",
+  "canonical_smiles": "*C(=O)N(*)C(*)=O",
+  "smarts": "[CX3](=[OX1])[NX3][CX3]=[OX1]",
+  "pronunciation": "IM-ide",
+  "what_it_is": "A nitrogen flanked by two carbonyls, R-C(=O)-N(R')-C(=O)-R: the parent of the cyclic imides.",
+  "disambiguation": "One carbonyl on nitrogen is an amide; two makes an imide, and the second carbonyl changes everything, because it turns the N-H genuinely acidic. The common cases are cyclic and are named by ring size: succinimide is the 5-ring, glutarimide the 6-ring, phthalimide the benzo-fused 5-ring, maleimide the 5-ring carrying a C=C. An anhydride is the same arrangement with oxygen in place of the nitrogen.",
+  "med_chem": {
+    "physical": "The second carbonyl pulls hard on the nitrogen: an imide N-H has pKa ~9-10 against ~17 for an amide, so it is weakly acidic at physiological pH where an amide is not.",
+    "binding": "Two acceptors flanking one donor, all coplanar - a compact, rigid three-point recognition motif, which is why imides recur in protein-protein interaction ligands.",
+    "metabolism": "More electrophilic than an amide and so more open to hydrolytic ring-opening; the ring-opened acid is the usual metabolite.",
+    "use": "A rigid, planar, strongly H-bonding cap. The acidic N-H also gives a handle for alkylation and for tuning solubility.",
+    "watch": "Ring-opening hydrolysis, and for maleimide specifically a reactive C=C. Thalidomide's glutarimide is the cereblon-binding element behind the whole IMiD and molecular-glue class.",
+    "seen_in": "Immunomodulatory imide drugs (thalidomide, lenalidomide), antiepileptics (ethosuximide), antibody-drug-conjugate linkers (maleimide)."
+  },
+  "example": {
+    "name": "Thalidomide",
+    "smiles": "C1CC(=O)NC(=O)C1N2C(=O)C3=CC=CC=C3C2=O",
+    "canonical_smiles": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1"
+  },
+  "example_drugs": [
+    "Thalidomide",
+    "Lenalidomide",
+    "Ethosuximide"
+  ],
+  "related_groups": [
+    "amide",
+    "succinimide",
+    "glutarimide",
+    "phthalimide",
+    "maleimide",
+    "anhydride",
+    "lactam"
+  ],
+  "mnemonic": "Two carbonyls on one nitrogen. The second C=O is what makes the N-H acidic.",
+  "needs_review": true
+}
