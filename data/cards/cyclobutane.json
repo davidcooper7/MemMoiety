@@ -1,0 +1,32 @@
+{
+  "id": "cyclobutane",
+  "name": "Cyclobutane",
+  "synonyms": [
+    "cyclobutyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "C1CCC1",
+  "canonical_smiles": "C1CCC1",
+  "smarts": "[CX4;R1]1[CX4;R1][CX4;R1][CX4;R1]1",
+  "pronunciation": "SY-kloh-BYOO-tayn",
+  "what_it_is": "A four-membered saturated all-carbon ring (puckered to relieve strain).",
+  "disambiguation": "vs cyclopropane: cyclobutane is the 4-ring and lacks the pi-like 'banana bond' conjugation of the 3-ring; vs cyclopentane: the 5-ring is nearly strain-free while cyclobutane still carries ~26 kcal/mol strain. vs oxetane and azetidine: those are the O- and N-containing 4-ring analogs; cyclobutane is all-carbon.",
+  "med_chem_notes": "Rigid saturated ring roughly filling the space of isopropyl or gem-dimethyl while adding defined exit vectors; 1,3-disubstituted cyclobutanes give cis/trans vectors used as rigid linkers and ring bioisosteres. Moderate strain, lipophilic, and generally metabolically stable.",
+  "example": {
+    "name": "Carboplatin",
+    "smiles": "C1CC(C1)(C(=O)O)C(=O)O.[NH2-].[NH2-].[Pt+2]",
+    "canonical_smiles": "O=C(O)C1(C(=O)O)CCC1.[NH2-].[NH2-].[Pt+2]"
+  },
+  "example_drugs": [
+    "Carboplatin",
+    "Sibutramine"
+  ],
+  "related_groups": [
+    "cyclopropane",
+    "oxetane",
+    "azetidine",
+    "bicyclopentane"
+  ],
+  "mnemonic": "'But' = 4 carbons (as in butane); cycloBUTane is the 4-membered carbon ring.",
+  "needs_review": true
+}

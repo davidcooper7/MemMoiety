@@ -1,0 +1,33 @@
+{
+  "id": "indane",
+  "name": "Indane (2,3-dihydro-1H-indene)",
+  "synonyms": [
+    "indan",
+    "2,3-dihydro-1H-indene"
+  ],
+  "class": "carbocycle",
+  "smiles": "c1ccc2c(c1)CCC2",
+  "canonical_smiles": "c1ccc2c(c1)CCC2",
+  "smarts": "c1ccc2c(c1)[CX4][CX4][CX4]2",
+  "pronunciation": "IN-dayn",
+  "what_it_is": "A benzene ring fused to a saturated five-membered carbocycle (benzocyclopentane).",
+  "disambiguation": "vs tetralin: indane's aliphatic ring is five-membered, tetralin's is six-membered (one more CH2). vs indene: indene has a double bond in the five-ring (partly unsaturated), indane is fully saturated there. vs indoline/indole: those replace a ring CH2/CH with N; indane is all-carbon.",
+  "med_chem_notes": "Rigid lipophilic scaffold presenting defined benzylic exit vectors at the 1- and 2-positions; those benzylic CH2 sites are CYP oxidation soft spots. Appears in rasagiline and various sympathomimetic/aminoindane scaffolds. Adds combined flat-aromatic plus sp3 character.",
+  "example": {
+    "name": "Rasagiline",
+    "smiles": "C#CCN[C@@H]1CCC2=CC=CC=C12",
+    "canonical_smiles": "C#CCN[C@@H]1CCc2ccccc21"
+  },
+  "example_drugs": [
+    "Rasagiline",
+    "Indinavir"
+  ],
+  "related_groups": [
+    "tetralin",
+    "indoline",
+    "indole",
+    "oxindole"
+  ],
+  "mnemonic": "ind-ANE = saturated 5-ring (all single bonds), unlike ind-ENE which keeps the alkene.",
+  "needs_review": true
+}

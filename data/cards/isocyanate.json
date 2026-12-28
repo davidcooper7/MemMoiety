@@ -1,0 +1,25 @@
+{
+  "id": "isocyanate",
+  "name": "Isocyanate",
+  "synonyms": [
+    "isocyanato"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*N=C=O",
+  "canonical_smiles": "*N=C=O",
+  "smarts": "[NX2]=[CX2]=[OX1]",
+  "pronunciation": "eye-so-SY-uh-nate",
+  "what_it_is": "An R-N=C=O group: a cumulated N=C=O double-bond system (heterocumulene).",
+  "disambiguation": "vs isothiocyanate (R-N=C=S): S replaces O, making it softer and less reactive. vs cyanate (R-O-C#N, O-bound) and nitrile/cyanide (R-C#N, C-bound): different connectivity. vs isocyanide/isonitrile (R-N#C). Isocyanate is the N=C=O cumulene, highly electrophilic at the central carbon.",
+  "med_chem_notes": "Strongly electrophilic: reacts fast with amines to form ureas and with alcohols to form carbamates, so it is a urea/carbamate-forming REAGENT rather than a drug feature - no marketed drug carries an intact N=C=O, which is why this card ships without an example structure. Respiratory sensitizer and hydrolytically labile (reactive/tox flag).",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "isothiocyanate",
+    "urea",
+    "carbamate",
+    "nitrile"
+  ],
+  "mnemonic": "ISO-cyanate ends in O: N=C=O. Swap the O for S and you get ISO-thio-cyanate.",
+  "needs_review": true
+}

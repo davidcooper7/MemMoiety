@@ -1,0 +1,35 @@
+{
+  "id": "adamantane",
+  "name": "Adamantane",
+  "synonyms": [
+    "adamantyl",
+    "1-adamantyl",
+    "2-adamantyl",
+    "tricyclo[3.3.1.1]decane"
+  ],
+  "class": "carbocycle",
+  "smiles": "C1C2CC3CC1CC(C2)C3",
+  "canonical_smiles": "C1C2CC3CC1CC(C2)C3",
+  "smarts": "[CX4]1[CX4]2[CX4][CX4]3[CX4][CX4]1[CX4][CX4]([CX4]2)[CX4]3",
+  "pronunciation": "uh-DAM-an-tayn",
+  "what_it_is": "A rigid diamond-lattice C10 tricyclic cage (three fused chair cyclohexanes).",
+  "disambiguation": "vs tert-butyl: adamantyl is much larger, roughly spherical, and far more rigid, and it offers two distinct attachment positions (bridgehead 1- vs the 2-position). vs bicyclo[1.1.1]pentane (BCP) and cubane: those are small strained cages used as benzene/alkyne bioisosteres, whereas adamantane is a large, essentially unstrained lipophilic cage.",
+  "med_chem_notes": "Very lipophilic, metabolically robust cage that boosts membrane permeability and half-life (but can hurt solubility). Found in amantadine, rimantadine, memantine, and the DPP-4 inhibitors saxagliptin and vildagliptin (adamantyl). Bridgehead/ring C-H can undergo CYP oxidation to hydroxy-adamantyl metabolites.",
+  "example": {
+    "name": "Memantine",
+    "smiles": "CC12CC3CC(C1)(CC(C3)(C2)N)C",
+    "canonical_smiles": "CC12CC3CC(C)(C1)CC(N)(C3)C2"
+  },
+  "example_drugs": [
+    "Amantadine",
+    "Memantine",
+    "Saxagliptin"
+  ],
+  "related_groups": [
+    "bicyclopentane",
+    "cubane",
+    "cyclobutane"
+  ],
+  "mnemonic": "'Adamant' = diamond-hard: adamantane is a 10-carbon chunk of the diamond lattice.",
+  "needs_review": true
+}

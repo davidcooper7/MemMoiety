@@ -1,0 +1,37 @@
+{
+  "id": "uracil",
+  "name": "Uracil",
+  "synonyms": [
+    "Pyrimidine-2,4(1H,3H)-dione",
+    "2,4-dioxopyrimidine",
+    "2,4(1H,3H)-pyrimidinedione"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "O=c1cc[nH]c(=O)[nH]1",
+  "canonical_smiles": "O=c1cc[nH]c(=O)[nH]1",
+  "smarts": "[OX1]=[c;R1]1[c;R1][c;R1][n;R1][c;R1](=[OX1])[n;R1]1",
+  "pronunciation": "YOOR-uh-sil",
+  "what_it_is": "A pyrimidine bearing two ring carbonyls at C2 and C4 (a cyclic 2,4-dioxopyrimidine); the RNA nucleobase.",
+  "disambiguation": "vs thymine = 5-methyluracil (extra C5-CH3). vs cytosine = 4-amino-2-oxo, i.e. only ONE ring carbonyl plus an exocyclic NH2. vs pyrimidinone = only one ring C=O (uracil has two, at C2 and C4). vs barbiturate (pyrimidine-2,4,6-trione) = a THIRD carbonyl at C6 and no ring C5=C6 double bond; uracil keeps the C5=C6. vs hydantoin = 5-membered, not a 6-membered pyrimidine.",
+  "med_chem_notes": "N3-H is weakly acidic (free uracil pKa ~9.4-9.5); presents one H-bond donor (N3-H) and two acceptors (both C=O) as a flat Watson-Crick recognition face. Very polar, low logP. Antimetabolite scaffold (5-fluorouracil is 5-F-uracil).",
+  "example": {
+    "name": "Fluorouracil",
+    "smiles": "C1=C(C(=O)NC(=O)N1)F",
+    "canonical_smiles": "O=c1[nH]cc(F)c(=O)[nH]1"
+  },
+  "example_drugs": [
+    "Fluorouracil",
+    "Zidovudine",
+    "Tegafur"
+  ],
+  "related_groups": [
+    "pyrimidinone",
+    "pyrimidine",
+    "barbiturate",
+    "hydantoin",
+    "xanthine",
+    "dihydropyrimidinone"
+  ],
+  "mnemonic": "U replaces T in RNA; the 'U' has two notches = two C=O (at C2 and C4). Add a C6 oxo and you get a barbiturate.",
+  "needs_review": true
+}

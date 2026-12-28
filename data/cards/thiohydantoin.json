@@ -1,0 +1,35 @@
+{
+  "id": "thiohydantoin",
+  "name": "2-Thiohydantoin (2-thioxoimidazolidin-4-one)",
+  "synonyms": [
+    "2-thioxo-4-imidazolidinone",
+    "2-thioxoimidazolidin-4-one",
+    "2-thioxohydantoin"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CNC(=S)N1",
+  "canonical_smiles": "O=C1CNC(=S)N1",
+  "smarts": "[OX1]=[CX3]1[CX4][NX3][CX3](=[SX1])[NX3]1",
+  "pronunciation": "thy-oh-hy-DAN-toyn",
+  "what_it_is": "A hydantoin whose C2 carbonyl is replaced by a thiocarbonyl (C=S): a 5-membered ring with one thiourea-type C=S and one amide C=O, flanked by two ring NH.",
+  "disambiguation": "vs hydantoin = BOTH ring carbonyls are C=O (2,4-dione); thiohydantoin swaps the C2 oxygen for sulfur (C2=S). vs thiazolidinedione = sulfur is a RING atom, not a thiocarbonyl, and it is a 2,4-dione. vs rhodanine (2-thioxothiazolidin-4-one) = same thioxo/one pattern but with a ring S. Key: thiohydantoin = 5-ring, two N, C2=S + C4=O.",
+  "med_chem_notes": "The C=S raises lipophilicity and alters H-bonding vs hydantoin; N3-H is acidic. It is the core pharmacophore of the second-generation AR antagonists enzalutamide and apalutamide; C5 is readily di-substituted. Thiocarbonyl can be a metabolic soft spot / metal binder.",
+  "example": {
+    "name": "Enzalutamide",
+    "smiles": "CC1(C(=O)N(C(=S)N1C2=CC(=C(C=C2)C(=O)NC)F)C3=CC(=C(C=C3)C#N)C(F)(F)F)C",
+    "canonical_smiles": "CNC(=O)c1ccc(N2C(=S)N(c3ccc(C#N)c(C(F)(F)F)c3)C(=O)C2(C)C)cc1F"
+  },
+  "example_drugs": [
+    "Enzalutamide",
+    "Apalutamide"
+  ],
+  "related_groups": [
+    "hydantoin",
+    "thiazolidinedione",
+    "thiourea",
+    "oxazolidinone",
+    "diketopiperazine"
+  ],
+  "mnemonic": "Thio-hydantoin = hydantoin with the C2 oxygen swapped for Sulfur; the enza-/apalu-tamide ring.",
+  "needs_review": true
+}

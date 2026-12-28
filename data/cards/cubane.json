@@ -1,0 +1,22 @@
+{
+  "id": "cubane",
+  "name": "Cubane",
+  "synonyms": [
+    "pentacyclo[4.2.0.0²,⁵.0³,⁸.0⁴,⁷]octane"
+  ],
+  "class": "carbocycle",
+  "smiles": "C12C3C4C1C5C4C3C25",
+  "canonical_smiles": "C12C3C4C1C1C2C3C41",
+  "smarts": "[CX4]12[CX4]3[CX4]4[CX4]1[CX4]5[CX4]4[CX4]3[CX4]25",
+  "pronunciation": "KYOO-bayn",
+  "what_it_is": "A rigid cubic C8 cage hydrocarbon — eight CH vertices at the corners of a cube, every carbon sp3 and bonded to three others.",
+  "disambiguation": "A saturated (sp3) benzene bioisostere: a 1,4-disubstituted cubane mimics a para-disubstituted benzene (its 1,4 vertices sit ~2.7 Å apart, close to benzene's para distance), and newer chemistry extends cubane to ortho/meta isosteres too. Distinct from bicyclo[1.1.1]pentane (BCP), a smaller cage that mimics a shorter para-phenyl/alkyne spacer, and from adamantane, a larger lipophilic diamondoid that is not a benzene isostere. Strained but kinetically stable.",
+  "med_chem_notes": "Replacing a flat phenyl with a cubane raises Fsp3 ('escaping flatland'), often improving aqueous solubility and reducing CYP-mediated metabolism and pi-stacking off-target liabilities, while holding similar substituent geometry. Highly strained yet surprisingly robust under normal conditions; metal catalysts can trigger cage rearrangement. Still a frontier building block - no marketed drug contains a cubane, so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "bicyclopentane"
+  ],
+  "mnemonic": "cubane = a literal carbon cube (C8H8); use its 1,4 'corners' to stand in for a para-benzene.",
+  "needs_review": true
+}

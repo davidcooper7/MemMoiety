@@ -1,0 +1,26 @@
+{
+  "id": "hydroxylamine",
+  "name": "Hydroxylamine",
+  "synonyms": [
+    "N-hydroxyamine",
+    "hydroxyamino"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*NO",
+  "canonical_smiles": "*NO",
+  "smarts": "[NX3;!$(N[CX3]=[OX1,SX1,NX2])][OX2H1]",
+  "pronunciation": "hy-DROX-il-uh-meen",
+  "what_it_is": "An N-O single bond carrying an N-OH (R-NH-OH and N,O-substituted variants).",
+  "disambiguation": "vs oxime (R2C=N-OH): an oxime's nitrogen is part of a C=N, hydroxylamine has no C=N. vs hydroxamic acid (R-C(=O)-NH-OH): a hydroxamic acid adds a carbonyl, hydroxylamine has none. vs amine (N-C only, no N-O) and nitroso (R-N=O). Hydroxylamine is the saturated N-O single-bond unit.",
+  "med_chem_notes": "N nucleophile with an alpha-effect; weakly basic (parent conjugate-acid pKa ~6.0). This card ships without an example structure because a free, non-acylated N-OH is essentially never carried by a marketed drug: when nitrogen bears an OH in a drug it is almost always acylated, which makes it a hydroxamic acid (vorinostat, deferoxamine) or an N-hydroxyurea (hydroxycarbamide) - see the hydroxamic-acid card. Where free hydroxylamines matter is in metabolism: N-hydroxylation of arylamines and arylamides gives hydroxylamines that are bioactivated to electrophilic nitrenium ions (genotoxicity alert). Building block for oximes, hydroxamic acids and isoxazoles.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "oxime",
+    "hydroxamic-acid",
+    "amidoxime",
+    "amine"
+  ],
+  "mnemonic": "HYDROXYL + AMINE = an OH on nitrogen (N-OH); no C=N (that is an oxime), no C=O (that is a hydroxamic acid).",
+  "needs_review": true
+}

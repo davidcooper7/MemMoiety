@@ -1,0 +1,34 @@
+{
+  "id": "benzoxaborole",
+  "name": "Benzoxaborole (2,1-benzoxaborole)",
+  "synonyms": [
+    "benzo[c][1,2]oxaborol-1(3H)-ol",
+    "1,3-dihydro-1-hydroxy-2,1-benzoxaborole",
+    "benzoxaborole"
+  ],
+  "class": "boron functional group",
+  "smiles": "OB1OCc2ccccc21",
+  "canonical_smiles": "OB1OCc2ccccc21",
+  "smarts": "[B]1[OX2][CX4]c2ccccc21",
+  "pronunciation": "ben-ZOX-uh-bor-ohl",
+  "what_it_is": "A benzofused 5-membered ring containing boron and oxygen - a cyclic hemiester of an arylboronic acid (B bears an -OH and is tied into the ring through an O-CH2); the aromatic boron 'warhead' scaffold.",
+  "disambiguation": "vs boronic acid = acyclic R-B(OH)2 with two free hydroxyls. vs boronate/boronic ester = B bonded to two O-alkyl (e.g. pinacol). Benzoxaborole locks one B-O bond into a strained 5-ring, which LOWERS the boron pKa (~7.2-7.4 vs ~8.8 for a typical arylboronic acid), so the tetrahedral boronate is appreciably populated at pH 7.4.",
+  "med_chem_notes": "Because pKa ~7.2-7.4, a meaningful fraction is the anionic tetrahedral boronate at physiological pH - the bioactive species (tavaborole traps the leucyl-tRNA synthetase editing site; crisaborole inhibits PDE4). Boron acts as a reversible Lewis-acid/covalent warhead binding diols and active-site Ser/Thr; good oral and topical drug-likeness.",
+  "example": {
+    "name": "Tavaborole",
+    "smiles": "B1(C2=C(CO1)C=C(C=C2)F)O",
+    "canonical_smiles": "OB1OCc2cc(F)ccc21"
+  },
+  "example_drugs": [
+    "Tavaborole",
+    "Crisaborole"
+  ],
+  "related_groups": [
+    "boronic-acid",
+    "phenol",
+    "sulfonic-acid",
+    "phosphonate"
+  ],
+  "mnemonic": "BENZ-OXA-BOR-ole = benzene + OXygen + BORon in a 5-ring; the strained ring drops boron's pKa to ~7, flipping it to the active boronate at body pH (crisa-/tava-borole).",
+  "needs_review": true
+}

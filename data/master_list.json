@@ -766,7 +766,7 @@
     {
       "id": "phenothiazine",
       "name": "Phenothiazine",
-      "class": "fused heteroaromatic",
+      "class": "fused heterocycle",
       "priority": 5
     },
     {
@@ -928,6 +928,246 @@
     {
       "id": "cyanoguanidine",
       "name": "Cyanoguanidine (N-cyanoguanidine)",
+      "class": "nitrogen functional group",
+      "priority": 5
+    },
+    {
+      "id": "cyclopropane",
+      "name": "Cyclopropane",
+      "class": "carbocycle",
+      "priority": 3
+    },
+    {
+      "id": "cyclobutane",
+      "name": "Cyclobutane",
+      "class": "carbocycle",
+      "priority": 4
+    },
+    {
+      "id": "adamantane",
+      "name": "Adamantane",
+      "class": "carbocycle",
+      "priority": 4
+    },
+    {
+      "id": "indane",
+      "name": "Indane (2,3-dihydro-1H-indene)",
+      "class": "carbocycle",
+      "priority": 4
+    },
+    {
+      "id": "tetralin",
+      "name": "Tetralin (1,2,3,4-tetrahydronaphthalene)",
+      "class": "carbocycle",
+      "priority": 4
+    },
+    {
+      "id": "alkyne",
+      "name": "Alkyne (terminal)",
+      "class": "hydrocarbon",
+      "priority": 4
+    },
+    {
+      "id": "isocyanate",
+      "name": "Isocyanate",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "isothiocyanate",
+      "name": "Isothiocyanate",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "hydrazine",
+      "name": "Hydrazine",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "hydroxylamine",
+      "name": "Hydroxylamine",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "sulfonate-ester",
+      "name": "Sulfonate ester",
+      "class": "sulfur functional group",
+      "priority": 4
+    },
+    {
+      "id": "sulfonic-acid",
+      "name": "Sulfonic acid",
+      "class": "sulfur functional group",
+      "priority": 4
+    },
+    {
+      "id": "sulfonimidamide",
+      "name": "Sulfonimidamide",
+      "class": "sulfur functional group",
+      "priority": 4
+    },
+    {
+      "id": "phosphine-oxide",
+      "name": "Phosphine oxide",
+      "class": "phosphorus functional group",
+      "priority": 4
+    },
+    {
+      "id": "thiosemicarbazone",
+      "name": "Thiosemicarbazone",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "anhydride",
+      "name": "Acid anhydride",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "carbonate-ester",
+      "name": "Carbonate ester",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "oxazoline",
+      "name": "Oxazoline (4,5-dihydro-1,3-oxazole)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thiazoline",
+      "name": "Thiazoline (4,5-dihydro-1,3-thiazole)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "acridine",
+      "name": "Acridine",
+      "class": "fused heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "uracil",
+      "name": "Uracil (pyrimidine-2,4-dione)",
+      "class": "6-membered heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "pyridazinone",
+      "name": "Pyridazin-3(2H)-one",
+      "class": "6-membered heteroaromatic",
+      "priority": 3
+    },
+    {
+      "id": "pyrazolone",
+      "name": "Pyrazol-5-one (pyrazolone)",
+      "class": "carbonyl derivative",
+      "priority": 3
+    },
+    {
+      "id": "chromanone",
+      "name": "Chroman-4-one (4-chromanone)",
+      "class": "fused heterocycle",
+      "priority": 3
+    },
+    {
+      "id": "pyrimidinone",
+      "name": "4(3H)-Pyrimidinone",
+      "class": "6-membered heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "isoxazoline",
+      "name": "2-Isoxazoline (4,5-dihydroisoxazole)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thiohydantoin",
+      "name": "2-Thiohydantoin (2-thioxoimidazolidin-4-one)",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "benzoxaborole",
+      "name": "Benzoxaborole (2,1-benzoxaborole)",
+      "class": "boron functional group",
+      "priority": 4
+    },
+    {
+      "id": "diazepane",
+      "name": "1,4-Diazepane (homopiperazine)",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thietane",
+      "name": "Thietane",
+      "class": "saturated heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "thiadiazole-1-2-5",
+      "name": "1,2,5-Thiadiazole",
+      "class": "5-membered heteroaromatic",
+      "priority": 4
+    },
+    {
+      "id": "trifluoromethylthio",
+      "name": "Trifluoromethylthio (SCF3)",
+      "class": "fluorine motif",
+      "priority": 4
+    },
+    {
+      "id": "difluoromethoxy",
+      "name": "Difluoromethoxy (OCHF2)",
+      "class": "fluorine motif",
+      "priority": 4
+    },
+    {
+      "id": "oxadiazolone-1-2-4",
+      "name": "1,2,4-Oxadiazol-5(4H)-one",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "dihydropyrimidinone",
+      "name": "3,4-Dihydropyrimidin-2(1H)-one (Biginelli DHPM)",
+      "class": "carbonyl derivative",
+      "priority": 4
+    },
+    {
+      "id": "azaspiroheptane",
+      "name": "2-Azaspiro[3.3]heptane",
+      "class": "saturated N-heterocycle",
+      "priority": 4
+    },
+    {
+      "id": "semicarbazone",
+      "name": "Semicarbazone",
+      "class": "nitrogen functional group",
+      "priority": 4
+    },
+    {
+      "id": "indolizine",
+      "name": "Indolizine",
+      "class": "fused heteroaromatic",
+      "priority": 5
+    },
+    {
+      "id": "cyanamide",
+      "name": "Cyanamide (N-cyano)",
+      "class": "nitrogen functional group",
+      "priority": 5
+    },
+    {
+      "id": "nitrosamine",
+      "name": "Nitrosamine (N-nitroso)",
       "class": "nitrogen functional group",
       "priority": 5
     }

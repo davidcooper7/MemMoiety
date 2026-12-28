@@ -1,0 +1,33 @@
+{
+  "id": "carbonate-ester",
+  "name": "Carbonate ester",
+  "synonyms": [
+    "organic carbonate",
+    "diester of carbonic acid"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*OC(=O)O*",
+  "canonical_smiles": "*OC(=O)O*",
+  "smarts": "[#6][OX2][CX3](=[OX1])[OX2][#6]",
+  "pronunciation": "KAR-buh-nate ESS-ter",
+  "what_it_is": "A diester of carbonic acid: a central carbonyl carbon flanked by two O-C ester oxygens, R-O-C(=O)-O-R'.",
+  "disambiguation": "vs an ester (only one ester oxygen; the carbonyl carbon also bears a C-C bond), vs a carbamate (one flanking O replaced by N: R-O-C(=O)-N) and vs a urea (both flanking atoms N). So a carbonate (O,O) sits between an ester (C,O), a carbamate (O,N) and a urea (N,N). Unlike an anhydride it has a single carbonyl.",
+  "med_chem_notes": "Esterase-cleavable linker frequently used as a prodrug promoiety (masking alcohols/phenols) and in self-immolative linkers. More hydrolytically labile than an ether or amide but tunable; cyclic carbonates are reactive. Low intrinsic tox, but the released leaving group governs safety.",
+  "example": {
+    "name": "Tenofovir disoproxil",
+    "smiles": "C[C@H](CN1C=NC2=C(N=CN=C21)N)OCP(=O)(OCOC(=O)OC(C)C)OCOC(=O)OC(C)C",
+    "canonical_smiles": "CC(C)OC(=O)OCOP(=O)(CO[C@H](C)Cn1cnc2c(N)ncnc21)OCOC(=O)OC(C)C"
+  },
+  "example_drugs": [
+    "Tenofovir disoproxil",
+    "Candesartan cilexetil"
+  ],
+  "related_groups": [
+    "carbamate",
+    "ester",
+    "anhydride",
+    "urea"
+  ],
+  "mnemonic": "Carbonate ester = carbonic acid double-esterified: O-CO-O - the prodrug linker sitting between ester and carbamate.",
+  "needs_review": true
+}

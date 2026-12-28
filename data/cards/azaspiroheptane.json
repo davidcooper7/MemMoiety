@@ -1,0 +1,26 @@
+{
+  "id": "azaspiroheptane",
+  "name": "2-Azaspiro[3.3]heptane",
+  "synonyms": [
+    "2-azaspiro[3.3]heptyl"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CC2(C1)CNC2",
+  "canonical_smiles": "C1CC2(C1)CNC2",
+  "smarts": "[CX4]1[CX4][CX4]2([CX4]1)[CX4][NX3][CX4]2",
+  "pronunciation": "AY-za-SPY-roh-HEP-tayn",
+  "what_it_is": "Two four-membered rings sharing a single spiro carbon - a cyclobutane joined spiro to an azetidine - with the ring nitrogen (as N-H) in the azetidine ring.",
+  "disambiguation": "A rigid 3D amine, not a flat ring: distinguish from a lone azetidine (a single four-ring) and from the six-membered amines it replaces (piperidine, piperazine, morpholine), to which it is a high-Fsp3 spirocyclic bioisostere with fixed exit vectors. The '2-aza' label and the absence of a second ring heteroatom separate it from other azaspiro[3.3]heptane isomers.",
+  "med_chem_notes": "Rigid, sp3-rich 'escape from flatland' scaffold used as a piperidine/piperazine/morpholine surrogate to improve solubility and intellectual-property novelty; the strained secondary amine is somewhat less basic than a simple piperidine, which affects permeability and salt selection. A recent building block that has not yet reached a marketed drug, so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "azetidine",
+    "cyclobutane",
+    "piperidine",
+    "piperazine",
+    "morpholine"
+  ],
+  "mnemonic": "Two 4-rings pinned at one spiro carbon; the '2-aza' sets the N right next to it.",
+  "needs_review": true
+}

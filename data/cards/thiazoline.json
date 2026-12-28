@@ -1,0 +1,26 @@
+{
+  "id": "thiazoline",
+  "name": "Thiazoline (4,5-dihydro-1,3-thiazole)",
+  "synonyms": [
+    "2-thiazoline",
+    "4,5-dihydrothiazole"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1=NCCS1",
+  "canonical_smiles": "C1=NCCS1",
+  "smarts": "[CX3]1=[NX2][CX4][CX4][SX2]1",
+  "pronunciation": "THY-az-oh-leen",
+  "what_it_is": "A five-membered ring with sulfur and nitrogen in a 1,3 arrangement and a single C=N double bond at C2; the 4,5-positions are saturated.",
+  "disambiguation": "vs thiazole (aromatic, two ring double bonds), vs oxazoline (oxygen instead of the ring sulfur), vs thiazolidine (fully saturated, no C=N) and vs thiazolidinedione (two ring carbonyls). Like oxazoline but with a soft sulfur donor; biosynthetically derived from cysteine (where oxazoline comes from serine/threonine).",
+  "med_chem_notes": "Cysteine-derived motif common in natural products (siderophores, firefly luciferin) and an intermediate on the way to the aromatic thiazole in nonribosomal-peptide biosynthesis. Serves as a rigidified H-bond acceptor / metal-binding element. This card ships without an example structure: the marketed drugs usually associated with it keep a different oxidation state or ring - bleomycin carries aromatic bithiazole, and levamisole's C=N sits at a ring fusion rather than inside the thiazoline ring.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "thiazole",
+    "oxazoline",
+    "thiazolidinedione",
+    "imidazoline"
+  ],
+  "mnemonic": "Thiazoline = thiazole minus one double bond, the sulfur twin of oxazoline - cysteine's cyclized form.",
+  "needs_review": true
+}

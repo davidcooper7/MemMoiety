@@ -1,0 +1,26 @@
+{
+  "id": "trifluoromethyl-ketone",
+  "name": "Trifluoromethyl ketone",
+  "synonyms": [
+    "TFMK",
+    "α,α,α-trifluoromethyl ketone"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C(=O)C(F)(F)F",
+  "canonical_smiles": "*C(=O)C(F)(F)F",
+  "smarts": "[#6][CX3](=[OX1])[CX4]([F])([F])[F]",
+  "pronunciation": "try-FLOR-oh-METH-il KEE-tone",
+  "what_it_is": "A ketone bearing a CF3 group directly on the carbonyl carbon (R–CO–CF3).",
+  "disambiguation": "The strongly electron-withdrawing CF3 makes the carbonyl far more electrophilic than an ordinary ketone — so much so that in water it sits largely as the stable gem-diol (hydrate). Distinct from trifluoroacetamide (CF3–CO–N) and from a bare trifluoromethyl group on sp3 carbon (no carbonyl). The signature is a hydrate-prone, reversibly covalent carbonyl.",
+  "med_chem_notes": "Reversible covalent warhead/transition-state mimic: forms a tetrahedral hemiketal with catalytic serine or hemithioketal with cysteine, classically inhibiting serine hydrolases (esterases, FAAH). Exists substantially as the hydrate in aqueous media, which must be considered in SAR and assays. Despite long use as a probe it has not produced an approved drug, so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "ketone",
+    "trifluoromethyl",
+    "nitrile",
+    "boronic-acid"
+  ],
+  "mnemonic": "CF3 next to C=O = a 'hungry' carbonyl — so electrophilic it grabs water and sits as the gem-diol hydrate.",
+  "needs_review": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "sulfonate-ester",
+  "name": "Sulfonate ester",
+  "synonyms": [
+    "sulfonic acid ester",
+    "organosulfonate",
+    "mesylate",
+    "tosylate",
+    "triflate"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)O*",
+  "canonical_smiles": "*OS(*)(=O)=O",
+  "smarts": "[#6][SX4](=[OX1])(=[OX1])[OX2][#6]",
+  "pronunciation": "SUL-fuh-nate ESS-ter",
+  "what_it_is": "An ester of a sulfonic acid: a tetrahedral S(VI) with two S=O bonds, one S-C bond to the acid side and an S-O-C bond to the alcohol-derived side.",
+  "disambiguation": "Distinguish from a sulfonic acid (free S-OH, not esterified) and a sulfonamide (S-N instead of the ester S-O). The closest confusable is a sulfate ester (C-O-SO2-O-C): there the sulfur is flanked by two O-C oxygens and has NO S-C bond, whereas a sulfonate ester has exactly one S-C bond and one S-O-C oxygen. vs sulfonyl fluoride (S-F leaving group).",
+  "med_chem_notes": "Alkyl sulfonates (methanesulfonate/mesylate, tosylate, triflate) are excellent leaving groups, so alkyl sulfonate esters act as alkylating agents - methyl and ethyl methanesulfonate are classic mutagens and a recognized genotoxic-impurity (structural alert) concern. Aryl/vinyl sulfonate esters are far less reactive. Rarely a stable pharmacophore in the final drug.",
+  "example": {
+    "name": "Busulfan",
+    "smiles": "CS(=O)(=O)OCCCCOS(=O)(=O)C",
+    "canonical_smiles": "CS(=O)(=O)OCCCCOS(C)(=O)=O"
+  },
+  "example_drugs": [
+    "Busulfan",
+    "Treosulfan"
+  ],
+  "related_groups": [
+    "sulfonic-acid",
+    "sulfonamide",
+    "sulfamate",
+    "sulfonyl-fluoride"
+  ],
+  "mnemonic": "Sulfonate ester = sulfonic acid capped with an alcohol: one S-C, one S-O-C - the OMs / OTs / OTf leaving groups.",
+  "needs_review": true
+}

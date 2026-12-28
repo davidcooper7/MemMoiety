@@ -1,0 +1,32 @@
+{
+  "id": "phosphine-oxide",
+  "name": "Phosphine oxide",
+  "synonyms": [
+    "tertiary phosphine oxide",
+    "dimethylphosphine oxide (DMPO)"
+  ],
+  "class": "phosphorus functional group",
+  "smiles": "*P(=O)(*)*",
+  "canonical_smiles": "*P(*)(*)=O",
+  "smarts": "[#6][PX4](=[OX1])([#6])[#6]",
+  "pronunciation": "FOS-feen OX-ide",
+  "what_it_is": "A pentavalent phosphorus(V) centre with one P=O bond and three P-C bonds (R3P=O).",
+  "disambiguation": "Defined by three P-C bonds and no P-O or P-N: contrast with a phosphonate (one P-C, two P-O), a phosphate ester (no P-C, three P-O) and a phosphoramidate (P-N). The P=O is a strong, NEUTRAL H-bond acceptor - unlike phosphonic/phosphoric acids it has no acidic OH, so it is non-ionizable and not a phosphatase substrate.",
+  "med_chem_notes": "Neutral, highly polar, strong H-bond acceptor used to raise solubility/potency without adding formal charge; metabolically robust (no hydrolysable ester bond). The dimethylphosphine oxide (DMPO) group is an established example used as a polar handle in kinase inhibitors. Generally low intrinsic tox liability.",
+  "example": {
+    "name": "Brigatinib",
+    "smiles": "CN1CCN(CC1)C2CCN(CC2)C3=CC(=C(C=C3)NC4=NC=C(C(=N4)NC5=CC=CC=C5P(=O)(C)C)Cl)OC",
+    "canonical_smiles": "COc1cc(N2CCC(N3CCN(C)CC3)CC2)ccc1Nc1ncc(Cl)c(Nc2ccccc2P(C)(C)=O)n1"
+  },
+  "example_drugs": [
+    "Brigatinib"
+  ],
+  "related_groups": [
+    "phosphonate",
+    "phosphate",
+    "phosphoramidate",
+    "sulfone"
+  ],
+  "mnemonic": "Phosphine oxide = P=O carrying three carbons - a neutral, un-ionizable super-acceptor (think DMPO).",
+  "needs_review": true
+}

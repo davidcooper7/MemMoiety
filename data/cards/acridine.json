@@ -1,0 +1,33 @@
+{
+  "id": "acridine",
+  "name": "Acridine",
+  "synonyms": [
+    "dibenzo[b,e]pyridine",
+    "10-azaanthracene"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccc2nc3ccccc3cc2c1",
+  "canonical_smiles": "c1ccc2nc3ccccc3cc2c1",
+  "smarts": "c1ccc2nc3ccccc3cc2c1",
+  "pronunciation": "AK-ri-deen",
+  "what_it_is": "A linear tricyclic aromatic: two benzene rings fused onto a central pyridine (nitrogen at the 10-position) - the aza analog of anthracene.",
+  "disambiguation": "vs anthracene (all-carbon, no ring nitrogen) - acridine carries a basic pyridine-type N in the central ring. vs phenanthridine (angular dibenzopyridine) and phenazine (two ring nitrogens). Linear and planar; the central-ring N is weakly basic (pKaH ~5.6, close to pyridine).",
+  "med_chem_notes": "Flat polycyclic aromatic, so a classic DNA intercalator (aminoacridine dyes, antimalarials, topoisomerase-targeting anticancer agents). Planarity plus intercalation bring frameshift-mutagenicity and phototoxicity flags; often treated as a structural-alert scaffold.",
+  "example": {
+    "name": "Amsacrine",
+    "smiles": "COC1=C(C=CC(=C1)NS(=O)(=O)C)NC2=C3C=CC=CC3=NC4=CC=CC=C42",
+    "canonical_smiles": "COc1cc(NS(C)(=O)=O)ccc1Nc1c2ccccc2nc2ccccc12"
+  },
+  "example_drugs": [
+    "Amsacrine",
+    "Quinacrine"
+  ],
+  "related_groups": [
+    "quinoline",
+    "isoquinoline",
+    "phenothiazine",
+    "carbazole"
+  ],
+  "mnemonic": "Acridine = anthracene with a pyridine N in the middle ring - a flat, DNA-intercalating dye.",
+  "needs_review": true
+}

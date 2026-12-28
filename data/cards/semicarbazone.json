@@ -1,0 +1,30 @@
+{
+  "id": "semicarbazone",
+  "name": "Semicarbazone",
+  "synonyms": [],
+  "class": "nitrogen functional group",
+  "smiles": "*C(*)=NNC(=O)N",
+  "canonical_smiles": "*C(*)=NNC(N)=O",
+  "smarts": "[CX3]=[NX2][NX3][CX3](=[OX1])[NX3]",
+  "pronunciation": "SEM-ee-KAR-ba-zone",
+  "what_it_is": "The condensation product of an aldehyde or ketone with semicarbazide: R2C=N-NH-C(=O)-NH2, an imine terminating in a urea-like carbamoyl group.",
+  "disambiguation": "A hydrazone whose terminal nitrogen carries a -C(=O)NH2 (contributed by semicarbazide); plain hydrazones (R2C=N-NHR) lack that carbamoyl cap. Replacing the C=O with C=S gives a thiosemicarbazone. Unlike an oxime (=N-OH), the atom beyond the C=N here is nitrogen, not oxygen.",
+  "med_chem_notes": "More hydrolytically stable than a simple imine; the N-N-C(=O)-N array H-bonds and can chelate metals; anticonvulsant semicarbazones are known. As a hydrazine-derived C=N motif it warrants a genotoxicity / structural-alert check.",
+  "example": {
+    "name": "Nitrofural",
+    "smiles": "C1=C(OC(=C1)[N+](=O)[O-])/C=N/NC(=O)N",
+    "canonical_smiles": "NC(=O)N/N=C/c1ccc([N+](=O)[O-])o1"
+  },
+  "example_drugs": [
+    "Nitrofural"
+  ],
+  "related_groups": [
+    "thiosemicarbazone",
+    "hydrazone",
+    "oxime-ether",
+    "urea",
+    "hydrazine"
+  ],
+  "mnemonic": "Semicarbazide + a carbonyl = semicarbazone; swap the O for S and it is a THIOsemicarbazone.",
+  "needs_review": true
+}

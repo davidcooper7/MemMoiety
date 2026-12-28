@@ -1,0 +1,25 @@
+{
+  "id": "sulfonimidamide",
+  "name": "Sulfonimidamide",
+  "synonyms": [
+    "imino-sulfonamide"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=N*)N(*)*",
+  "canonical_smiles": "*N=S(*)(=O)N(*)*",
+  "smarts": "[#6][SX4](=[OX1])(=[NX2])[NX3]",
+  "pronunciation": "sul-fon-im-ID-a-mide",
+  "what_it_is": "A sulfonamide in which one of the two S=O bonds is replaced by an S=N (imine) bond, giving a tetrahedral S(VI) bearing S=O, S=N, an S-C and an S-N(amide) - a stereogenic sulfur.",
+  "disambiguation": "vs a sulfonamide (two S=O, achiral sulfur): swapping one S=O for S=NR creates a chiral sulfur and a third substitutable vector (the imino N). vs a sulfoximine, which has S=O + S=N but two S-C bonds and no amide S-N; vs a sulfondiimide (two S=N). Mnemonic chain: sulfonamide -> one =O becomes =NR -> sulfonimidamide.",
+  "med_chem_notes": "Sulfonamide bioisostere giving an extra point of diversity and a tunable H-bond donor/acceptor profile; the imino-N substituent modulates pKa and lipophilicity. Introduces a sulfur stereocentre whose configuration must be controlled. An emerging motif with no marketed drug yet, so this card ships without an example structure - contrast the related sulfoximine, which has reached the clinic.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "sulfonamide",
+    "sulfoximine",
+    "sulfinamide",
+    "acyl-sulfonamide"
+  ],
+  "mnemonic": "Sulfonimidamide = sulfonamide with one =O swapped for =N: same SO2N skeleton, now chiral at S with an extra handle.",
+  "needs_review": true
+}

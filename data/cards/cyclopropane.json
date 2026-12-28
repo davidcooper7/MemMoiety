@@ -1,0 +1,33 @@
+{
+  "id": "cyclopropane",
+  "name": "Cyclopropane",
+  "synonyms": [
+    "cyclopropyl"
+  ],
+  "class": "carbocycle",
+  "smiles": "C1CC1",
+  "canonical_smiles": "C1CC1",
+  "smarts": "[CX4;R1]1[CX4;R1][CX4;R1]1",
+  "pronunciation": "SY-kloh-PROH-payn",
+  "what_it_is": "A three-membered saturated all-carbon ring.",
+  "disambiguation": "vs cyclobutane: cyclopropane is the smaller 3-ring (internal angles ~60 deg, highest ring strain); cyclobutane is the 4-ring. vs epoxide and aziridine: those are the 3-ring analogs with one carbon replaced by O or N, whereas cyclopropane is all-carbon. Its bent C-C 'banana' bonds give partial pi character, so a cyclopropyl can conjugate with an adjacent pi system in a way an ordinary alkyl cannot.",
+  "med_chem_notes": "High ring strain (~27 kcal/mol) and conformational rigidity; used to lock geometry and add 3D/sp3 character. Lipophilicity roughly like isopropyl but far more rigid, and it can tune the pKa/reactivity of attached groups. Common in kinase inhibitors and in fluoroquinolone antibacterials (N-cyclopropyl). Generally metabolically robust, though the ring can be oxidatively opened in some scaffolds.",
+  "example": {
+    "name": "Ciprofloxacin",
+    "smiles": "C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O",
+    "canonical_smiles": "O=C(O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O"
+  },
+  "example_drugs": [
+    "Ciprofloxacin",
+    "Montelukast",
+    "Nevirapine"
+  ],
+  "related_groups": [
+    "cyclobutane",
+    "bicyclopentane",
+    "epoxide",
+    "aziridine"
+  ],
+  "mnemonic": "'Prop' = 3 carbons (as in propane); cycloPROPane is the 3-membered carbon ring.",
+  "needs_review": true
+}

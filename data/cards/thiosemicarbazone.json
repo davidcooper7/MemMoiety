@@ -1,0 +1,32 @@
+{
+  "id": "thiosemicarbazone",
+  "name": "Thiosemicarbazone",
+  "synonyms": [
+    "TSC",
+    "thiosemicarbazide hydrazone"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*C(*)=NNC(=S)N(*)*",
+  "canonical_smiles": "*C(*)=NNC(=S)N(*)*",
+  "smarts": "[CX3]=[NX2][NX3][CX3](=[SX1])[NX3]",
+  "pronunciation": "thy-oh-sem-ee-KAR-buh-zone",
+  "what_it_is": "The condensation product of a thiosemicarbazide (H2N-NH-C(=S)-NH2) with an aldehyde or ketone: a C=N hydrazone carrying a thiourea-like C=S, i.e. R2C=N-NH-C(=S)-NR2.",
+  "disambiguation": "vs a plain hydrazone (R2C=N-NR2, no thiocarbonyl) and vs a semicarbazone (the oxygen analog, C=O instead of C=S): the sulfur makes a soft donor and completes a tridentate N,N,S chelating pocket. vs a thiourea (no imine/hydrazone) and a thioamide (no N-N linkage).",
+  "med_chem_notes": "Strong tridentate (N,N,S) metal chelator (Fe/Cu); the archetypal ribonucleotide-reductase-inhibiting anticancer scaffold (e.g. the pyridine-2-carboxaldehyde thiosemicarbazone / triapine class). Redox-active metal complexes can generate ROS; promiscuous metal binding and PAINS-like behavior are liabilities to watch.",
+  "example": {
+    "name": "Thiacetazone",
+    "smiles": "CC(=O)NC1=CC=C(C=C1)/C=N/NC(=S)N",
+    "canonical_smiles": "CC(=O)Nc1ccc(/C=N/NC(N)=S)cc1"
+  },
+  "example_drugs": [
+    "Thiacetazone"
+  ],
+  "related_groups": [
+    "hydrazone",
+    "thiourea",
+    "thioamide",
+    "guanidine"
+  ],
+  "mnemonic": "Thiosemicarbazone = hydrazone tail + thiourea head = an N,N,S claw that grabs metals.",
+  "needs_review": true
+}

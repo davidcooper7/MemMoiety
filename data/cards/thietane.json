@@ -1,0 +1,28 @@
+{
+  "id": "thietane",
+  "name": "Thietane",
+  "synonyms": [
+    "thietan",
+    "trimethylene sulfide",
+    "thiacyclobutane"
+  ],
+  "class": "saturated heterocycle",
+  "smiles": "C1CSC1",
+  "canonical_smiles": "C1CSC1",
+  "smarts": "[CX4;R1]1[CX4;R1][SX2;R1][CX4;R1]1",
+  "pronunciation": "THY-uh-tayn",
+  "what_it_is": "A saturated four-membered ring containing one sulfur - the sulfur analog of oxetane/azetidine; a strained cyclic thioether.",
+  "disambiguation": "vs oxetane = 4-ring with O; vs azetidine = 4-ring with NH; thietane swaps that heteroatom for S. vs thiolane/tetrahydrothiophene = 5-membered S ring. vs thietane 1,1-dioxide = the sulfone (S oxidized, +2 O). Key: 4-membered ring, ONE ring sulfur, no carbonyl; the ring S oxidizes readily to sulfoxide/sulfone.",
+  "med_chem_notes": "Ring sulfur is a metabolic liability - oxidation to sulfoxide/sulfone (the stable, more polar thietane 1,1-dioxide is sometimes installed deliberately). A compact sp3 ring that tunes lipophilicity and can serve as a gem-disubstituted-carbon surrogate. Much rarer than oxetane and azetidine: no marketed drug contains a thietane, so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "oxetane",
+    "azetidine",
+    "thiophene",
+    "thioether",
+    "thiomorpholine"
+  ],
+  "mnemonic": "THI-etane = ox-ETANE with Sulfur instead of oxygen (THI- = sulfur, as in THIol); 4-ring that oxidizes up to a sulfone.",
+  "needs_review": true
+}

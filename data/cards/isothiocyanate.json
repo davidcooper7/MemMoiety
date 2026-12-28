@@ -1,0 +1,25 @@
+{
+  "id": "isothiocyanate",
+  "name": "Isothiocyanate",
+  "synonyms": [
+    "isothiocyanato",
+    "mustard oil"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*N=C=S",
+  "canonical_smiles": "*N=C=S",
+  "smarts": "[NX2]=[CX2]=[SX1]",
+  "pronunciation": "eye-so-thy-oh-SY-uh-nate",
+  "what_it_is": "An R-N=C=S group: the sulfur analog of an isocyanate.",
+  "disambiguation": "vs isocyanate (R-N=C=O): the sulfur version is a softer, less reactive electrophile that favors thiols and amines, giving thioureas/thiocarbamates. vs thiocyanate (R-S-C#N, S-bound): different connectivity (S-C#N vs N=C=S).",
+  "med_chem_notes": "Soft electrophile: forms thioureas with amines (a thiourea-forming reagent) and reversibly adducts cysteine thiols, so it can act as a covalent warhead (reactive/tox flag). This card ships without an example structure: the motif's best-known bioactive form is dietary rather than pharmaceutical - sulforaphane, the glucosinolate-derived Nrf2 activator from broccoli, is sold as a supplement, not as an approved drug. 'Mustard oil' pungency.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "isocyanate",
+    "thiourea",
+    "thioamide"
+  ],
+  "mnemonic": "'Thio' = sulfur: isoTHIOcyanate is an isocyanate with O swapped for S (N=C=S); think sulforaphane's sharp bite.",
+  "needs_review": true
+}

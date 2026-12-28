@@ -1,0 +1,28 @@
+{
+  "id": "isatin",
+  "name": "Isatin (indoline-2,3-dione)",
+  "synonyms": [
+    "indoline-2,3-dione",
+    "1H-indole-2,3-dione",
+    "2,3-dioxindole"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1Nc2ccccc2C1=O",
+  "canonical_smiles": "O=C1Nc2ccccc2C1=O",
+  "smarts": "[OX1]=[CX3]1[NX3]c2ccccc2[CX3]1=[OX1]",
+  "pronunciation": "EYE-suh-tin",
+  "what_it_is": "A benzene ring fused to a five-membered N-heterocycle bearing two adjacent carbonyls — a 2-oxo (amide/lactam) and a 3-oxo (aryl ketone) — with an N–H.",
+  "disambiguation": "Differs from oxindole (indolin-2-one), which has only the 2-oxo amide and a CH2 at C3; isatin adds the extra C3 ketone, making it an α-ketoamide. Unlike phthalimide/isoindolinone, where both carbonyls flank the nitrogen as amides, isatin's C3 carbonyl is a true (electrophilic) aryl ketone while only C2 is the amide.",
+  "med_chem_notes": "The C3 ketone is electrophilic and condenses readily with amines/active methylenes - the entry point to spirooxindoles; C3 can be reduced to oxindole. N-H is an H-bond donor and an alkylation handle. This card ships without an example structure: no marketed drug keeps the intact 2,3-dione. The isatin-derived drugs are all condensation products in which C3 is no longer a ketone - sunitinib and nintedanib are C3-alkylidene oxindoles, and methisazone is the C3 thiosemicarbazone. Privileged starting material in kinase and antiproliferative chemistry.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "oxindole",
+    "isoindolinone",
+    "phthalimide",
+    "indoline",
+    "lactam"
+  ],
+  "mnemonic": "isatin = oxindole that sprouted a second oxygen at C3 — two neighboring C=O, one amide plus one reactive ketone.",
+  "needs_review": true
+}

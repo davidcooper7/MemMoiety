@@ -1,0 +1,35 @@
+{
+  "id": "diazepane",
+  "name": "1,4-Diazepane (homopiperazine)",
+  "synonyms": [
+    "homopiperazine",
+    "hexahydro-1,4-diazepine",
+    "1,4-diazacycloheptane"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1CNCCNC1",
+  "canonical_smiles": "C1CNCCNC1",
+  "smarts": "[NX3]1[CX4][CX4][NX3][CX4][CX4][CX4]1",
+  "pronunciation": "dy-AY-zuh-payn",
+  "what_it_is": "A saturated seven-membered ring with two ring nitrogens in a 1,4 relationship; the ring-expanded (one extra CH2) homolog of piperazine.",
+  "disambiguation": "vs piperazine = 6-membered, 1,4-diN, and symmetric. vs azepane = 7-membered but only ONE nitrogen. vs 1,4-diazepan-one = adds a ring carbonyl. Key: 7-ring, two N in a 1,4 arrangement with asymmetric -CH2CH2- and -CH2CH2CH2- bridges, so (unlike piperazine) the two nitrogens are NOT symmetry-equivalent.",
+  "med_chem_notes": "Two basic sp3 amines (secondary-amine-like conjugate-acid pKa, roughly high single digits); greater flexibility and a longer N...N distance than piperazine, used to retune vector geometry and basicity while keeping two H-bond donors. Each N is independently functionalizable; basic centers aid aqueous solubility.",
+  "example": {
+    "name": "Fasudil",
+    "smiles": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3",
+    "canonical_smiles": "O=S(=O)(c1cccc2cnccc12)N1CCCNCC1"
+  },
+  "example_drugs": [
+    "Fasudil",
+    "Emedastine"
+  ],
+  "related_groups": [
+    "piperazine",
+    "azepane",
+    "morpholine",
+    "thiomorpholine",
+    "diketopiperazine"
+  ],
+  "mnemonic": "1,4-diazepANE = piperazine that ate one extra CH2 (homo-piperazine): 7-ring, 2 N's, now lopsided/asymmetric.",
+  "needs_review": true
+}

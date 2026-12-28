@@ -1,0 +1,33 @@
+{
+  "id": "difluoromethoxy",
+  "name": "Difluoromethoxy (OCHF2)",
+  "synonyms": [
+    "OCHF2",
+    "difluoromethyl ether"
+  ],
+  "class": "fluorine motif",
+  "smiles": "*OC(F)F",
+  "canonical_smiles": "*OC(F)F",
+  "smarts": "[#6][OX2][CX4;H1]([F])[F]",
+  "pronunciation": "dy-FLOR-oh-meth-OX-ee",
+  "what_it_is": "An oxygen-linked difluoromethyl group, R-O-CHF2, keeping one C-H on the fluorinated carbon.",
+  "disambiguation": "Differs from trifluoromethoxy (OCF3) by one fluorine: OCHF2 keeps a C-H, so it is less lipophilic and less electron-withdrawing than OCF3, and that C-H (flanked by two F) is a weak H-bond donor. It is more lipophilic and more metabolically robust than methoxy (OCH3), which it often replaces to block O-dealkylation.",
+  "med_chem_notes": "Lipophilicity sits between OCH3 and OCF3; the CHF2 acts as a weak H-bond donor; resists oxidative O-dealkylation better than OCH3. Found in roflumilast and pantoprazole.",
+  "example": {
+    "name": "Roflumilast",
+    "smiles": "C1CC1COC2=C(C=CC(=C2)C(=O)NC3=C(C=NC=C3Cl)Cl)OC(F)F",
+    "canonical_smiles": "O=C(Nc1c(Cl)cncc1Cl)c1ccc(OC(F)F)c(OCC2CC2)c1"
+  },
+  "example_drugs": [
+    "Roflumilast",
+    "Pantoprazole"
+  ],
+  "related_groups": [
+    "trifluoromethoxy",
+    "trifluoromethylthio",
+    "difluoromethyl",
+    "ether"
+  ],
+  "mnemonic": "OCHF2 still has one H: the half-way house between OCH3 and OCF3.",
+  "needs_review": true
+}

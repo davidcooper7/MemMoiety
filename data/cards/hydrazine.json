@@ -1,0 +1,33 @@
+{
+  "id": "hydrazine",
+  "name": "Hydrazine",
+  "synonyms": [
+    "diazane",
+    "hydrazino"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*NN*",
+  "canonical_smiles": "*NN*",
+  "smarts": "[NX3;!$(N[CX3]=[OX1,SX1,NX2]);!$(N=*);!$(N#*)][NX3;!$(N[CX3]=[OX1,SX1,NX2]);!$(N=*);!$(N#*)]",
+  "pronunciation": "HY-druh-zeen",
+  "what_it_is": "An N-N single bond bearing nitrogens (R-NH-NH2 and substituted variants).",
+  "disambiguation": "vs hydrazone (N-N=C): a hydrazone's terminal nitrogen is part of a C=N, hydrazine has no C=N. vs hydrazide (R-C(=O)-NH-NH2): a hydrazide is an acyl hydrazine (has a carbonyl), hydrazine does not. vs azo (R-N=N-R): azo has an N=N double bond, hydrazine an N-N single bond. vs amine: hydrazine has two bonded N's, an amine one.",
+  "med_chem_notes": "Nucleophilic (alpha-effect) and basic (parent conjugate-acid pKa ~8.1); readily condenses to hydrazones and hydrazides. Structural alert: free and aryl hydrazines carry genotoxicity/hepatotoxicity concerns and oxidative metabolic liabilities, so they are usually masked (e.g., as hydrazides). Seen in isoniazid, hydralazine, and phenelzine.",
+  "example": {
+    "name": "Phenelzine",
+    "smiles": "C1=CC=C(C=C1)CCNN",
+    "canonical_smiles": "NNCCc1ccccc1"
+  },
+  "example_drugs": [
+    "Phenelzine",
+    "Hydralazine"
+  ],
+  "related_groups": [
+    "hydrazone",
+    "hydrazide",
+    "amine",
+    "biguanide"
+  ],
+  "mnemonic": "Two nitrogens chained together (N-N) - a 'double' amine; '-ine' (not -one/-ide) marks the plain N-N with no C=N and no carbonyl.",
+  "needs_review": true
+}

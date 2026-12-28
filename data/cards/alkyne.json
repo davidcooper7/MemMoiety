@@ -1,0 +1,34 @@
+{
+  "id": "alkyne",
+  "name": "Alkyne (terminal)",
+  "synonyms": [
+    "acetylene",
+    "ethynyl",
+    "terminal acetylene"
+  ],
+  "class": "hydrocarbon",
+  "smiles": "*C#C",
+  "canonical_smiles": "*C#C",
+  "smarts": "[CX2;H1]#[CX2]",
+  "pronunciation": "AL-kine",
+  "what_it_is": "A carbon-carbon triple bond; a terminal alkyne carries an acidic triple-bond C-H.",
+  "disambiguation": "vs alkene: alkyne is a linear sp C#C, an alkene a bent sp2 C=C with non-acidic vinyl H. vs nitrile: nitrile is C#N, not C#C. A terminal alkyne (#C-H) differs from an internal alkyne (no acidic H) and is the click-chemistry (CuAAC) partner that gives 1,2,3-triazoles.",
+  "med_chem_notes": "Terminal #C-H is weakly acidic (pKa ~25); a linear, small, rigid spacer and a click handle for triazole formation/bioconjugation. Metabolic liability: CYP can oxidize terminal alkynes to reactive ketene/oxirene species, giving mechanism-based (suicide) inhibition - classic for 17alpha-ethynyl steroids such as ethinylestradiol.",
+  "example": {
+    "name": "Erlotinib",
+    "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
+    "canonical_smiles": "C#Cc1cccc(Nc2ncnc3cc(OCCOC)c(OCCOC)cc23)c1"
+  },
+  "example_drugs": [
+    "Erlotinib",
+    "Ethinylestradiol",
+    "Selegiline"
+  ],
+  "related_groups": [
+    "triazole-1-2-3",
+    "azide",
+    "nitrile"
+  ],
+  "mnemonic": "'-yne' = triple bond (one bond more than the '-ene' double bond).",
+  "needs_review": true
+}

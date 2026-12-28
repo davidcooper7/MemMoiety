@@ -1,0 +1,32 @@
+{
+  "id": "sulfonic-acid",
+  "name": "Sulfonic acid",
+  "synonyms": [
+    "sulfo group"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)O",
+  "canonical_smiles": "*S(=O)(=O)O",
+  "smarts": "[#6][SX4](=[OX1])(=[OX1])[OX2H1,OX1-]",
+  "pronunciation": "sul-FON-ik AS-id",
+  "what_it_is": "A strongly acidic S(VI) group, R-SO2-OH, with two S=O bonds and an acidic S-OH.",
+  "disambiguation": "Much stronger acid than a carboxylic acid (sulfonic pKa ~ -1 to 1 vs carboxylic ~4-5), so it is essentially fully ionized and anionic at pH 7.4. vs a sulfonate ester, the O-H is esterified to carbon; vs a sulfonamide, the OH is replaced by N. vs a sulfinic acid (R-S(=O)-OH, only one S=O, weaker).",
+  "med_chem_notes": "Permanently anionic and very polar at physiological pH - poor passive permeability and oral absorption, blocks membrane crossing while boosting aqueous solubility. Common in dyes and anionic solubilizers; also widely used as a salt-forming counterion (mesylate, tosylate, besylate).",
+  "example": {
+    "name": "Mesna",
+    "smiles": "C(CS(=O)(=O)[O-])S.[Na+]",
+    "canonical_smiles": "O=S(=O)([O-])CCS.[Na+]"
+  },
+  "example_drugs": [
+    "Mesna",
+    "Acamprosate"
+  ],
+  "related_groups": [
+    "sulfonate-ester",
+    "sulfonamide",
+    "carboxylic-acid",
+    "phosphonate"
+  ],
+  "mnemonic": "Sulfonic acid = SO3H, the super-acid cousin of CO2H - always deprotonated and stuck outside the cell.",
+  "needs_review": true
+}

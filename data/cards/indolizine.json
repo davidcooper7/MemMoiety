@@ -1,0 +1,25 @@
+{
+  "id": "indolizine",
+  "name": "Indolizine",
+  "synonyms": [
+    "pyrrolo[2,1-a]pyridine"
+  ],
+  "class": "fused heteroaromatic",
+  "smiles": "c1ccn2ccccc12",
+  "canonical_smiles": "c1ccn2cccc2c1",
+  "smarts": "c1ccn2ccccc12",
+  "pronunciation": "in-DOH-li-zeen",
+  "what_it_is": "A 5-6 fused bicyclic aromatic in which the single nitrogen sits at the ring fusion (bridgehead), shared by both rings; a 10-pi-electron system.",
+  "disambiguation": "The nitrogen is at the bridgehead and has no N-H - the key contrast with indole, whose pyrrole-type N-H lies in the five-ring away from the fusion. The fully saturated analog is indolizidine (e.g. swainsonine). Indolizine is pi-excessive (electron-rich) and undergoes electrophilic substitution at C3/C1, unlike pi-deficient fused azines such as quinoline.",
+  "med_chem_notes": "Electron-rich (pi-excessive) aromatic with a non-basic bridgehead nitrogen (not protonated like pyridine); like imidazo[1,2-a]pyridine it is a bridgehead-N fused heteroaromatic. The electron-rich ring can be a site of oxidative metabolism; explored in anti-inflammatory and kinase programs but not yet present in a marketed drug, so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "indole",
+    "imidazopyridine-1-2-a",
+    "pyrrole",
+    "quinoline"
+  ],
+  "mnemonic": "Indolizine = indole with its nitrogen slid to the ring fusion (bridgehead), so there is no N-H.",
+  "needs_review": true
+}

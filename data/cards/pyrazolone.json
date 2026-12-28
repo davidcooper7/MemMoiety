@@ -1,0 +1,36 @@
+{
+  "id": "pyrazolone",
+  "name": "Pyrazol-5-one (pyrazolone)",
+  "synonyms": [
+    "5-pyrazolone",
+    "2,4-dihydro-3H-pyrazol-3-one",
+    "pyrazolinone"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CC=NN1",
+  "canonical_smiles": "O=C1CC=NN1",
+  "smarts": "[OX1]~[#6]1~[#6]~[#6]~[#7]~[#7]1",
+  "pronunciation": "py-RAZ-uh-lohn",
+  "what_it_is": "A pyrazole-derived 5-membered ring (two adjacent N) bearing a carbonyl at the 5- (or 3-) position; a CH-acidic, tautomerizing N-N azolone.",
+  "disambiguation": "vs pyrazole = fully aromatic azole, no C=O. vs isoxazolone = ring heteroatoms are O-N (1,2) instead of N-N. vs hydantoin = imidazolidine-2,4-dione (N-C-N with TWO carbonyls). vs pyrazolidinone = fully saturated. Key: adjacent N-N (pyrazole-like) + ONE ring carbonyl, with a CH-acidic C4 that drives keto/enol/NH tautomerism.",
+  "med_chem_notes": "C4 is CH-acidic and a good radical scavenger/antioxidant (edaravone) and metal chelator (enol-O/N). Tautomerizes (keto<->enol<->NH). Antipyrine (phenazone), aminopyrine and metamizole (dipyrone) are true pyrazol-5-ones; phenylbutazone is the closely related pyrazolidine-3,5-dione (fully saturated N-N ring, two carbonyls) and is grouped with them clinically rather than structurally. Agranulocytosis is a historical class tox flag for the amino/alkyl pyrazolones.",
+  "example": {
+    "name": "Edaravone",
+    "smiles": "CC1=NN(C(=O)C1)C2=CC=CC=C2",
+    "canonical_smiles": "CC1=NN(c2ccccc2)C(=O)C1"
+  },
+  "example_drugs": [
+    "Edaravone",
+    "Metamizole",
+    "Phenazone"
+  ],
+  "related_groups": [
+    "pyrazole",
+    "hydantoin",
+    "isoxazole",
+    "barbiturate",
+    "pyrazolopyrimidine"
+  ],
+  "mnemonic": "Pyrazol-ONE = pyrazole + one oxo (C=O). Hear it in antipyr-ENE and edarav-ONE.",
+  "needs_review": true
+}

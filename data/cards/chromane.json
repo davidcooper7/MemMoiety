@@ -1,0 +1,36 @@
+{
+  "id": "chromane",
+  "name": "Chromane (3,4-dihydro-2H-1-benzopyran)",
+  "synonyms": [
+    "chroman",
+    "3,4-dihydro-2H-chromene",
+    "3,4-dihydro-2H-1-benzopyran",
+    "benzo-fused tetrahydropyran"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O1CCCc2ccccc21",
+  "canonical_smiles": "c1ccc2c(c1)CCCO2",
+  "smarts": "[OX2]1[CX4][CX4][CX4]c2ccccc21",
+  "pronunciation": "KROH-mayn",
+  "what_it_is": "A benzene ring fused to a saturated six-membered oxygen-containing ring (a benzo-fused tetrahydropyran), with the ring oxygen adjacent to the aromatic ring.",
+  "disambiguation": "Fully saturated in the O-ring and carbonyl-free, which separates it from chromene (one C=C in the O-ring), chromone (4H-chromen-4-one, a 4-pyranone with a ring ketone) and coumarin (2H-chromen-2-one, a lactone with a 2-oxo). Swapping the ring O for N gives tetrahydroquinoline; contracting the O-ring to five members gives 2,3-dihydrobenzofuran.",
+  "med_chem_notes": "Lipophilic, oxidatively more robust saturated scaffold; 6-hydroxychromane (chromanol) is the antioxidant pharmacophore of the tocopherols/vitamin E and of trolox. C2 (O-adjacent) and the benzylic C4 are the main sites of oxidative metabolism; C2 is a common stereocentre.",
+  "example": {
+    "name": "Nebivolol",
+    "smiles": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O",
+    "canonical_smiles": "OC(CNCC(O)C1CCc2cc(F)ccc2O1)C1CCc2cc(F)ccc2O1"
+  },
+  "example_drugs": [
+    "Nebivolol",
+    "Alpha-Tocopherol"
+  ],
+  "related_groups": [
+    "chromone",
+    "coumarin",
+    "tetrahydropyran",
+    "tetrahydroquinoline",
+    "benzofuran"
+  ],
+  "mnemonic": "chrom-ANE = the fully saturated ('-ane') benzopyran: no double bonds, no carbonyl, just a tucked-in oxygen.",
+  "needs_review": true
+}

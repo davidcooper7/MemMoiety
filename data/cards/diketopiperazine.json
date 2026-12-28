@@ -1,0 +1,35 @@
+{
+  "id": "diketopiperazine",
+  "name": "Diketopiperazine (piperazine-2,5-dione)",
+  "synonyms": [
+    "DKP",
+    "2,5-diketopiperazine",
+    "cyclic dipeptide",
+    "piperazine-2,5-dione"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CNC(=O)CN1",
+  "canonical_smiles": "O=C1CNC(=O)CN1",
+  "smarts": "[CX3](=[OX1])1[CX4][NX3][CX3](=[OX1])[CX4][NX3]1",
+  "pronunciation": "dy-KEE-toh-pih-PAIR-uh-zeen",
+  "what_it_is": "A six-membered ring with two nitrogens at the 1,4 positions and two amide carbonyls at the 2,5 (para) positions — effectively a cyclized dipeptide.",
+  "disambiguation": "Both carbonyls are amides, so unlike piperazine (a saturated 1,4-diamine with two basic nitrogens, pKaH ~9.8 and ~5.6) a DKP has two non-basic amide N–H's. The two C=O are 1,4 (across the ring from each other at 2 and 5), distinguishing it from glutarimide (piperidine-2,6-dione: one nitrogen, carbonyls flanking it) and from hydantoin (a 5-membered imidazolidine-2,4-dione). Replacing one ring N with O gives a glycolide/morpholine-2,5-dione.",
+  "med_chem_notes": "Rigid, achiral-to-chiral privileged scaffold presenting two H-bond donors (NH) and two acceptors (C=O); conformationally constrained and generally metabolically robust. Commonly arises as a degradation product when N-terminal dipeptide sequences cyclize in peptides/formulations.",
+  "example": {
+    "name": "Tadalafil",
+    "smiles": "CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36",
+    "canonical_smiles": "CN1CC(=O)N2[C@H](c3ccc4c(c3)OCO4)c3[nH]c4ccccc4c3C[C@@H]2C1=O"
+  },
+  "example_drugs": [
+    "Tadalafil"
+  ],
+  "related_groups": [
+    "piperazine",
+    "glutarimide",
+    "hydantoin",
+    "lactam",
+    "amide"
+  ],
+  "mnemonic": "di-keto-piperazine = a piperazine wearing two carbonyls at opposite (2,5) corners; a stapled-shut cyclic dipeptide.",
+  "needs_review": true
+}

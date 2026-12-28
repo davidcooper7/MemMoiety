@@ -1,0 +1,33 @@
+{
+  "id": "oxadiazolone-1-2-4",
+  "name": "1,2,4-Oxadiazol-5(4H)-one",
+  "synonyms": [
+    "1,2,4-oxadiazolone",
+    "oxadiazolone"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "*C1=NOC(=O)N1",
+  "canonical_smiles": "*c1noc(=O)[nH]1",
+  "smarts": "[#6]1~[#7]~[#8]~[#6](=[OX1])~[#7]~1",
+  "pronunciation": "OX-a-DY-az-OH-lone",
+  "what_it_is": "A five-membered O1-N2-C3-N4-C5 ring bearing a C5 carbonyl and an acidic N4-H; it attaches to the scaffold through C3.",
+  "disambiguation": "Not the aromatic parent 1,2,4-oxadiazole: adding the 5-one and the N4-H makes it an acidic, anionic carboxylic-acid bioisostere (N-H pKa ~5-7). Distinguish from the isomeric 1,3,4-oxadiazol-2(3H)-one (different N/O placement), and from other acid surrogates such as tetrazole (pKa ~4.5-4.9) and acyl sulfonamide. The carbonyl O and ring heteroatoms map onto a carboxylate.",
+  "med_chem_notes": "Anionic COOH bioisostere with an acidic N-H (pKa ~5-7, substituent-dependent); typically more lipophilic and more permeable than the parent carboxylic acid; planar, with an H-bond-accepting carbonyl.",
+  "example": {
+    "name": "Azilsartan",
+    "smiles": "CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NOC(=O)N5)C(=O)O",
+    "canonical_smiles": "CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2noc(=O)[nH]2)cc1"
+  },
+  "example_drugs": [
+    "Azilsartan"
+  ],
+  "related_groups": [
+    "oxadiazole-1-2-4",
+    "tetrazole",
+    "acyl-sulfonamide",
+    "carboxylic-acid",
+    "oxadiazole-1-3-4"
+  ],
+  "mnemonic": "Oxadiazole + a 5-one + an N-H = a carboxylic acid in disguise.",
+  "needs_review": true
+}

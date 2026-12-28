@@ -1,0 +1,28 @@
+{
+  "id": "dihydropyrimidinone",
+  "name": "3,4-Dihydropyrimidin-2(1H)-one (Biginelli DHPM)",
+  "synonyms": [
+    "3,4-dihydropyrimidin-2(1H)-one",
+    "DHPM",
+    "Biginelli dihydropyrimidinone"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1NCC=CN1",
+  "canonical_smiles": "O=C1NC=CCN1",
+  "smarts": "[CX3](=[OX1])1[NX3][CX4][CX3]=[CX3][NX3]1",
+  "pronunciation": "dy-HY-droh-py-RIM-i-DIN-one",
+  "what_it_is": "A six-membered ring with a C2 carbonyl set between two ring N-H groups (a cyclic urea), an sp3 C4, and a C5=C6 double bond.",
+  "disambiguation": "Less oxidized than the aromatic pyrimidinone and than uracil (pyrimidine-2,4-dione, which has two carbonyls). Unlike the 1,4-dihydropyridine (Hantzsch) scaffold, which has a single ring N, the DHPM has two ring nitrogens flanking a urea-type C2=O. Classic Biginelli products carry an aryl at the sp3 C4 and an ester at C5.",
+  "med_chem_notes": "Cyclic-urea H-bond donor/acceptor array; the C4 stereocenter governs activity. Assembled in one pot by the Biginelli three-component reaction, which makes it a heavily mined library scaffold. No marketed drug carries the 2-one ring, so this card ships without an example structure: the best-known DHPM, the Eg5/kinesin-5 inhibitor monastrol, is a chemical-biology tool AND is the 2-thioxo analog (C2=S), not the 2-one drawn here.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "pyrimidinone",
+    "dihydropyridine",
+    "uracil",
+    "urea",
+    "barbiturate"
+  ],
+  "mnemonic": "Biginelli's one-pot ring: a cyclic urea with an sp3 C4 handle.",
+  "needs_review": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "barbiturate",
+  "name": "Barbiturate (barbituric acid)",
+  "synonyms": [
+    "barbituric acid",
+    "pyrimidine-2,4,6-trione",
+    "malonylurea",
+    "2,4,6-trioxohexahydropyrimidine"
+  ],
+  "class": "carbonyl derivative",
+  "smiles": "O=C1CC(=O)NC(=O)N1",
+  "canonical_smiles": "O=C1CC(=O)NC(=O)N1",
+  "smarts": "[CX3](=[OX1])1[CX4][CX3](=[OX1])[NX3][CX3](=[OX1])[NX3]1",
+  "pronunciation": "bar-BICH-er-it",
+  "what_it_is": "The barbituric acid ring — a six-membered ring with two nitrogens at 1,3 and three carbonyls at 2,4,6 (a cyclic malonylurea). Drugs are 5,5-disubstituted.",
+  "disambiguation": "Six-membered with three C=O, versus hydantoin (five-membered imidazolidine-2,4-dione, two C=O). Not aromatic like pyrimidine, and carries one more carbonyl than uracil (pyrimidine-2,4-dione). Replacing the C2=O with C2=S gives a thiobarbiturate (e.g. thiopental). Parent barbituric acid has a very acidic C5–H (pKa ~4); 5,5-disubstituted drugs lose that H and are instead weakly acidic at the imide N–H (pKa ~7.5–8).",
+  "med_chem_notes": "C5 is the substitution site that defines each drug. The imide N–H of 5,5-disubstituted barbiturates (pKa ~7.5–8) gives pH-dependent ionization and solubility. CNS depressants acting as GABA-A positive modulators; notable CYP induction and a historically narrow therapeutic index.",
+  "example": {
+    "name": "Phenobarbital",
+    "smiles": "CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2",
+    "canonical_smiles": "CCC1(c2ccccc2)C(=O)NC(=O)NC1=O"
+  },
+  "example_drugs": [
+    "Phenobarbital",
+    "Amobarbital"
+  ],
+  "related_groups": [
+    "hydantoin",
+    "urea",
+    "pyrimidine",
+    "glutarimide",
+    "thiourea"
+  ],
+  "mnemonic": "barbiturate = malonic acid + urea stitched into a ring → three C=O at 2,4,6; the drug's two R groups hang off C5.",
+  "needs_review": true
+}

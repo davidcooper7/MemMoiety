@@ -1,0 +1,34 @@
+{
+  "id": "cyanoguanidine",
+  "name": "Cyanoguanidine (N-cyanoguanidine)",
+  "synonyms": [
+    "N-cyanoguanidine",
+    "1-cyanoguanidine"
+  ],
+  "class": "nitrogen functional group",
+  "smiles": "*NC(N*)=NC#N",
+  "canonical_smiles": "*NC(=NC#N)N*",
+  "smarts": "[#7;!R]~[CX3](~[#7])~[#7]~[CX2]#[NX1]",
+  "pronunciation": "SY-ano-GWAHN-i-deen",
+  "what_it_is": "A guanidine in which one nitrogen carries a nitrile (N-C#N), giving an *N-C(N*)=N-C#N array.",
+  "disambiguation": "Unlike plain guanidine, which is strongly basic (pKaH ~13.6) and cationic at physiological pH, the electron-withdrawing N-cyano makes cyanoguanidine essentially non-basic and neutral. Distinguish from cyanamide (a single N-C#N with no guanidine core) and from urea/thiourea, which it mimics without thiourea's toxicity.",
+  "med_chem_notes": "Neutral, non-basic guanidine surrogate with a rich planar H-bond donor/acceptor array (the nitrile N accepts); metabolically robust; present in cimetidine and in the K-ATP opener pinacidil; a common non-toxic replacement for thiourea.",
+  "example": {
+    "name": "Cimetidine",
+    "smiles": "CC1=C(N=CN1)CSCCNC(=NC)NC#N",
+    "canonical_smiles": "CN=C(NC#N)NCCSCc1nc[nH]c1C"
+  },
+  "example_drugs": [
+    "Cimetidine",
+    "Pinacidil"
+  ],
+  "related_groups": [
+    "guanidine",
+    "cyanamide",
+    "thiourea",
+    "urea",
+    "biguanide"
+  ],
+  "mnemonic": "Hang a C#N on guanidine and it loses its base: cyano tames the guanidine.",
+  "needs_review": true
+}

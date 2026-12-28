@@ -1,0 +1,33 @@
+{
+  "id": "phosphate",
+  "name": "Phosphate ester",
+  "synonyms": [
+    "organophosphate",
+    "phosphoric acid ester",
+    "phosphate monoester/diester/triester"
+  ],
+  "class": "phosphorus functional group",
+  "smiles": "*OP(=O)(O*)O*",
+  "canonical_smiles": "*OP(=O)(O*)O*",
+  "smarts": "[#6][OX2][PX4](=[OX1])([OX2])[OX2]",
+  "pronunciation": "FOSS-fayt",
+  "what_it_is": "An ester of phosphoric acid — a tetrahedral P(V) centre with one P=O and three P–O single bonds, at least one of which is esterified to carbon.",
+  "disambiguation": "Replacing one P–O with a P–C bond gives a phosphonate (non-hydrolysable by phosphatases, more metabolically stable); replacing a P–O with P–N gives a phosphoramidate. Different from a sulfate ester, where a tetrahedral sulfur carries two S=O and only two single-bonded O's. A phosphate monoester has two ionizable OH (pKa ~1 and ~6–7), so it is dianionic at pH 7.4.",
+  "med_chem_notes": "Highly polar/dianionic at physiological pH → poor passive permeability and oral exposure, so phosphates are usually solubilizing prodrugs cleaved by alkaline phosphatase, or are masked (e.g. ProTide/phosphoramidate) for cell entry. Substrate/handle for kinases and phosphatases; metabolically labile.",
+  "example": {
+    "name": "Fosphenytoin",
+    "smiles": "C1=CC=C(C=C1)C2(C(=O)N(C(=O)N2)COP(=O)(O)O)C3=CC=CC=C3",
+    "canonical_smiles": "O=C1NC(c2ccccc2)(c2ccccc2)C(=O)N1COP(=O)(O)O"
+  },
+  "example_drugs": [
+    "Fosphenytoin",
+    "Fludarabine phosphate"
+  ],
+  "related_groups": [
+    "phosphonate",
+    "phosphoramidate",
+    "sulfamate"
+  ],
+  "mnemonic": "phosphate = phosphoric acid esterified: three O's plus a double-bond O on P — dianionic and 'sticky' (non-permeable) at pH 7.",
+  "needs_review": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "phenothiazine",
+  "name": "Phenothiazine",
+  "synonyms": [
+    "10H-phenothiazine",
+    "dibenzo-1,4-thiazine"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "C1=CC=C2C(=C1)NC3=CC=CC=C3S2",
+  "canonical_smiles": "c1ccc2c(c1)Nc1ccccc1S2",
+  "smarts": "c1ccc2c(c1)[NX3]c1ccccc1[SX2]2",
+  "pronunciation": "fee-noh-THY-uh-zeen",
+  "what_it_is": "A tricyclic scaffold: two benzene rings fused onto a central six-membered ring that carries a bridging N-H and, para to it, a bridging sulfur.",
+  "disambiguation": "The central ring has BOTH a bridging N-H and a 1,4-related bridging sulfur. Swap that S for O and it is phenoxazine; remove the S and aromatize the central ring and it is acridine (planar, basic ring N, no N-H); a five-membered central ring with only N gives carbazole. Phenothiazine itself is butterfly-folded, not planar.",
+  "med_chem_notes": "Classic antipsychotic scaffold (e.g. chlorpromazine); the ring N bears the basic aminoalkyl side chain while the folded tricycle drives D2/H1/muscarinic polypharmacology. Redox-active (easily oxidized to a colored radical cation) and linked to phototoxicity.",
+  "example": {
+    "name": "Chlorpromazine",
+    "smiles": "CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl",
+    "canonical_smiles": "CN(C)CCCN1c2ccccc2Sc2ccc(Cl)cc21"
+  },
+  "example_drugs": [
+    "Chlorpromazine",
+    "Promethazine"
+  ],
+  "related_groups": [
+    "acridine",
+    "carbazole",
+    "thiomorpholine"
+  ],
+  "mnemonic": "Pheno-THIA-zine: the THIA is the sulfur bridge, with an N-H bridge sitting opposite it.",
+  "needs_review": true
+}

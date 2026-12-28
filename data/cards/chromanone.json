@@ -1,0 +1,35 @@
+{
+  "id": "chromanone",
+  "name": "Chroman-4-one (4-chromanone)",
+  "synonyms": [
+    "4-chromanone",
+    "2,3-dihydro-4H-chromen-4-one",
+    "2,3-dihydro-4H-1-benzopyran-4-one",
+    "dihydrochromone"
+  ],
+  "class": "fused heterocycle",
+  "smiles": "O=C1CCOc2ccccc21",
+  "canonical_smiles": "O=C1CCOc2ccccc21",
+  "smarts": "[CX3](=[OX1])1[CX4][CX4][OX2]c2ccccc21",
+  "pronunciation": "KROH-muh-nohn",
+  "what_it_is": "A benzofused dihydropyran (chromane) carrying a benzylic ketone at C4; the 2,3-dihydro (saturated) counterpart of chromone.",
+  "disambiguation": "vs chromone (4H-chromen-4-one) = retains the C2=C3 double bond (an unsaturated gamma-pyranone / vinylogous ester). vs chromane = no carbonyl at all. vs coumarin (2H-chromen-2-one) = the carbonyl is a LACTONE at C2 (O-C=O, next to the ring O), NOT a C4 ketone. Key: chromanone's C=O is a true aryl KETONE at C4 and C2-C3 are saturated sp3.",
+  "med_chem_notes": "C4 is a conjugated aryl ketone (H-bond acceptor); C2/C3 are sp3 handles bearing stereochemistry (flavanones are 2-aryl chromanones). C3 is enolizable for functionalization. Moderate lipophilicity; the scaffold reaches the clinic mostly through plant flavanonols - silibinin, the main milk-thistle constituent, is marketed as a hepatoprotectant and as an intravenous antidote for amatoxin poisoning.",
+  "example": {
+    "name": "Silibinin",
+    "smiles": "COC1=C(C=CC(=C1)[C@@H]2[C@H](OC3=C(O2)C=C(C=C3)[C@@H]4[C@H](C(=O)C5=C(C=C(C=C5O4)O)O)O)CO)O",
+    "canonical_smiles": "COc1cc([C@H]2Oc3cc([C@H]4Oc5cc(O)cc(O)c5C(=O)[C@@H]4O)ccc3O[C@@H]2CO)ccc1O"
+  },
+  "example_drugs": [
+    "Silibinin"
+  ],
+  "related_groups": [
+    "chromane",
+    "chromone",
+    "coumarin",
+    "benzofuran",
+    "tetralin"
+  ],
+  "mnemonic": "Chroman + ONE ketone at C4; the SATURATED cousin of chrom-ONE, which keeps its C2=C3 double bond.",
+  "needs_review": true
+}

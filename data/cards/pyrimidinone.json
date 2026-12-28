@@ -1,0 +1,36 @@
+{
+  "id": "pyrimidinone",
+  "name": "4(3H)-Pyrimidinone",
+  "synonyms": [
+    "4-pyrimidinone",
+    "4-oxo-3,4-dihydropyrimidine",
+    "4(3H)-pyrimidone",
+    "4-hydroxypyrimidine (enol/aromatic tautomer)"
+  ],
+  "class": "6-membered heteroaromatic",
+  "smiles": "O=c1cc[nH]cn1",
+  "canonical_smiles": "O=c1cc[nH]cn1",
+  "smarts": "[OX1]=[c;R1]1[c;R1][c;R1][n;R1][c;R1;!$(c=[OX1])][n;R1]1",
+  "pronunciation": "py-RIM-ih-di-NOHN",
+  "what_it_is": "A pyrimidine (1,3-diazine; two ring N in a meta/1,3 relationship) carrying a single lactam carbonyl (commonly at C4, or C2), i.e. an amide NH and C=O embedded in the ring.",
+  "disambiguation": "vs pyrimidine = aromatic, no carbonyl. vs uracil = TWO ring carbonyls (2,4-dioxo); pyrimidinone has only ONE. vs pyridinone/2-pyridone = only one ring nitrogen. vs pyridazinone = adjacent N-N (1,2). Key: nitrogens 1,3 (meta) + a SINGLE ring C=O, in lactam (NH/C=O) <-> hydroxypyrimidine (aromatic) tautomerism.",
+  "med_chem_notes": "4-oxo lactam tautomer dominates; NH is an H-bond donor, ring N and C=O acceptors - a strong kinase-hinge-binding motif. Metabolically robust; ring N weakly basic. Keep the ring count and the carbonyl count straight: quinazolinone is the benzofused analog, xanthine the purine-fused di-oxo version, and uracil the monocyclic 2,4-DI-oxo version; this card is the monocyclic mono-oxo ring, for which raltegravir is the clean marketed example.",
+  "example": {
+    "name": "Raltegravir",
+    "smiles": "CC1=NN=C(O1)C(=O)NC(C)(C)C2=NC(=C(C(=O)N2C)O)C(=O)NCC3=CC=C(C=C3)F",
+    "canonical_smiles": "Cc1nnc(C(=O)NC(C)(C)c2nc(C(=O)NCc3ccc(F)cc3)c(O)c(=O)n2C)o1"
+  },
+  "example_drugs": [
+    "Raltegravir"
+  ],
+  "related_groups": [
+    "pyrimidine",
+    "uracil",
+    "pyridinone",
+    "pyridazinone",
+    "quinazolinone",
+    "dihydropyrimidinone"
+  ],
+  "mnemonic": "Pyrimidinone = pyrimidine + ONE oxo. Add a second oxo (at C2) and it becomes Uracil.",
+  "needs_review": true
+}

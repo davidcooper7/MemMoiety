@@ -1,0 +1,27 @@
+{
+  "id": "vinyl-sulfone",
+  "name": "Vinyl sulfone",
+  "synonyms": [
+    "ethenyl sulfone",
+    "α,β-unsaturated sulfone",
+    "vinylsulfonyl"
+  ],
+  "class": "sulfur functional group",
+  "smiles": "*S(=O)(=O)C=C*",
+  "canonical_smiles": "*C=CS(*)(=O)=O",
+  "smarts": "[CX3]=[CX3][SX4](=[OX1])(=[OX1])[#6]",
+  "pronunciation": "VY-nil SUL-fone",
+  "what_it_is": "A sulfone (S(=O)2) conjugated directly to a carbon–carbon double bond, giving an electron-poor alkene.",
+  "disambiguation": "Unlike a plain sulfone (saturated, not electrophilic), the conjugated C=C makes a vinyl sulfone a Michael acceptor. Its electron-withdrawing group is the sulfonyl, whereas in an acrylamide warhead it is an amide carbonyl; replacing the vinyl carbon chain with N–C gives a vinyl sulfonamide. Addition occurs β to sulfur.",
+  "med_chem_notes": "Covalent (typically irreversible) warhead that undergoes thia-Michael addition with cysteine thiols - classically used in cysteine-protease inhibitors (the cruzain/falcipain series, e.g. K777) and in bioconjugation. Intrinsic reactivity is tunable by substitution; unmasked/over-reactive versions carry a glutathione/off-target thiol tox liability. No marketed drug uses a vinyl sulfone warhead - acrylamide is the electrophile that actually got approved - so this card ships without an example structure.",
+  "example": null,
+  "example_drugs": [],
+  "related_groups": [
+    "acrylamide",
+    "sulfone",
+    "maleimide",
+    "sulfonyl-fluoride"
+  ],
+  "mnemonic": "vinyl sulfone = vinyl (C=C) bolted onto a sulfone — a thiol-trapping Michael acceptor.",
+  "needs_review": true
+}

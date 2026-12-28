@@ -1,0 +1,32 @@
+{
+  "id": "tetralin",
+  "name": "Tetralin (1,2,3,4-tetrahydronaphthalene)",
+  "synonyms": [
+    "1,2,3,4-tetrahydronaphthalene",
+    "tetrahydronaphthalene"
+  ],
+  "class": "carbocycle",
+  "smiles": "c1ccc2c(c1)CCCC2",
+  "canonical_smiles": "c1ccc2c(c1)CCCC2",
+  "smarts": "c1ccc2c(c1)[CX4][CX4][CX4][CX4]2",
+  "pronunciation": "TEH-truh-lin",
+  "what_it_is": "A benzene ring fused to a saturated six-membered carbocycle (half-hydrogenated naphthalene).",
+  "disambiguation": "vs indane: tetralin's saturated ring is six-membered, indane's is five. vs decalin: decalin is fully saturated (no aromatic ring); tetralin keeps one aromatic ring. vs tetrahydroquinoline/tetrahydroisoquinoline: those are the N-containing analogs; tetralin is all-carbon.",
+  "med_chem_notes": "Rigid lipophilic bicyclic giving a conformationally constrained arylethyl/arylpropyl; benzylic positions are metabolic soft spots (CYP oxidation). Core of sertraline and of several aminotetralin dopaminergic/serotonergic ligands.",
+  "example": {
+    "name": "Sertraline",
+    "smiles": "CN[C@H]1CC[C@H](C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl",
+    "canonical_smiles": "CN[C@H]1CC[C@@H](c2ccc(Cl)c(Cl)c2)c2ccccc21"
+  },
+  "example_drugs": [
+    "Sertraline",
+    "Rotigotine"
+  ],
+  "related_groups": [
+    "indane",
+    "tetrahydroquinoline",
+    "tetrahydroisoquinoline"
+  ],
+  "mnemonic": "TETRA-hydro-naphthalene: add 4 H's to saturate one ring of naphthalene -> 'tetralin.'",
+  "needs_review": true
+}

@@ -1,0 +1,32 @@
+{
+  "id": "oxazoline",
+  "name": "Oxazoline (4,5-dihydro-1,3-oxazole)",
+  "synonyms": [
+    "2-oxazoline",
+    "4,5-dihydrooxazole"
+  ],
+  "class": "saturated N-heterocycle",
+  "smiles": "C1=NCCO1",
+  "canonical_smiles": "C1=NCCO1",
+  "smarts": "[CX3]1=[NX2][CX4][CX4][OX2]1",
+  "pronunciation": "ox-AZ-oh-leen",
+  "what_it_is": "A five-membered ring with oxygen and nitrogen in a 1,3 arrangement and a single C=N double bond at C2; the 4,5-positions are saturated (CH2-CH2).",
+  "disambiguation": "vs oxazole (fully aromatic, two ring double bonds) - the oxazoline has only the C2=N and is non-aromatic. vs thiazoline (sulfur instead of the ring oxygen), vs imidazoline (second N instead of O), vs oxazolidine (no C=N, fully saturated) and oxazolidinone (C2 is a carbonyl, C=O). The isolated C2=N makes it a cyclic imino-ether / masked amino alcohol.",
+  "med_chem_notes": "Acts as a masked beta-amino alcohol and a carboxylic-acid surrogate/protecting group; a workhorse chiral auxiliary and ligand (bis-oxazoline BOX ligands). Ring-opens under aqueous acid. Rare as a drug pharmacophore: the example shown, the anorectic aminorex, was marketed only briefly and was withdrawn in 1968 after being linked to pulmonary arterial hypertension; the related arylimidazolines (oxymetazoline, naphazoline) keep a second nitrogen in place of the ring oxygen and are the forms still on the market.",
+  "example": {
+    "name": "Aminorex",
+    "smiles": "C1C(OC(=N1)N)C2=CC=CC=C2",
+    "canonical_smiles": "NC1=NCC(c2ccccc2)O1"
+  },
+  "example_drugs": [
+    "Aminorex"
+  ],
+  "related_groups": [
+    "oxazole",
+    "thiazoline",
+    "imidazoline",
+    "oxazolidinone"
+  ],
+  "mnemonic": "Oxazoline = oxazole with the 4,5 bond reduced (-ine = more hydrogens): only the C2=N survives - a masked amino-alcohol.",
+  "needs_review": true
+}
