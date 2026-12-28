@@ -14,6 +14,14 @@
   "what_it_is": "R-B(OH)2: a trivalent, sp2 boron bearing two hydroxyls, with an empty p-orbital that makes the boron a Lewis acid.",
   "disambiguation": "The free acid B(OH)2 versus a boronic ESTER/boronate (B(OR)2, e.g. the pinacol boronate used in Suzuki coupling). Boron, not carbon, is the central atom - contrast a carboxylic acid, where C is central, and a phosphonate, where P is. On binding a nucleophile the sp2 boron becomes a tetrahedral, anionic sp3 boronate; phenylboronic acid pKa ~8.8 for that ionization (alkylboronic acids are typically higher).",
   "med_chem_notes": "Reversible covalent warhead: the empty p-orbital traps catalytic Ser/Thr hydroxyls and active-site nucleophiles (proteasome inhibitors bortezomib and ixazomib; beta-lactamase inhibitor vaborbactam) and forms reversible esters with 1,2-diols. phenylboronic acid pKa ~8.8 (alkyl differs). Can be oxidized to the phenol; H-bond donor via OH.",
+  "med_chem": {
+    "physical": "Trigonal sp2 boron with an empty p-orbital, so it is a Lewis acid. Phenylboronic acid pKa ~8.8, meaning a useful fraction sits as the tetrahedral anionic boronate near physiological pH.",
+    "binding": "A reversible covalent warhead: the empty p-orbital traps a catalytic serine or threonine hydroxyl, and it forms reversible cyclic esters with 1,2-diols. The hydroxyls also donate H-bonds.",
+    "metabolism": "Oxidizable to the corresponding phenol or alcohol; protodeboronation is the other decomposition route.",
+    "use": "Reach for it when you want covalent potency that stays reversible - the boron tunes in and out rather than committing the way an acrylamide does.",
+    "watch": "Diol binding makes it promiscuous for sugars and catechols, and formulation stability needs care.",
+    "seen_in": "Proteasome inhibitors (bortezomib, ixazomib) and beta-lactamase inhibitors (vaborbactam)."
+  },
   "example": {
     "name": "Bortezomib",
     "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",

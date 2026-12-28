@@ -12,6 +12,14 @@
   "what_it_is": "A three-membered saturated all-carbon ring.",
   "disambiguation": "vs cyclobutane: cyclopropane is the smaller 3-ring (internal angles ~60 deg, highest ring strain); cyclobutane is the 4-ring. vs epoxide and aziridine: those are the 3-ring analogs with one carbon replaced by O or N, whereas cyclopropane is all-carbon. Its bent C-C 'banana' bonds give partial pi character, so a cyclopropyl can conjugate with an adjacent pi system in a way an ordinary alkyl cannot.",
   "med_chem_notes": "High ring strain (~27 kcal/mol) and conformational rigidity; used to lock geometry and add 3D/sp3 character. Lipophilicity roughly like isopropyl but far more rigid, and it can tune the pKa/reactivity of attached groups. Common in kinase inhibitors and in fluoroquinolone antibacterials (N-cyclopropyl). Generally metabolically robust, though the ring can be oxidatively opened in some scaffolds.",
+  "med_chem": {
+    "physical": "Lipophilicity close to isopropyl but far more rigid. The bent 'banana' bonds give partial pi character, so a cyclopropyl conjugates with an adjacent pi system and can tune the pKa of what it carries.",
+    "binding": "No H-bonding of its own: it works by filling a small lipophilic pocket and by fixing the geometry of its substituents.",
+    "metabolism": "Generally robust, though the strained ring can be oxidatively opened in some scaffolds, and cyclopropylamines are a known mechanism-based-inactivation motif.",
+    "use": "Lock a conformation, add sp3 character, or replace a flexible alkyl with something the same size that cannot rotate.",
+    "watch": "High ring strain (~27 kcal/mol) is chemically well tolerated, but it does make some ring-opening pathways accessible.",
+    "seen_in": "Fluoroquinolone antibacterials (N-cyclopropyl), kinase inhibitors, NNRTIs."
+  },
   "example": {
     "name": "Ciprofloxacin",
     "smiles": "C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O",

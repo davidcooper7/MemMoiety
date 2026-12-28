@@ -59,24 +59,73 @@
     ];
   }
 
-  function section(title, body, cls = '') {
-    if (!body) return null;
-    return el('section', { class: `b-sec ${cls}` }, el('h3', { text: title }), el('p', { text: body }));
-  }
+  // ---------- cross-references ----------
 
-  function relatedChips(ids) {
-    return ids.map((r) => {
-      const target = S.byId.get(r);
-      if (!target) return el('span', { class: 'chip muted', title: 'No card for this group yet', text: r });
-      return el('button', {
-        type: 'button', class: 'chip', text: target.name,
-        onclick: (e) => { e.stopPropagation(); jumpTo(r); },
-      });
+  // term -> card id index, plus the compiled matcher. Filled once the deck loads.
+  let XREF = { byTerm: new Map(), re: null };
+
+  function xrefLink(id, label) {
+    return el('button', {
+      type: 'button', class: 'xref', text: label, 'data-xref': id,
+      'aria-label': `${label} \u2014 preview and open card`,
+      onclick: (e) => { e.stopPropagation(); onXrefActivate(e.currentTarget, id); },
     });
   }
 
-  function backFace(c) {
+  /* Turn a prose string into text + link nodes. `seen` is shared across one
+     logical section so a group links on its first mention there and not after. */
+  function prose(text, selfId, seen = new Set()) {
+    return window.Xref.annotate(text, {
+      byTerm: XREF.byTerm, re: XREF.re, selfId, seen, makeLink: xrefLink,
+    });
+  }
+
+    // Pass `linkIn` (a card id) to cross-link the body; omit it to leave text plain.
+  function section(title, body, cls = '', linkIn = null) {
+    if (!body) return null;
+    const kids = linkIn ? prose(body, linkIn) : [body];
+    return el('section', { class: `b-sec ${cls}` }, el('h3', { text: title }), el('p', {}, ...kids));
+  }
+
+  // Every card answers these in the same order, so they can be scanned.
+  const FACETS = [
+    ['physical', 'Physical character'],
+    ['binding', 'How it binds'],
+    ['metabolism', 'Metabolism'],
+    ['use', "Why you'd use it"],
+    ['watch', 'Watch out for'],
+    ['seen_in', 'Typically seen in'],
+  ];
+
+  function medChemSection(c) {
+    const mc = c.med_chem;
+    const have = mc ? FACETS.filter(([k]) => mc[k]) : [];
+    if (!have.length) return section('Med-chem notes', c.med_chem_notes, '', c.id);
+    const seen = new Set();
+    return el('section', { class: 'b-sec' },
+      el('h3', { text: 'Med-chem' }),
+      el('dl', { class: 'facets' },
+        ...have.flatMap(([k, label]) => [
+          el('dt', { text: label }),
+          el('dd', {}, ...prose(mc[k], c.id, seen)),
+        ])));
+  }
+
+  // The example drug is context, not the lesson: a thumbnail beside the name list.
+  function seenInSection(c) {
     const ex = c.example && c.example.name;
+    const drugs = c.example_drugs || [];
+    if (!ex && !drugs.length) return null;
+    return el('section', { class: 'b-sec' },
+      el('h3', { text: 'Seen in' }),
+      el('div', { class: 'seen-row' },
+        ex && el('figure', { class: 'struct thumb' },
+          structImg(c.id, '.example', `${ex}, with the ${c.name} highlighted`),
+          el('figcaption', { text: ex })),
+        drugs.length ? el('p', { class: 'seen-list', text: drugs.join(' \u00b7 ') }) : null));
+  }
+
+  function backFace(c) {
     return [
       el('div', { class: 'b-head' },
         el('div', {},
@@ -86,23 +135,83 @@
         el('div', { class: 'badges' },
           c.class && el('span', { class: 'badge', text: c.class }),
           c.needs_review && el('span', { class: 'badge warn', title: 'Not yet checked by a human', text: 'Unreviewed' }))),
-      el('div', { class: 'figs' },
-        el('figure', { class: 'struct' },
-          structImg(c.id, '', `Generic ${c.name} structure`),
-          el('figcaption', { text: 'The group' })),
-        ex && el('figure', { class: 'struct' },
-          structImg(c.id, '.example', `${ex}, with the ${c.name} highlighted`),
-          el('figcaption', {}, 'In ', el('strong', { text: ex })))),
-      section('What it is', c.what_it_is),
-      section('Tell it apart', c.disambiguation, 'callout'),
+      el('figure', { class: 'struct hero' }, structImg(c.id, '', `Generic ${c.name} structure`)),
+      section('What it is', c.what_it_is, '', c.id),
+      section('Tell it apart', c.disambiguation, 'callout', c.id),
       section('Mnemonic', c.mnemonic, 'mnemo'),
-      section('Med-chem notes', c.med_chem_notes),
-      c.example_drugs?.length && section('Seen in', c.example_drugs.join(' · ')),
-      c.related_groups?.length && el('section', { class: 'b-sec' },
-        el('h3', { text: 'Review alongside' }),
-        el('div', { class: 'chips' }, relatedChips(c.related_groups))),
+      medChemSection(c),
+      seenInSection(c),
     ].filter(Boolean);
   }
+
+  // ---------- hover preview ----------
+
+  const CAN_HOVER = window.matchMedia('(hover: hover)').matches;
+  let pvNode = null, pvAnchor = null, pvTimer = 0;
+
+  function hidePreview() {
+    clearTimeout(pvTimer);
+    pvNode?.remove();
+    pvNode = null; pvAnchor = null;
+  }
+
+  function placePreview(node, anchor) {
+    const r = anchor.getBoundingClientRect();
+    const w = node.offsetWidth, h = node.offsetHeight;
+    const left = Math.max(8, Math.min(r.left + r.width / 2 - w / 2, window.innerWidth - w - 8));
+    const above = r.top - h - 10;
+    const below = above >= 8 ? false : true;
+    node.classList.toggle('below', below);
+    node.style.left = `${Math.round(left)}px`;
+    node.style.top = `${Math.round(below ? r.bottom + 10 : above)}px`;
+  }
+
+  function showPreview(anchor, id) {
+    const t = S.byId.get(id);
+    if (!t) return;
+    hidePreview();
+    const node = el('div', { class: 'pv', role: 'tooltip' },
+      el('figure', { class: 'pv-fig' }, structImg(id, '', `${t.name} structure`)),
+      el('div', { class: 'pv-body' },
+        el('h4', { text: t.name }),
+        t.class && el('p', { class: 'pv-cls', text: t.class }),
+        el('p', { class: 'pv-txt', text: window.Xref.firstSentence(t.what_it_is) }),
+        el('p', { class: 'pv-hint', text: 'Open this card \u2192' })));
+    node.addEventListener('click', (e) => { e.stopPropagation(); hidePreview(); jumpTo(id); });
+    node.addEventListener('mouseenter', () => clearTimeout(pvTimer));
+    node.addEventListener('mouseleave', hidePreview);
+    document.body.append(node);
+    pvNode = node; pvAnchor = anchor;
+    placePreview(node, anchor);
+  }
+
+  /* With a mouse, hover previews and a click navigates. On touch there is no
+     hover, so the first tap previews and a tap on the preview navigates. */
+  function onXrefActivate(anchor, id) {
+    if (!CAN_HOVER && pvAnchor !== anchor) { showPreview(anchor, id); return; }
+    hidePreview();
+    jumpTo(id);
+  }
+
+  if (CAN_HOVER) {
+    document.addEventListener('mouseover', (e) => {
+      const x = e.target.closest?.('.xref');
+      if (!x || pvAnchor === x) return;
+      clearTimeout(pvTimer);
+      pvTimer = setTimeout(() => showPreview(x, x.dataset.xref), 140);
+    });
+    document.addEventListener('mouseout', (e) => {
+      if (!e.target.closest?.('.xref')) return;
+      clearTimeout(pvTimer);
+      pvTimer = setTimeout(hidePreview, 200);
+    });
+  }
+  document.addEventListener('focusin', (e) => {
+    const x = e.target.closest?.('.xref');
+    if (x) showPreview(x, x.dataset.xref); else if (!e.target.closest?.('.pv')) hidePreview();
+  });
+  window.addEventListener('scroll', hidePreview, true);
+  window.addEventListener('resize', hidePreview);
 
   // ---------- state changes ----------
 
@@ -117,6 +226,7 @@
   }
 
   function render() {
+    hidePreview();
     const c = S.deck[S.i];
     $('card').hidden = !c;
     $('empty').hidden = !!c;
@@ -233,7 +343,7 @@
 
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.target instanceof Element && e.target.closest('select, input, textarea')) return;
+    if (e.target instanceof Element && e.target.closest('select, input, textarea, .xref')) return;
     const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
     const actions = {
       ' ': () => setFlipped(!S.flipped),
@@ -245,6 +355,7 @@
       l: () => mark('learning'),
       s: shuffle,
     };
+    if (e.key === 'Escape') { hidePreview(); return; }
     if (actions[key] && S.deck.length) { e.preventDefault(); actions[key](); }
   });
 
@@ -274,6 +385,8 @@
     .then((cards) => {
       S.all = cards;
       S.byId = new Map(cards.map((c) => [c.id, c]));
+      XREF.byTerm = window.Xref.buildIndex(cards);
+      XREF.re = window.Xref.buildRegex(XREF.byTerm);
       const classes = [...new Set(cards.map((c) => c.class).filter(Boolean))].sort();
       for (const c of classes) $('cls').append(el('option', { value: c, text: c }));
       buildDeck();

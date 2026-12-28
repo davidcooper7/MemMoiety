@@ -13,6 +13,14 @@
   "what_it_is": "A carbonyl carbon bearing a hydroxyl (-C(=O)OH); the acyl-hydroxyl group that ionizes to a resonance-stabilized carboxylate.",
   "disambiguation": "vs ester (-C(=O)OR: O-alkyl instead of O-H, not ionizable), amide (-C(=O)NR2), carbonate (O-C(=O)-O), carbamate (N-C(=O)-O). Its free, ionizable O-H (pKa ~4-5) and anionic carboxylate set it apart; vs the stronger sulfonic/phosphonic acids and vs hydroxamic acid (-C(=O)NHOH). Tetrazole and acylsulfonamide are classic carboxylate bioisosteres.",
   "med_chem_notes": "Acidic (pKa ~4-5), anionic at physiological pH; strong H-bond donor and acceptor that boosts solubility but hurts passive permeability; liabilities include acyl glucuronidation (reactive metabolites) and high plasma-protein binding; often swapped for bioisosteres (tetrazole, acylsulfonamide, oxadiazolone).",
+  "med_chem": {
+    "physical": "pKa ~4-5, so essentially fully ionized and anionic at pH 7.4.",
+    "binding": "Strong H-bond donor and acceptor; as the carboxylate it makes salt bridges to arginine and lysine side chains.",
+    "metabolism": "Acyl glucuronidation is the main route, and it generates reactive acyl glucuronides that can haptenate protein.",
+    "use": "Raises aqueous solubility and supplies an ionic anchor. When the charge costs too much permeability, swap it for a bioisostere - tetrazole, acyl sulfonamide or oxadiazolone.",
+    "watch": "The permanent negative charge blocks passive permeability and CNS exposure and drives high plasma-protein binding; reactive acyl glucuronides are an idiosyncratic-toxicity flag.",
+    "seen_in": "NSAIDs, statins, penicillins and cephalosporins, prostaglandin analogues, ACE inhibitors."
+  },
   "example": {
     "name": "Ibuprofen",
     "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",

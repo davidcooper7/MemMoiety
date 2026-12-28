@@ -13,6 +13,14 @@
   "what_it_is": "A six-membered saturated ring with an oxygen and a nitrogen 1,4 (para) to each other.",
   "disambiguation": "vs piperazine: piperazine swaps the O for a second N, making it a basic, H-bond-rich diamine; morpholine has only one basic center. vs piperidine: piperidine is all-carbon except the one N (and is ~2-3 pKa units more basic). vs thiomorpholine: S in place of O. The ring O inductively lowers the N's basicity.",
   "med_chem_notes": "The ring N is only weakly basic, pKaH ~8.4 (the beta-oxygen drops it ~2.5 units below piperidine ~11). Very common solubilizing group; the ring O is a weak H-bond acceptor. Metabolic soft spots alpha to O and N (ring-opening, N-dealkylation). An N-aryl morpholine N is much less basic still.",
+  "med_chem": {
+    "physical": "Weakly basic, pKaH ~8.4 - the beta-oxygen pulls it about 2.5 units below piperidine (~11). An N-aryl morpholine is much less basic still.",
+    "binding": "The ring oxygen is a weak H-bond acceptor; in the PI3K and mTOR inhibitors it is that oxygen which makes the hinge contact.",
+    "metabolism": "Soft spots alpha to both the oxygen and the nitrogen - ring-opening and N-dealkylation.",
+    "use": "The solubilizing group to choose when a piperazine or piperidine would be too basic: it adds polarity while leaving the amine mostly neutral at pH 7.4.",
+    "watch": "Lower basicity means less hERG risk than piperazine, but the alpha-oxidation liability is real.",
+    "seen_in": "PI3K/mTOR inhibitors, oxazolidinone antibacterials, NK1 antagonists, EGFR inhibitors."
+  },
   "example": {
     "name": "Linezolid",
     "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",

@@ -14,6 +14,14 @@
   "what_it_is": "An amino group (-NH2/-NHR/-NR2) attached directly to an aromatic (benzene) ring.",
   "disambiguation": "vs aliphatic amine (the aniline N lone pair conjugates into the ring, so aniline is ~10^6x less basic -- conjugate-acid pKaH ~4.6 vs ~10.6 for an alkylamine); vs benzylamine (a CH2 spacer restores full aliphatic-amine basicity and is NOT an aniline); vs amide. Ring substituents tune basicity (EWG lowers, EDG raises).",
   "med_chem_notes": "Weakly basic (pKaH ~4.6), so largely neutral at pH 7.4. A well-known metabolic/tox liability: CYP N-oxidation to hydroxylamines/nitroso species and oxidation to reactive quinone-imines -> idiosyncratic toxicity; anilines are a common structural alert. Moderate H-bond donor.",
+  "med_chem": {
+    "physical": "Weakly basic, pKaH ~4.6: the lone pair is delocalized into the ring, so an aniline is neutral at pH 7.4 - quite unlike an aliphatic amine.",
+    "binding": "Moderate H-bond donor at N-H; the nitrogen conjugates into the ring and makes it electron-rich.",
+    "metabolism": "CYP N-oxidation to hydroxylamines and nitroso species, plus ring oxidation to quinone-imines.",
+    "use": "A cheap way to put a donor on an aromatic and raise its electron density - though in practice it is usually acylated to the far safer anilide.",
+    "watch": "One of the best-known structural alerts: reactive metabolites from anilines are linked to idiosyncratic hepatotoxicity, methaemoglobinaemia and haptenation. Flanking substituents or acylation blunt it.",
+    "seen_in": "Sulfonamide antibacterials, local anaesthetics, and kinase inhibitors - usually as the anilide or a hindered aniline."
+  },
   "example": {
     "name": "Procaine",
     "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1",

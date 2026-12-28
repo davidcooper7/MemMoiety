@@ -14,6 +14,14 @@
   "what_it_is": "An ester of phosphoric acid — a tetrahedral P(V) centre with one P=O and three P–O single bonds, at least one of which is esterified to carbon.",
   "disambiguation": "Replacing one P–O with a P–C bond gives a phosphonate (non-hydrolysable by phosphatases, more metabolically stable); replacing a P–O with P–N gives a phosphoramidate. Different from a sulfate ester, where a tetrahedral sulfur carries two S=O and only two single-bonded O's. A phosphate monoester has two ionizable OH (pKa ~1 and ~6–7), so it is dianionic at pH 7.4.",
   "med_chem_notes": "Highly polar/dianionic at physiological pH → poor passive permeability and oral exposure, so phosphates are usually solubilizing prodrugs cleaved by alkaline phosphatase, or are masked (e.g. ProTide/phosphoramidate) for cell entry. Substrate/handle for kinases and phosphatases; metabolically labile.",
+  "med_chem": {
+    "physical": "Two ionizable hydroxyls (pKa ~1 and ~6-7), so a phosphate monoester is dianionic at pH 7.4 - about as polar as a drug-like group gets.",
+    "binding": "The dianion makes strong salt bridges and is the recognition element for kinases, phosphatases and phosphate-binding pockets.",
+    "metabolism": "Cleaved by alkaline phosphatase, rapidly and essentially quantitatively - which is exactly what makes it a useful prodrug handle.",
+    "use": "Almost always a solubilizing prodrug of an alcohol or phenol, released by phosphatase. For intracellular delivery the charge is masked instead, as a ProTide.",
+    "watch": "The dianion kills passive permeability and oral exposure, so a phosphate is rarely the final drug - it is a delivery device.",
+    "seen_in": "Water-soluble IV prodrugs (fosphenytoin), nucleotide antivirals and antimetabolites."
+  },
   "example": {
     "name": "Fosphenytoin",
     "smiles": "C1=CC=C(C=C1)C2(C(=O)N(C(=O)N2)COP(=O)(O)O)C3=CC=CC=C3",

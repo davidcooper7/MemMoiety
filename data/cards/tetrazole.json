@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic 5-membered ring with one carbon and four nitrogens.",
   "disambiguation": "Four N's + one C = tetrazole (the maximum-N azole short of pentazole). Three N's = triazole; two N's = imidazole/pyrazole.",
   "med_chem_notes": "The classic carboxylic-acid bioisostere: the NH is acidic (pKa ~4.9, close to -COOH) but more lipophilic, planar, and far more metabolically robust. Anionic at physiological pH.",
+  "med_chem": {
+    "physical": "The N-H has pKa ~4.9, so the ring is anionic at pH 7.4 - almost exactly matching a carboxylic acid.",
+    "binding": "Planar and anionic, with the charge spread over four nitrogens, so it reaches further into a basic pocket than a compact carboxylate.",
+    "metabolism": "Far more robust than the acid it replaces, and not an acyl glucuronidation substrate.",
+    "use": "The classic carboxylic-acid bioisostere: same acidity, roughly ten times more lipophilic, and none of the acyl glucuronide liability.",
+    "watch": "Still fully charged at pH 7.4, so it does not rescue permeability. Tetrazole formation also runs through azide chemistry, a process-safety concern at scale.",
+    "seen_in": "Angiotensin-II receptor blockers - the sartans - are the signature class; also cephalosporins and cilostazol."
+  },
   "example": {
     "name": "Losartan",
     "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",

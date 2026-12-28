@@ -13,6 +13,14 @@
   "what_it_is": "A four-membered saturated ring with a single oxygen.",
   "disambiguation": "vs epoxide: epoxide is the strained, electrophilic 3-membered O ring; oxetane is one atom larger, stable and non-electrophilic. vs azetidine: azetidine is the 4-membered N ring. vs oxolane/THF: 5-membered O ring. A 3,3-disubstituted oxetane mimics a carbonyl or a gem-dimethyl group.",
   "med_chem_notes": "Stable and non-electrophilic (unlike epoxide). Ring O is a modest H-bond acceptor. 3,3-Disubstituted oxetane is a popular metabolically robust bioisostere for a carbonyl or gem-dimethyl that lowers logP and raises sp3 character; an oxetan-3-yl on an amine lowers that amine's basicity.",
+  "med_chem": {
+    "physical": "Compact, polar and neutral. It lowers logP relative to the gem-dimethyl or carbonyl it replaces and raises Fsp3.",
+    "binding": "The ring oxygen is a modest H-bond acceptor, geometrically close to a carbonyl oxygen.",
+    "metabolism": "Stable and non-electrophilic, unlike the three-membered epoxide - the ring survives where an ester or ketone would not.",
+    "use": "A 3,3-disubstituted oxetane is a metabolically robust replacement for a carbonyl or gem-dimethyl that cuts lipophilicity; an oxetan-3-yl on an amine drops that amine's basicity by about 2-3 units.",
+    "watch": "Strong acid will open the ring, and the added polar surface area can cost permeability.",
+    "seen_in": "The taxanes carry one natively; otherwise it is a modern property-tuning building block rather than a scaffold."
+  },
   "example": {
     "name": "Paclitaxel",
     "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",

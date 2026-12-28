@@ -15,6 +15,14 @@
   "what_it_is": "An amide bearing a conjugated terminal vinyl group (C=C-C=O); the beta-carbon is electrophilic and undergoes Michael addition with soft nucleophiles.",
   "disambiguation": "vs a plain (saturated) amide: the acrylamide has the alpha,beta-C=C conjugated to the carbonyl, making it a Michael acceptor; a saturated propanamide is not electrophilic. vs acrylate (ester) / acrylic acid: same vinyl-carbonyl but O instead of N - the amide is the preferred targeted-covalent warhead for its tempered reactivity and stability. vs vinyl sulfone / cyanoacrylamide and other Michael acceptors: different electron-withdrawing group tunes reactivity (cyanoacrylamides can be reversible covalent).",
   "med_chem_notes": "Prototypical targeted covalent-inhibitor warhead: the beta-carbon forms a thioether with an active-site cysteine (irreversible, or reversible if alpha-cyano/substituted). Reactivity and off-target/glutathione liability are tuned by alpha/beta substitution and the attached heteroarene. Non-targeted/over-reactive acrylamides carry a genotoxicity tox flag, so selectivity for the proximal Cys is essential.",
+  "med_chem": {
+    "physical": "Neutral and planar; conjugation to the carbonyl is what makes the beta-carbon electrophilic.",
+    "binding": "It binds reversibly first and only then forms a thioether to an active-site cysteine - so potency depends on the non-covalent fit placing the warhead next to the right Cys.",
+    "metabolism": "Consumed by glutathione conjugation, which sets the off-target burden and, in practice, the dose.",
+    "use": "The prototypical targeted covalent warhead: irreversible by default, or reversible if alpha-cyano substituted. Reactivity is dialled in with alpha/beta substitution and the attached heteroarene.",
+    "watch": "Intrinsic reactivity has to stay low enough that selectivity comes from the binding rather than the electrophile; non-targeted or over-reactive acrylamides carry a genotoxicity flag.",
+    "seen_in": "Covalent kinase inhibitors - BTK (ibrutinib), EGFR (afatinib, osimertinib), KRAS G12C."
+  },
   "example": {
     "name": "Ibrutinib",
     "smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",

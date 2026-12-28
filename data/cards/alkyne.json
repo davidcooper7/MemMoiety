@@ -14,6 +14,14 @@
   "what_it_is": "A carbon-carbon triple bond; a terminal alkyne carries an acidic triple-bond C-H.",
   "disambiguation": "vs alkene: alkyne is a linear sp C#C, an alkene a bent sp2 C=C with non-acidic vinyl H. vs nitrile: nitrile is C#N, not C#C. A terminal alkyne (#C-H) differs from an internal alkyne (no acidic H) and is the click-chemistry (CuAAC) partner that gives 1,2,3-triazoles.",
   "med_chem_notes": "Terminal #C-H is weakly acidic (pKa ~25); a linear, small, rigid spacer and a click handle for triazole formation/bioconjugation. Metabolic liability: CYP can oxidize terminal alkynes to reactive ketene/oxirene species, giving mechanism-based (suicide) inhibition - classic for 17alpha-ethynyl steroids such as ethinylestradiol.",
+  "med_chem": {
+    "physical": "Linear, rigid and small. The terminal C-H is weakly acidic (pKa ~25) but is never ionized under physiological conditions.",
+    "binding": "Essentially a rigid lipophilic spacer: it holds two groups collinear at a fixed distance, which is hard to achieve any other way.",
+    "metabolism": "A real liability - CYP oxidizes terminal alkynes to reactive ketene and oxirene species, giving mechanism-based (suicide) inhibition.",
+    "use": "As a rigid linear spacer, and as the click (CuAAC) handle for building triazoles and for bioconjugation.",
+    "watch": "The suicide-inhibition route is classic for 17-alpha-ethynyl steroids such as ethinylestradiol. An internal alkyne loses the acidic C-H but not all of the risk.",
+    "seen_in": "EGFR inhibitors (erlotinib), ethynyl steroids, propargylamine MAO-B inhibitors."
+  },
   "example": {
     "name": "Erlotinib",
     "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",

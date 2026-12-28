@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic 5-membered ring with two nitrogens separated by one carbon (1,3): one N-H (pyrrole-type) and one =N- (pyridine-type).",
   "disambiguation": "Two N's at 1,3 (one carbon between on the short side) = imidazole. Two N's adjacent (1,2) = pyrazole. It is the histidine side-chain ring.",
   "med_chem_notes": "Amphoteric: the pyridine-type N is a good H-bond acceptor and a weak base (pKaH ~7, often partly protonated in vivo); the N-H is a donor. The unhindered pyridine-type N coordinates CYP heme iron — the basis of the azole antifungals (ketoconazole) and a common CYP-inhibition (drug-interaction) liability.",
+  "med_chem": {
+    "physical": "Amphoteric. The pyridine-type N is a weak base, pKaH ~7, so an imidazole is appreciably protonated at physiological pH and its charge state shifts with local pH; the N-H is a weak acid.",
+    "binding": "Donor and acceptor at once - the pattern histidine exploits in catalytic triads and in metal coordination.",
+    "metabolism": "The unhindered pyridine-type N coordinates CYP heme iron.",
+    "use": "Reach for it when you want a pH-sensitive, partly charged aromatic, or deliberately as a heme binder.",
+    "watch": "That same heme affinity is the commonest cause of CYP inhibition in a series - the basis of the azole antifungals, and an unwanted liability everywhere else. Hindering the pyridine-type N blunts it.",
+    "seen_in": "Azole antifungals (ketoconazole), nitroimidazole antimicrobials, H2 antagonists, angiotensin receptor blockers."
+  },
   "example": {
     "name": "Metronidazole",
     "smiles": "Cc1ncc(n1CCO)[N+](=O)[O-]",

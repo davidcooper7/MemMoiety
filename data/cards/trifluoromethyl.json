@@ -12,6 +12,14 @@
   "what_it_is": "A methyl group with all three hydrogens replaced by fluorine (-CF3), bonded directly to a carbon or aryl ring.",
   "disambiguation": "vs trifluoromethoxy (-OCF3: an oxygen links the CF3 to the ring, raising lipophilicity and changing electronics/conformation), difluoromethyl (-CF2H, which IS a weak H-bond donor), and pentafluorosulfanyl (-SF5, bulkier and more strongly withdrawing). The key contrast is direct C-CF3 versus O-CF3.",
   "med_chem_notes": "Strongly electron-withdrawing (-I) and lipophilic (raises logP/logD); metabolically robust, so it is used to block oxidative soft spots and to tune pKa and potency; it is NOT an H-bond donor (unlike CF2H).",
+  "med_chem": {
+    "physical": "Strongly electron-withdrawing (-I) and lipophilic, adding roughly 0.9 to logP (Hansch pi ~0.88). It lowers the pKa of nearby acids and amines.",
+    "binding": "Not an H-bond donor, unlike CF2H, and at best a very weak acceptor. It earns its place by filling a lipophilic pocket and by its electronic pull.",
+    "metabolism": "Essentially inert to CYP - the C-F bonds do not oxidize, which is the whole point.",
+    "use": "The standard way to cap an oxidative soft spot - a labile methyl, or an exposed para position - while tuning pKa and adding lipophilicity.",
+    "watch": "Each CF3 adds real lipophilicity and molecular weight; stacking several is an easy route to a greasy, insoluble molecule.",
+    "seen_in": "COX-2 inhibitors, SSRIs, DPP-4 inhibitors - one of the most common substituents in modern drugs."
+  },
   "example": {
     "name": "Celecoxib",
     "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",

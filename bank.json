@@ -78,6 +78,14 @@
     "what_it_is": "An amide bearing a conjugated terminal vinyl group (C=C-C=O); the beta-carbon is electrophilic and undergoes Michael addition with soft nucleophiles.",
     "disambiguation": "vs a plain (saturated) amide: the acrylamide has the alpha,beta-C=C conjugated to the carbonyl, making it a Michael acceptor; a saturated propanamide is not electrophilic. vs acrylate (ester) / acrylic acid: same vinyl-carbonyl but O instead of N - the amide is the preferred targeted-covalent warhead for its tempered reactivity and stability. vs vinyl sulfone / cyanoacrylamide and other Michael acceptors: different electron-withdrawing group tunes reactivity (cyanoacrylamides can be reversible covalent).",
     "med_chem_notes": "Prototypical targeted covalent-inhibitor warhead: the beta-carbon forms a thioether with an active-site cysteine (irreversible, or reversible if alpha-cyano/substituted). Reactivity and off-target/glutathione liability are tuned by alpha/beta substitution and the attached heteroarene. Non-targeted/over-reactive acrylamides carry a genotoxicity tox flag, so selectivity for the proximal Cys is essential.",
+    "med_chem": {
+      "physical": "Neutral and planar; conjugation to the carbonyl is what makes the beta-carbon electrophilic.",
+      "binding": "It binds reversibly first and only then forms a thioether to an active-site cysteine - so potency depends on the non-covalent fit placing the warhead next to the right Cys.",
+      "metabolism": "Consumed by glutathione conjugation, which sets the off-target burden and, in practice, the dose.",
+      "use": "The prototypical targeted covalent warhead: irreversible by default, or reversible if alpha-cyano substituted. Reactivity is dialled in with alpha/beta substitution and the attached heteroarene.",
+      "watch": "Intrinsic reactivity has to stay low enough that selectivity comes from the binding rather than the electrophile; non-targeted or over-reactive acrylamides carry a genotoxicity flag.",
+      "seen_in": "Covalent kinase inhibitors - BTK (ibrutinib), EGFR (afatinib, osimertinib), KRAS G12C."
+    },
     "example": {
       "name": "Ibrutinib",
       "smiles": "C=CC(=O)N1CCC[C@@H](n2nc(-c3ccc(Oc4ccccc4)cc3)c3c(N)ncnc32)C1",
@@ -247,6 +255,14 @@
     "what_it_is": "A carbon-carbon triple bond; a terminal alkyne carries an acidic triple-bond C-H.",
     "disambiguation": "vs alkene: alkyne is a linear sp C#C, an alkene a bent sp2 C=C with non-acidic vinyl H. vs nitrile: nitrile is C#N, not C#C. A terminal alkyne (#C-H) differs from an internal alkyne (no acidic H) and is the click-chemistry (CuAAC) partner that gives 1,2,3-triazoles.",
     "med_chem_notes": "Terminal #C-H is weakly acidic (pKa ~25); a linear, small, rigid spacer and a click handle for triazole formation/bioconjugation. Metabolic liability: CYP can oxidize terminal alkynes to reactive ketene/oxirene species, giving mechanism-based (suicide) inhibition - classic for 17alpha-ethynyl steroids such as ethinylestradiol.",
+    "med_chem": {
+      "physical": "Linear, rigid and small. The terminal C-H is weakly acidic (pKa ~25) but is never ionized under physiological conditions.",
+      "binding": "Essentially a rigid lipophilic spacer: it holds two groups collinear at a fixed distance, which is hard to achieve any other way.",
+      "metabolism": "A real liability - CYP oxidizes terminal alkynes to reactive ketene and oxirene species, giving mechanism-based (suicide) inhibition.",
+      "use": "As a rigid linear spacer, and as the click (CuAAC) handle for building triazoles and for bioconjugation.",
+      "watch": "The suicide-inhibition route is classic for 17-alpha-ethynyl steroids such as ethinylestradiol. An internal alkyne loses the acidic C-H but not all of the risk.",
+      "seen_in": "EGFR inhibitors (erlotinib), ethynyl steroids, propargylamine MAO-B inhibitors."
+    },
     "example": {
       "name": "Erlotinib",
       "smiles": "COCCOC1=C(C=C2C(=C1)C(=NC=N2)NC3=CC=CC(=C3)C#C)OCCOC",
@@ -280,6 +296,14 @@
     "what_it_is": "A carbonyl carbon bonded to nitrogen (R-C(=O)-NR2).",
     "disambiguation": "vs ester (-O-R instead of -N<; ester is far more hydrolytically labile); vs amine (no carbonyl -- an amine N is basic, an amide N is not); vs carbamate (N-C(=O)-O, both N and O on the carbonyl); vs urea (two N on one carbonyl). The amide N lone pair is delocalized into the C=O, giving partial C-N double-bond character (restricted rotation, ~15-20 kcal/mol barrier -> cis/trans conformers).",
     "med_chem_notes": "Planar; the C=O is a strong H-bond acceptor and the N-H a strong donor. The N is essentially non-basic (protonates on O; pKaH ~0) and the N-H is only weakly acidic (pKa ~17-18). Generally metabolically robust vs esters, though amidases/proteases can cleave; the dominant linkage in peptides.",
+    "med_chem": {
+      "physical": "Planar and neutral right across the physiological range. The nitrogen is essentially non-basic (it protonates on oxygen, pKaH ~0) and the N-H only weakly acidic (pKa ~17-18), so an amide adds polarity without adding charge.",
+      "binding": "The C=O is a strong H-bond acceptor and the N-H a strong donor. That donor/acceptor pair is what makes amides the backbone of peptide recognition and a staple of kinase hinge binding.",
+      "metabolism": "Robust compared with the corresponding ester, but amidases and proteases still cleave it - most readily when the amide is small, unhindered or peptide-like.",
+      "use": "The default way to join two fragments: easy to make, conformationally restrained, and far tougher than an ester.",
+      "watch": "Planarity costs a rotatable bond but also locks geometry. A secondary amide carries an N-H that can cost permeability, which is why medicinal chemists N-methylate it or swap it for a heterocycle.",
+      "seen_in": "Everywhere - the most common linkage in marketed drugs. Peptides and peptidomimetics, local anaesthetics, statins."
+    },
     "example": {
       "name": "Paracetamol",
       "smiles": "CC(=O)Nc1ccc(O)cc1",
@@ -452,6 +476,14 @@
     "what_it_is": "An amino group (-NH2/-NHR/-NR2) attached directly to an aromatic (benzene) ring.",
     "disambiguation": "vs aliphatic amine (the aniline N lone pair conjugates into the ring, so aniline is ~10^6x less basic -- conjugate-acid pKaH ~4.6 vs ~10.6 for an alkylamine); vs benzylamine (a CH2 spacer restores full aliphatic-amine basicity and is NOT an aniline); vs amide. Ring substituents tune basicity (EWG lowers, EDG raises).",
     "med_chem_notes": "Weakly basic (pKaH ~4.6), so largely neutral at pH 7.4. A well-known metabolic/tox liability: CYP N-oxidation to hydroxylamines/nitroso species and oxidation to reactive quinone-imines -> idiosyncratic toxicity; anilines are a common structural alert. Moderate H-bond donor.",
+    "med_chem": {
+      "physical": "Weakly basic, pKaH ~4.6: the lone pair is delocalized into the ring, so an aniline is neutral at pH 7.4 - quite unlike an aliphatic amine.",
+      "binding": "Moderate H-bond donor at N-H; the nitrogen conjugates into the ring and makes it electron-rich.",
+      "metabolism": "CYP N-oxidation to hydroxylamines and nitroso species, plus ring oxidation to quinone-imines.",
+      "use": "A cheap way to put a donor on an aromatic and raise its electron density - though in practice it is usually acylated to the far safer anilide.",
+      "watch": "One of the best-known structural alerts: reactive metabolites from anilines are linked to idiosyncratic hepatotoxicity, methaemoglobinaemia and haptenation. Flanking substituents or acylation blunt it.",
+      "seen_in": "Sulfonamide antibacterials, local anaesthetics, and kinase inhibitors - usually as the anilide or a hindered aniline."
+    },
     "example": {
       "name": "Procaine",
       "smiles": "CCN(CC)CCOC(=O)c1ccc(N)cc1",
@@ -1147,6 +1179,14 @@
     "what_it_is": "R-B(OH)2: a trivalent, sp2 boron bearing two hydroxyls, with an empty p-orbital that makes the boron a Lewis acid.",
     "disambiguation": "The free acid B(OH)2 versus a boronic ESTER/boronate (B(OR)2, e.g. the pinacol boronate used in Suzuki coupling). Boron, not carbon, is the central atom - contrast a carboxylic acid, where C is central, and a phosphonate, where P is. On binding a nucleophile the sp2 boron becomes a tetrahedral, anionic sp3 boronate; phenylboronic acid pKa ~8.8 for that ionization (alkylboronic acids are typically higher).",
     "med_chem_notes": "Reversible covalent warhead: the empty p-orbital traps catalytic Ser/Thr hydroxyls and active-site nucleophiles (proteasome inhibitors bortezomib and ixazomib; beta-lactamase inhibitor vaborbactam) and forms reversible esters with 1,2-diols. phenylboronic acid pKa ~8.8 (alkyl differs). Can be oxidized to the phenol; H-bond donor via OH.",
+    "med_chem": {
+      "physical": "Trigonal sp2 boron with an empty p-orbital, so it is a Lewis acid. Phenylboronic acid pKa ~8.8, meaning a useful fraction sits as the tetrahedral anionic boronate near physiological pH.",
+      "binding": "A reversible covalent warhead: the empty p-orbital traps a catalytic serine or threonine hydroxyl, and it forms reversible cyclic esters with 1,2-diols. The hydroxyls also donate H-bonds.",
+      "metabolism": "Oxidizable to the corresponding phenol or alcohol; protodeboronation is the other decomposition route.",
+      "use": "Reach for it when you want covalent potency that stays reversible - the boron tunes in and out rather than committing the way an acrylamide does.",
+      "watch": "Diol binding makes it promiscuous for sugars and catechols, and formulation stability needs care.",
+      "seen_in": "Proteasome inhibitors (bortezomib, ixazomib) and beta-lactamase inhibitors (vaborbactam)."
+    },
     "example": {
       "name": "Bortezomib",
       "smiles": "CC(C)C[C@H](NC(=O)[C@H](Cc1ccccc1)NC(=O)c1cnccn1)B(O)O",
@@ -1316,6 +1356,14 @@
     "what_it_is": "A carbonyl carbon bearing a hydroxyl (-C(=O)OH); the acyl-hydroxyl group that ionizes to a resonance-stabilized carboxylate.",
     "disambiguation": "vs ester (-C(=O)OR: O-alkyl instead of O-H, not ionizable), amide (-C(=O)NR2), carbonate (O-C(=O)-O), carbamate (N-C(=O)-O). Its free, ionizable O-H (pKa ~4-5) and anionic carboxylate set it apart; vs the stronger sulfonic/phosphonic acids and vs hydroxamic acid (-C(=O)NHOH). Tetrazole and acylsulfonamide are classic carboxylate bioisosteres.",
     "med_chem_notes": "Acidic (pKa ~4-5), anionic at physiological pH; strong H-bond donor and acceptor that boosts solubility but hurts passive permeability; liabilities include acyl glucuronidation (reactive metabolites) and high plasma-protein binding; often swapped for bioisosteres (tetrazole, acylsulfonamide, oxadiazolone).",
+    "med_chem": {
+      "physical": "pKa ~4-5, so essentially fully ionized and anionic at pH 7.4.",
+      "binding": "Strong H-bond donor and acceptor; as the carboxylate it makes salt bridges to arginine and lysine side chains.",
+      "metabolism": "Acyl glucuronidation is the main route, and it generates reactive acyl glucuronides that can haptenate protein.",
+      "use": "Raises aqueous solubility and supplies an ionic anchor. When the charge costs too much permeability, swap it for a bioisostere - tetrazole, acyl sulfonamide or oxadiazolone.",
+      "watch": "The permanent negative charge blocks passive permeability and CNS exposure and drives high plasma-protein binding; reactive acyl glucuronides are an idiosyncratic-toxicity flag.",
+      "seen_in": "NSAIDs, statins, penicillins and cephalosporins, prostaglandin analogues, ACE inhibitors."
+    },
     "example": {
       "name": "Ibuprofen",
       "smiles": "CC(C)Cc1ccc(C(C)C(=O)O)cc1",
@@ -1526,6 +1574,14 @@
     "what_it_is": "A benzene ring fused to a 2-pyranone - a six-membered alpha,beta-unsaturated lactone with the carbonyl at position 2, adjacent to the ring oxygen.",
     "disambiguation": "vs chromone (4H-chromen-4-one): chromone's carbonyl is at C4 (a gamma-pyranone / vinylogous ester, the flavone core); coumarin's is at C2 (alpha-pyranone, next to O1). vs chroman/2H-chromene: no carbonyl. vs flavone/isoflavone: chromones bearing aryl at C2/C3. The 4-hydroxycoumarin subclass (warfarin) is an acidic enol (pKa ~5).",
     "med_chem_notes": "The lactone is hydrolyzable. 4-Hydroxycoumarins (warfarin and related vitamin-K-epoxide-reductase antagonists) are acidic (enol pKa ~5) and anionic at physiological pH. Coumarins are common fluorophores; furocoumarins/psoralens are phototoxic. The ring is a mild alpha,beta-unsaturated (Michael-acceptor) lactone.",
+    "med_chem": {
+      "physical": "Neutral as the parent lactone. The 4-hydroxycoumarins are acidic - enol pKa ~5 - and anionic at pH 7.4.",
+      "binding": "The lactone carbonyl is an acceptor; in the 4-hydroxy series the enolate is the anionic recognition element.",
+      "metabolism": "The lactone is hydrolyzable, and coumarin itself is extensively oxidized (7-hydroxylation by CYP2A6).",
+      "use": "A flat, fused, synthetically cheap scaffold - and a workhorse fluorophore.",
+      "watch": "A mild alpha,beta-unsaturated (Michael-acceptor) lactone. Furocoumarins and psoralens are phototoxic, and some are CYP3A4 mechanism-based inactivators.",
+      "seen_in": "Vitamin-K-epoxide-reductase antagonist anticoagulants (warfarin, acenocoumarol); widely used as fluorescent probes."
+    },
     "example": {
       "name": "Warfarin",
       "smiles": "CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",
@@ -1646,6 +1702,14 @@
     "what_it_is": "A three-membered saturated all-carbon ring.",
     "disambiguation": "vs cyclobutane: cyclopropane is the smaller 3-ring (internal angles ~60 deg, highest ring strain); cyclobutane is the 4-ring. vs epoxide and aziridine: those are the 3-ring analogs with one carbon replaced by O or N, whereas cyclopropane is all-carbon. Its bent C-C 'banana' bonds give partial pi character, so a cyclopropyl can conjugate with an adjacent pi system in a way an ordinary alkyl cannot.",
     "med_chem_notes": "High ring strain (~27 kcal/mol) and conformational rigidity; used to lock geometry and add 3D/sp3 character. Lipophilicity roughly like isopropyl but far more rigid, and it can tune the pKa/reactivity of attached groups. Common in kinase inhibitors and in fluoroquinolone antibacterials (N-cyclopropyl). Generally metabolically robust, though the ring can be oxidatively opened in some scaffolds.",
+    "med_chem": {
+      "physical": "Lipophilicity close to isopropyl but far more rigid. The bent 'banana' bonds give partial pi character, so a cyclopropyl conjugates with an adjacent pi system and can tune the pKa of what it carries.",
+      "binding": "No H-bonding of its own: it works by filling a small lipophilic pocket and by fixing the geometry of its substituents.",
+      "metabolism": "Generally robust, though the strained ring can be oxidatively opened in some scaffolds, and cyclopropylamines are a known mechanism-based-inactivation motif.",
+      "use": "Lock a conformation, add sp3 character, or replace a flexible alkyl with something the same size that cannot rotate.",
+      "watch": "High ring strain (~27 kcal/mol) is chemically well tolerated, but it does make some ring-opening pathways accessible.",
+      "seen_in": "Fluoroquinolone antibacterials (N-cyclopropyl), kinase inhibitors, NNRTIs."
+    },
     "example": {
       "name": "Ciprofloxacin",
       "smiles": "C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O",
@@ -2389,6 +2453,14 @@
     "what_it_is": "Aromatic 5-membered ring with two nitrogens separated by one carbon (1,3): one N-H (pyrrole-type) and one =N- (pyridine-type).",
     "disambiguation": "Two N's at 1,3 (one carbon between on the short side) = imidazole. Two N's adjacent (1,2) = pyrazole. It is the histidine side-chain ring.",
     "med_chem_notes": "Amphoteric: the pyridine-type N is a good H-bond acceptor and a weak base (pKaH ~7, often partly protonated in vivo); the N-H is a donor. The unhindered pyridine-type N coordinates CYP heme iron — the basis of the azole antifungals (ketoconazole) and a common CYP-inhibition (drug-interaction) liability.",
+    "med_chem": {
+      "physical": "Amphoteric. The pyridine-type N is a weak base, pKaH ~7, so an imidazole is appreciably protonated at physiological pH and its charge state shifts with local pH; the N-H is a weak acid.",
+      "binding": "Donor and acceptor at once - the pattern histidine exploits in catalytic triads and in metal coordination.",
+      "metabolism": "The unhindered pyridine-type N coordinates CYP heme iron.",
+      "use": "Reach for it when you want a pH-sensitive, partly charged aromatic, or deliberately as a heme binder.",
+      "watch": "That same heme affinity is the commonest cause of CYP inhibition in a series - the basis of the azole antifungals, and an unwanted liability everywhere else. Hindering the pyridine-type N blunts it.",
+      "seen_in": "Azole antifungals (ketoconazole), nitroimidazole antimicrobials, H2 antagonists, angiotensin receptor blockers."
+    },
     "example": {
       "name": "Metronidazole",
       "smiles": "Cc1ncc(n1CCO)[N+](=O)[O-]",
@@ -2589,6 +2661,14 @@
     "what_it_is": "A benzene ring fused to a pyrrole ring; the five-membered ring carries a pyrrole-type N-H whose lone pair is part of the aromatic system.",
     "disambiguation": "vs benzofuran (O in place of N-H) and benzothiophene (S in place of N-H); vs indazole (the five-ring has two adjacent N, i.e. benzo-fused pyrazole, whereas indole has one N); vs isoindole (benzo[c], N at the other five-ring position); vs indoline (2,3-dihydro, non-aromatic five-ring). The N-H is a weak H-bond donor and is NOT basic.",
     "med_chem_notes": "Privileged, tryptamine-derived scaffold (serotonin, many CNS drugs). N-H is a weak H-bond donor, not a base; C3 is the most nucleophilic/electron-rich position and a common site of oxidative metabolism and potential reactive-metabolite liability.",
+    "med_chem": {
+      "physical": "Electron-rich (pi-excessive) and neutral: the N-H lone pair is part of the aromatic sextet, so indole is not a base.",
+      "binding": "The N-H is a weak H-bond donor, and the flat electron-rich face stacks well.",
+      "metabolism": "C3 is the most nucleophilic position and the usual site of oxidation, with reactive-metabolite potential; C2 and the benzo ring are secondary.",
+      "use": "A privileged, tryptamine-derived scaffold - the natural starting point for anything aimed at serotonin receptors or transporters.",
+      "watch": "Electron-rich aromatics oxidize readily; substituting C3 is the usual fix.",
+      "seen_in": "Triptans and other serotonergic CNS drugs, NSAIDs (indomethacin), 5-HT3 antagonists."
+    },
     "example": {
       "name": "Sumatriptan",
       "smiles": "CNS(=O)(=O)Cc1ccc2[nH]cc(CCN(C)C)c2c1",
@@ -3047,6 +3127,14 @@
     "what_it_is": "A six-membered saturated ring with an oxygen and a nitrogen 1,4 (para) to each other.",
     "disambiguation": "vs piperazine: piperazine swaps the O for a second N, making it a basic, H-bond-rich diamine; morpholine has only one basic center. vs piperidine: piperidine is all-carbon except the one N (and is ~2-3 pKa units more basic). vs thiomorpholine: S in place of O. The ring O inductively lowers the N's basicity.",
     "med_chem_notes": "The ring N is only weakly basic, pKaH ~8.4 (the beta-oxygen drops it ~2.5 units below piperidine ~11). Very common solubilizing group; the ring O is a weak H-bond acceptor. Metabolic soft spots alpha to O and N (ring-opening, N-dealkylation). An N-aryl morpholine N is much less basic still.",
+    "med_chem": {
+      "physical": "Weakly basic, pKaH ~8.4 - the beta-oxygen pulls it about 2.5 units below piperidine (~11). An N-aryl morpholine is much less basic still.",
+      "binding": "The ring oxygen is a weak H-bond acceptor; in the PI3K and mTOR inhibitors it is that oxygen which makes the hinge contact.",
+      "metabolism": "Soft spots alpha to both the oxygen and the nitrogen - ring-opening and N-dealkylation.",
+      "use": "The solubilizing group to choose when a piperazine or piperidine would be too basic: it adds polarity while leaving the amine mostly neutral at pH 7.4.",
+      "watch": "Lower basicity means less hERG risk than piperazine, but the alpha-oxidation liability is real.",
+      "seen_in": "PI3K/mTOR inhibitors, oxazolidinone antibacterials, NK1 antagonists, EGFR inhibitors."
+    },
     "example": {
       "name": "Linezolid",
       "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",
@@ -3400,6 +3488,14 @@
     "what_it_is": "A four-membered saturated ring with a single oxygen.",
     "disambiguation": "vs epoxide: epoxide is the strained, electrophilic 3-membered O ring; oxetane is one atom larger, stable and non-electrophilic. vs azetidine: azetidine is the 4-membered N ring. vs oxolane/THF: 5-membered O ring. A 3,3-disubstituted oxetane mimics a carbonyl or a gem-dimethyl group.",
     "med_chem_notes": "Stable and non-electrophilic (unlike epoxide). Ring O is a modest H-bond acceptor. 3,3-Disubstituted oxetane is a popular metabolically robust bioisostere for a carbonyl or gem-dimethyl that lowers logP and raises sp3 character; an oxetan-3-yl on an amine lowers that amine's basicity.",
+    "med_chem": {
+      "physical": "Compact, polar and neutral. It lowers logP relative to the gem-dimethyl or carbonyl it replaces and raises Fsp3.",
+      "binding": "The ring oxygen is a modest H-bond acceptor, geometrically close to a carbonyl oxygen.",
+      "metabolism": "Stable and non-electrophilic, unlike the three-membered epoxide - the ring survives where an ester or ketone would not.",
+      "use": "A 3,3-disubstituted oxetane is a metabolically robust replacement for a carbonyl or gem-dimethyl that cuts lipophilicity; an oxetan-3-yl on an amine drops that amine's basicity by about 2-3 units.",
+      "watch": "Strong acid will open the ring, and the added polar surface area can cost permeability.",
+      "seen_in": "The taxanes carry one natively; otherwise it is a modern property-tuning building block rather than a scaffold."
+    },
     "example": {
       "name": "Paclitaxel",
       "smiles": "CC(=O)O[C@H]1C(=O)[C@@]2(C)[C@H]([C@H](OC(=O)c3ccccc3)[C@]3(O)C[C@H](OC(=O)[C@H](O)[C@@H](NC(=O)c4ccccc4)c4ccccc4)C(C)=C1C3(C)C)[C@]1(OC(C)=O)CO[C@@H]1C[C@@H]2O",
@@ -3558,6 +3654,14 @@
     "what_it_is": "A hydroxyl group bonded directly to an aromatic (benzene) ring (Ar-OH).",
     "disambiguation": "vs aliphatic alcohol (R-OH, pKa ~16): phenol's OH is on an aromatic ring and far more acidic (pKa ~10) because the phenolate is resonance-stabilized. vs enol: an enol OH sits on a C=C in equilibrium with a carbonyl, whereas phenol's 'enol' is locked aromatic and stable. vs catechol/resorcinol/hydroquinone: the di-hydroxybenzenes - catechol in particular is a metal chelator and metabolic liability. vs carboxylic acid: both acidic, but phenol lacks the C=O and is ~5 pKa units less acidic.",
     "med_chem_notes": "Acidic OH (pKa ~10; partly ionized near pH 7.4 when electron-poor); strong H-bond donor and acceptor. Major metabolic site - rapid phase II glucuronidation/sulfation (clearance liability) and possible reactive quinone / quinone-methide formation (tox flag for electron-rich or para-substituted phenols). Often masked as an ether or prodrug to improve PK.",
+    "med_chem": {
+      "physical": "Acidic OH, pKa ~10, so mostly neutral at pH 7.4 but appreciably ionized when the ring is electron-poor.",
+      "binding": "A strong H-bond donor and acceptor in a single atom - often the most important contact on a molecule.",
+      "metabolism": "A major clearance liability: rapid phase II glucuronidation and sulfation, and for electron-rich or para-substituted phenols, oxidation to reactive quinones and quinone methides.",
+      "use": "Keep it when the donor/acceptor contact is essential; otherwise mask it as an ether or a prodrug ester so it survives first pass.",
+      "watch": "Conjugative clearance is fast enough to dominate the PK, and quinone/quinone-methide formation is a genuine tox flag.",
+      "seen_in": "Opioids (morphine), catecholamine-derived agents, paracetamol, many natural-product-derived drugs."
+    },
     "example": {
       "name": "Propofol",
       "smiles": "CC(C)c1cccc(C(C)C)c1O",
@@ -3659,6 +3763,14 @@
     "what_it_is": "An ester of phosphoric acid — a tetrahedral P(V) centre with one P=O and three P–O single bonds, at least one of which is esterified to carbon.",
     "disambiguation": "Replacing one P–O with a P–C bond gives a phosphonate (non-hydrolysable by phosphatases, more metabolically stable); replacing a P–O with P–N gives a phosphoramidate. Different from a sulfate ester, where a tetrahedral sulfur carries two S=O and only two single-bonded O's. A phosphate monoester has two ionizable OH (pKa ~1 and ~6–7), so it is dianionic at pH 7.4.",
     "med_chem_notes": "Highly polar/dianionic at physiological pH → poor passive permeability and oral exposure, so phosphates are usually solubilizing prodrugs cleaved by alkaline phosphatase, or are masked (e.g. ProTide/phosphoramidate) for cell entry. Substrate/handle for kinases and phosphatases; metabolically labile.",
+    "med_chem": {
+      "physical": "Two ionizable hydroxyls (pKa ~1 and ~6-7), so a phosphate monoester is dianionic at pH 7.4 - about as polar as a drug-like group gets.",
+      "binding": "The dianion makes strong salt bridges and is the recognition element for kinases, phosphatases and phosphate-binding pockets.",
+      "metabolism": "Cleaved by alkaline phosphatase, rapidly and essentially quantitatively - which is exactly what makes it a useful prodrug handle.",
+      "use": "Almost always a solubilizing prodrug of an alcohol or phenol, released by phosphatase. For intracellular delivery the charge is masked instead, as a ProTide.",
+      "watch": "The dianion kills passive permeability and oral exposure, so a phosphate is rarely the final drug - it is a delivery device.",
+      "seen_in": "Water-soluble IV prodrugs (fosphenytoin), nucleotide antivirals and antimetabolites."
+    },
     "example": {
       "name": "Fosphenytoin",
       "smiles": "C1=CC=C(C=C1)C2(C(=O)N(C(=O)N2)COP(=O)(O)O)C3=CC=CC=C3",
@@ -3860,6 +3972,14 @@
     "what_it_is": "A six-membered saturated ring with two nitrogens at the 1,4 (para) positions.",
     "disambiguation": "vs morpholine: morpholine has one N and one O; piperazine's second N makes it a basic, H-bond-rich diamine. vs pyrazine: pyrazine is the aromatic 1,4-diazine. vs homopiperazine (1,4-diazepane): 7-membered. vs piperidine: one N. The two 1,4 nitrogens are two separate basic sites.",
     "med_chem_notes": "Two basic amines that depress each other: parent pKaH ~9.8 and ~5.6. Workhorse solubilizing and linker group spacing two pharmacophores. In an N-aryl piperazine the aryl-bound N is weakly basic (aniline-like) while the distal N stays basic (~8-9). N-dealkylation is a metabolic liability.",
+    "med_chem": {
+      "physical": "Two basic amines that depress each other: parent pKaH ~9.8 and ~5.6. In an N-aryl piperazine the aryl-bound N is aniline-like and weakly basic while the distal N stays basic (~8-9) and is cationic at pH 7.4.",
+      "binding": "The protonated distal N is a cation for an aspartate salt bridge - the standard contact at aminergic GPCRs.",
+      "metabolism": "N-dealkylation is the main liability; the ring can also oxidize to a lactam.",
+      "use": "The workhorse solubilizing group and rigid spacer: it holds two pharmacophores a defined distance apart and supplies a basic centre for free.",
+      "watch": "That basic centre is also the classic hERG pharmacophore - a lipophilic cation is exactly what the channel likes.",
+      "seen_in": "Antipsychotics and other aminergic CNS drugs, fluoroquinolone antibacterials, PDE5 inhibitors."
+    },
     "example": {
       "name": "Sildenafil",
       "smiles": "CCCc1nn(C)c2c(=O)[nH]c(-c3cc(S(=O)(=O)N4CCN(C)CC4)ccc3OCC)nc12",
@@ -4196,6 +4316,14 @@
     "what_it_is": "Benzene with one ring CH replaced by N; aromatic six-membered ring whose N lone pair sits in an in-plane sp2 orbital and is not part of the aromatic sextet.",
     "disambiguation": "One ring N only: vs pyrimidine (N at 1,3), pyridazine (adjacent N at 1,2), pyrazine (N at 1,4), 1,3,5-triazine (three N). vs pyrrole: pyridine's lone pair is in-plane (not donated to the ring), so pyridine is pi-deficient and basic (pKaH ~5.2), whereas pyrrole donates its N lone pair into the ring, making it pi-excessive and non-basic.",
     "med_chem_notes": "Weakly basic (pKaH ~5.2) and a good in-plane H-bond acceptor at N; pi-deficient relative to benzene; improves aqueous solubility. The N lone pair can coordinate CYP heme iron, a recognised source of CYP inhibition and drug-drug interactions, and the ring can undergo N-oxidation. At pKaH ~5.2 the ring is largely neutral at physiological pH, so pyridine alone is not the basic centre that drives hERG binding.",
+    "med_chem": {
+      "physical": "Weakly basic, pKaH ~5.2, so largely neutral at pH 7.4. pi-deficient relative to benzene and markedly more soluble.",
+      "binding": "The in-plane sp2 lone pair is a good, strongly directional H-bond acceptor - a standard kinase hinge acceptor.",
+      "metabolism": "Ring N-oxidation, and the lone pair coordinates CYP heme iron.",
+      "use": "The default way to put polarity and solubility into a flat aromatic without adding a formal charge.",
+      "watch": "Heme coordination makes pyridines a recognised source of CYP inhibition and drug-drug interactions. At pKaH ~5.2 the ring is neutral at physiological pH, so it is not the basic centre that drives hERG binding.",
+      "seen_in": "Kinase inhibitors (imatinib), antitubercular agents, nicotinic ligands."
+    },
     "example": {
       "name": "Isoniazid",
       "smiles": "NNC(=O)c1ccncc1",
@@ -4507,6 +4635,14 @@
     "what_it_is": "Naphthalene with one ring CH replaced by N at the 1-position (benzo-fused pyridine); the N keeps an in-plane, basic lone pair.",
     "disambiguation": "vs isoquinoline (N at the 2-position; quinoline's N is at 1, adjacent to the ring-fusion carbon). vs quinazoline (two N at 1,3), quinoxaline (two N at 1,4), cinnoline (two adjacent N at 1,2). vs indole, whose N sits in a five-membered ring and is an N-H donor; quinoline is all six-membered with a basic, acceptor N (pKaH ~4.9).",
     "med_chem_notes": "Basic N (pKaH ~4.9) and H-bond acceptor; pi-deficient like pyridine; the N can chelate metal ions. A classic antiparasitic and antibacterial scaffold: chloroquine and quinine carry the aromatic ring, and montelukast and bedaquiline are modern examples. Note that the fluoroquinolone antibacterials are 4-quinolones, the 4-oxo-1,4-dihydro form, not this fully aromatic parent.",
+    "med_chem": {
+      "physical": "Basic N, pKaH ~4.9, so largely neutral at pH 7.4; pi-deficient like pyridine but considerably more lipophilic.",
+      "binding": "In-plane H-bond acceptor at nitrogen, which can also chelate metal ions; the flat bicycle stacks and intercalates.",
+      "metabolism": "Benzo-ring hydroxylation and N-oxidation.",
+      "use": "A large, flat, lipophilic aromatic carrying a single acceptor - good for crossing membranes and for accumulating in acidic compartments.",
+      "watch": "Flat lipophilic bicycles bring promiscuity and phototoxicity risk. Do not confuse it with the 4-quinolone of the fluoroquinolones, which is a different oxidation state.",
+      "seen_in": "Antimalarials (chloroquine, quinine), antitubercular agents (bedaquiline), leukotriene antagonists (montelukast)."
+    },
     "example": {
       "name": "Chloroquine",
       "smiles": "CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12",
@@ -4855,6 +4991,14 @@
     "what_it_is": "A sulfonyl group (S bearing two S=O bonds) bonded to a nitrogen: R-SO2-NR'R''.",
     "disambiguation": "Two S=O bonds + N = sulfonamide. Two S=O bonds + C on both sides = sulfone. One S=O = sulfoxide. SO2 bonded to O (not N) = sulfonate ester.",
     "med_chem_notes": "Tetrahedral SO2 is a strong H-bond acceptor; the N-H is a donor and mildly acidic. A primary sulfonamide (-SO2NH2) is a zinc-binding warhead for carbonic anhydrase. Source of the 'sulfa' cross-reactivity class.",
+    "med_chem": {
+      "physical": "Tetrahedral at sulfur and strongly polar. The N-H is mildly acidic - around pKa 10 for a simple aryl sulfonamide, lower when the nitrogen is acylated or the ring is electron-poor.",
+      "binding": "The SO2 is a strong H-bond acceptor with two lone-pair-bearing oxygens, and the N-H a donor. A primary -SO2NH2 is a zinc-binding warhead.",
+      "metabolism": "Generally robust: the S(VI) centre is not a soft spot, so metabolism usually happens elsewhere on the molecule.",
+      "use": "A rigid, polar connector that brings its own donor/acceptor pair - and the canonical zinc binder for carbonic anhydrase.",
+      "watch": "Origin of the 'sulfa' cross-reactivity class; the acidic N-H can also push plasma-protein binding up.",
+      "seen_in": "Carbonic-anhydrase inhibitors, loop and thiazide diuretics, COX-2 inhibitors, sulfonylurea antidiabetics."
+    },
     "example": {
       "name": "Celecoxib",
       "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
@@ -5353,6 +5497,14 @@
     "what_it_is": "Aromatic 5-membered ring with one carbon and four nitrogens.",
     "disambiguation": "Four N's + one C = tetrazole (the maximum-N azole short of pentazole). Three N's = triazole; two N's = imidazole/pyrazole.",
     "med_chem_notes": "The classic carboxylic-acid bioisostere: the NH is acidic (pKa ~4.9, close to -COOH) but more lipophilic, planar, and far more metabolically robust. Anionic at physiological pH.",
+    "med_chem": {
+      "physical": "The N-H has pKa ~4.9, so the ring is anionic at pH 7.4 - almost exactly matching a carboxylic acid.",
+      "binding": "Planar and anionic, with the charge spread over four nitrogens, so it reaches further into a basic pocket than a compact carboxylate.",
+      "metabolism": "Far more robust than the acid it replaces, and not an acyl glucuronidation substrate.",
+      "use": "The classic carboxylic-acid bioisostere: same acidity, roughly ten times more lipophilic, and none of the acyl glucuronide liability.",
+      "watch": "Still fully charged at pH 7.4, so it does not rescue permeability. Tetrazole formation also runs through azide chemistry, a process-safety concern at scale.",
+      "seen_in": "Angiotensin-II receptor blockers - the sartans - are the signature class; also cephalosporins and cilostazol."
+    },
     "example": {
       "name": "Losartan",
       "smiles": "CCCCc1nc(Cl)c(CO)n1Cc1ccc(-c2ccccc2-c2nnn[nH]2)cc1",
@@ -6017,6 +6169,14 @@
     "what_it_is": "A methyl group with all three hydrogens replaced by fluorine (-CF3), bonded directly to a carbon or aryl ring.",
     "disambiguation": "vs trifluoromethoxy (-OCF3: an oxygen links the CF3 to the ring, raising lipophilicity and changing electronics/conformation), difluoromethyl (-CF2H, which IS a weak H-bond donor), and pentafluorosulfanyl (-SF5, bulkier and more strongly withdrawing). The key contrast is direct C-CF3 versus O-CF3.",
     "med_chem_notes": "Strongly electron-withdrawing (-I) and lipophilic (raises logP/logD); metabolically robust, so it is used to block oxidative soft spots and to tune pKa and potency; it is NOT an H-bond donor (unlike CF2H).",
+    "med_chem": {
+      "physical": "Strongly electron-withdrawing (-I) and lipophilic, adding roughly 0.9 to logP (Hansch pi ~0.88). It lowers the pKa of nearby acids and amines.",
+      "binding": "Not an H-bond donor, unlike CF2H, and at best a very weak acceptor. It earns its place by filling a lipophilic pocket and by its electronic pull.",
+      "metabolism": "Essentially inert to CYP - the C-F bonds do not oxidize, which is the whole point.",
+      "use": "The standard way to cap an oxidative soft spot - a labile methyl, or an exposed para position - while tuning pKa and adding lipophilicity.",
+      "watch": "Each CF3 adds real lipophilicity and molecular weight; stacking several is an easy route to a greasy, insoluble molecule.",
+      "seen_in": "COX-2 inhibitors, SSRIs, DPP-4 inhibitors - one of the most common substituents in modern drugs."
+    },
     "example": {
       "name": "Celecoxib",
       "smiles": "Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1",

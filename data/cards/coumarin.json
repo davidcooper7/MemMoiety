@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring fused to a 2-pyranone - a six-membered alpha,beta-unsaturated lactone with the carbonyl at position 2, adjacent to the ring oxygen.",
   "disambiguation": "vs chromone (4H-chromen-4-one): chromone's carbonyl is at C4 (a gamma-pyranone / vinylogous ester, the flavone core); coumarin's is at C2 (alpha-pyranone, next to O1). vs chroman/2H-chromene: no carbonyl. vs flavone/isoflavone: chromones bearing aryl at C2/C3. The 4-hydroxycoumarin subclass (warfarin) is an acidic enol (pKa ~5).",
   "med_chem_notes": "The lactone is hydrolyzable. 4-Hydroxycoumarins (warfarin and related vitamin-K-epoxide-reductase antagonists) are acidic (enol pKa ~5) and anionic at physiological pH. Coumarins are common fluorophores; furocoumarins/psoralens are phototoxic. The ring is a mild alpha,beta-unsaturated (Michael-acceptor) lactone.",
+  "med_chem": {
+    "physical": "Neutral as the parent lactone. The 4-hydroxycoumarins are acidic - enol pKa ~5 - and anionic at pH 7.4.",
+    "binding": "The lactone carbonyl is an acceptor; in the 4-hydroxy series the enolate is the anionic recognition element.",
+    "metabolism": "The lactone is hydrolyzable, and coumarin itself is extensively oxidized (7-hydroxylation by CYP2A6).",
+    "use": "A flat, fused, synthetically cheap scaffold - and a workhorse fluorophore.",
+    "watch": "A mild alpha,beta-unsaturated (Michael-acceptor) lactone. Furocoumarins and psoralens are phototoxic, and some are CYP3A4 mechanism-based inactivators.",
+    "seen_in": "Vitamin-K-epoxide-reductase antagonist anticoagulants (warfarin, acenocoumarol); widely used as fluorescent probes."
+  },
   "example": {
     "name": "Warfarin",
     "smiles": "CC(=O)CC(c1ccccc1)c1c(O)c2ccccc2oc1=O",

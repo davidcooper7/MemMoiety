@@ -13,6 +13,14 @@
   "what_it_is": "A sulfonyl group (S bearing two S=O bonds) bonded to a nitrogen: R-SO2-NR'R''.",
   "disambiguation": "Two S=O bonds + N = sulfonamide. Two S=O bonds + C on both sides = sulfone. One S=O = sulfoxide. SO2 bonded to O (not N) = sulfonate ester.",
   "med_chem_notes": "Tetrahedral SO2 is a strong H-bond acceptor; the N-H is a donor and mildly acidic. A primary sulfonamide (-SO2NH2) is a zinc-binding warhead for carbonic anhydrase. Source of the 'sulfa' cross-reactivity class.",
+  "med_chem": {
+    "physical": "Tetrahedral at sulfur and strongly polar. The N-H is mildly acidic - around pKa 10 for a simple aryl sulfonamide, lower when the nitrogen is acylated or the ring is electron-poor.",
+    "binding": "The SO2 is a strong H-bond acceptor with two lone-pair-bearing oxygens, and the N-H a donor. A primary -SO2NH2 is a zinc-binding warhead.",
+    "metabolism": "Generally robust: the S(VI) centre is not a soft spot, so metabolism usually happens elsewhere on the molecule.",
+    "use": "A rigid, polar connector that brings its own donor/acceptor pair - and the canonical zinc binder for carbonic anhydrase.",
+    "watch": "Origin of the 'sulfa' cross-reactivity class; the acidic N-H can also push plasma-protein binding up.",
+    "seen_in": "Carbonic-anhydrase inhibitors, loop and thiazide diuretics, COX-2 inhibitors, sulfonylurea antidiabetics."
+  },
   "example": {
     "name": "Celecoxib",
     "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",
