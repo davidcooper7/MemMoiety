@@ -14,6 +14,14 @@
   "what_it_is": "A six-membered saturated ring bearing an imide - two carbonyls flanking a single NH (piperidine-2,6-dione), the cyclic imide of glutaric acid.",
   "disambiguation": "Ring size and saturation tell the imides apart: glutarimide = 6-membered saturated, succinimide = 5-membered saturated, phthalimide = 5-membered imide fused to benzene (aromatic), maleimide = 5-membered UNSATURATED imide (Michael-acceptor warhead). Glutarimide is the saturated 6-ring with no alkene.",
   "med_chem_notes": "The cereblon (CRBN)-binding warhead of thalidomide, lenalidomide and pomalidomide - the glutarimide inserts into the CRBN tri-tryptophan pocket, central to molecular glues and CRBN-recruiting PROTACs; imide NH is weakly acidic (pKa ~11-12) and an H-bond donor; the alpha-stereocenter next to N can epimerize/racemize in vivo.",
+  "med_chem": {
+    "physical": "A six-membered imide; the N-H is weakly acidic (pKa ~11-12), so it stays neutral at physiological pH, unlike the more acidic five-membered imides.",
+    "binding": "This is the recognition element, not just a scaffold: the glutarimide inserts into the tri-tryptophan pocket of cereblon, with the imide N-H and both carbonyls making the key hydrogen bonds. Nothing else substitutes for it.",
+    "metabolism": "Hydrolytic ring-opening to the glutaramic acid is the main chemical route, and it is pH-dependent.",
+    "use": "The CRBN-binding warhead of the entire molecular-glue and CRBN-recruiting PROTAC field. Attach a linker to the phthalimide or isoindolinone end; leave the glutarimide alone.",
+    "watch": "The alpha-stereocentre next to the nitrogen epimerises in vivo, so single enantiomers racemise and you should assume both are present. Teratogenicity is a class concern inherited from thalidomide.",
+    "seen_in": "Immunomodulatory imide drugs (thalidomide, lenalidomide, pomalidomide) and the degrader/PROTAC field built on them."
+  },
   "example": {
     "name": "Lenalidomide",
     "smiles": "Nc1cccc2c1CN(C1CCC(=O)NC1=O)C2=O",

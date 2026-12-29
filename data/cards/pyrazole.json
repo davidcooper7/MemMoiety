@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic 5-membered ring with two directly bonded nitrogens (1,2), one of them N-H.",
   "disambiguation": "Two N's ADJACENT (1,2) = pyrazole. Two N's separated by a carbon (1,3) = imidazole. Pyrazole is far less basic: pKaH ~2.5 vs ~7 for imidazole.",
   "med_chem_notes": "Weakly basic (pKaH ~2.5). The N-H donor and the adjacent pyridine-type N acceptor form a donor/acceptor pair often used for kinase hinge binding. A frequent core in COX-2 and kinase inhibitors.",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~2.5) and neutral at physiological pH; the N-H is weakly acidic. Small, flat and robust.",
+    "binding": "The adjacent N-H donor and pyridine-type N acceptor form the classic kinase hinge-binding pair - the same geometric trick as azaindole and indazole, in the smallest possible ring.",
+    "metabolism": "Notably stable; pyrazole is rarely the metabolic soft spot, which is a large part of its popularity.",
+    "use": "A compact, stable, hinge-binding heteroaromatic with three substitution positions. It anchors the coxibs, a great many kinase inhibitors, and the endocannabinoid antagonists.",
+    "watch": "N1 versus N2 substitution gives regioisomers that are easy to confuse and often have very different activity. Celecoxib's sulfonamide also carries sulfa cross-reactivity warnings.",
+    "seen_in": "COX-2 inhibitors (celecoxib), kinase inhibitors (crizotinib, ruxolitinib), and CB1 antagonists (rimonabant)."
+  },
   "example": {
     "name": "Celecoxib",
     "smiles": "Cc1ccc(cc1)-c1cc(C(F)(F)F)nn1-c1ccc(cc1)S(N)(=O)=O",

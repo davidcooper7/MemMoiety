@@ -13,6 +13,14 @@
   "what_it_is": "Benzene fused to an isothiazole with ring sulfur (S1) and nitrogen (N2) adjacent, the S bonded to the ring-fusion carbon.",
   "disambiguation": "vs benzothiazole: benzothiazole is S1/N3 (S and N 1,3 with C2 between them - the thiazole-type S-C=N of riluzole and 2-mercaptobenzothiazole); 1,2-benzisothiazole has the S-N bond adjacent (1,2). vs benzisoxazole: S in place of O (more lipophilic, oxidizable S, different heteroatom bond). The 3-oxo-1,1-dioxide of this exact ring is saccharin.",
   "med_chem_notes": "Ring S is oxidizable; the 1,1-dioxide makes the ring NH acidic (saccharin is benzisothiazol-3(2H)-one 1,1-dioxide). C3 is the usual attachment - the 3-(piperazin-1-yl) group of ziprasidone sits here. Weakly basic ring N.",
+  "med_chem": {
+    "physical": "Weakly basic ring nitrogen and an oxidizable sulfur. Oxidising to the 1,1-dioxide transforms the ring: saccharin is the benzisothiazol-3(2H)-one 1,1-dioxide, and its N-H is acidic enough to taste sweet as the anion.",
+    "binding": "C3 is the attachment point and the ring acts mainly as a rigid lipophilic aryl with a weak acceptor nitrogen. In the antipsychotics it positions the piperazine at a defined distance from the rest of the pharmacophore.",
+    "metabolism": "S-oxidation to the sulfoxide and sulfone is the route to watch; ziprasidone is cleared mainly by aldehyde oxidase reduction rather than CYP, which is unusual.",
+    "use": "A rigid, lipophilic C3-substituted aryl spacer for aminergic ligands - the 3-(piperazin-1-yl)benzisothiazole of the atypical antipsychotics.",
+    "watch": "S-oxidation changes the electronics of the ring substantially, so the sulfoxide metabolite may have quite different receptor pharmacology from the parent.",
+    "seen_in": "Atypical antipsychotics (ziprasidone, lurasidone, perospirone) and, as the dioxide, the sweetener saccharin."
+  },
   "example": {
     "name": "Ziprasidone",
     "smiles": "O=C1Cc2cc(CCN3CCN(c4nsc5ccccc45)CC3)c(Cl)cc2N1",

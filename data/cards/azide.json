@@ -12,6 +12,14 @@
   "what_it_is": "A linear chain of three nitrogens attached to carbon: R-N=N(+)=N(-) (R-N3).",
   "disambiguation": "Count and place the nitrogens: azide = three N in a row on carbon (R-N3); a diazonium is two N (Ar-N2+, Ar-N#N+); a diazo group is two N bound through carbon with a C=N (R2C=N+=N-). Distinct from nitro (R-NO2), which is one N bearing two oxygens, not three nitrogens.",
   "med_chem_notes": "A click-chemistry handle: reacts with alkynes (CuAAC or strain-promoted) to build a 1,2,3-triazole, widely used for bioconjugation and probe synthesis, and a masked amine (reducible, e.g. Staudinger). Rarely kept in a final drug: small/low-MW and metal azides are energetic, and the group is photo- and thermo-labile. Zidovudine (AZT) is the notable marketed exception.",
+  "med_chem": {
+    "physical": "Linear, neutral and compact, with a substantial dipole. Photolabile and thermally sensitive.",
+    "binding": "Not a binding group in any meaningful sense - it is a reactive handle.",
+    "metabolism": "Reducible to the primary amine in vivo, so it can behave as a masked amine. Zidovudine's azide survives, but that is unusual.",
+    "use": "The click-chemistry handle: copper-catalysed or strain-promoted cycloaddition with an alkyne builds a 1,2,3-triazole. This is the backbone of bioconjugation, activity-based probes and in-situ fragment assembly.",
+    "watch": "Low-molecular-weight and metal azides are energetic and a genuine process-safety hazard; the group is also photo- and thermolabile. It is almost never retained in a final drug.",
+    "seen_in": "Chemical biology and bioconjugation throughout; as a drug feature only in zidovudine."
+  },
   "example": {
     "name": "Zidovudine",
     "smiles": "Cc1cn([C@H]2C[C@H](N=[N+]=[N-])[C@@H](CO)O2)c(=O)[nH]c1=O",

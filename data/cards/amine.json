@@ -13,6 +13,14 @@
   "what_it_is": "An sp3 nitrogen with a lone pair bonded to carbon(s) and/or H (R-NH2, R2NH, R3N), not conjugated to a carbonyl or an aromatic ring.",
   "disambiguation": "vs amide (an amide N sits on a carbonyl and loses its basicity; an amine N does not); vs aniline (aryl amine -- conjugation into the ring drops basicity by ~6 log units); vs ammonium/quaternary N (fully substituted, permanently cationic, no lone pair). Aliphatic amine conjugate-acid pKaH ~10-11.",
   "med_chem_notes": "Basic (pKaH ~9.5-11 for alkyl 1deg/2deg/3deg), so largely protonated/cationic at pH 7.4 -> aids aqueous solubility and salt formation, but the cation can drive hERG binding and phospholipidosis and lower passive permeability. Strong H-bond donor and acceptor.",
+  "med_chem": {
+    "physical": "Basic, pKaH ~9.5-11 for primary, secondary and tertiary alkyl amines, so overwhelmingly protonated and cationic at pH 7.4. The cation drives aqueous solubility and makes salt formation straightforward.",
+    "binding": "As the free base a donor and acceptor; as the cation a strong donor that makes salt bridges and cation-pi contacts. The great majority of aminergic GPCR ligands anchor through a protonated amine to a conserved aspartate.",
+    "metabolism": "N-dealkylation by CYP is the dominant route for tertiary and secondary amines, and the resulting secondary or primary amine is often still active. Primary amines are also substrates for MAO and for N-acetylation.",
+    "use": "The default way to add solubility, a salt form and a cationic anchor. Tuning pKaH by placing fluorine or an electron-withdrawing group nearby is a standard lever.",
+    "watch": "A basic amine plus lipophilicity is the recipe for hERG binding, phospholipidosis and lysosomal trapping. The cation also limits passive permeability and CNS penetration.",
+    "seen_in": "Essentially every aminergic drug class - antihistamines, beta-blockers, antidepressants, antipsychotics and opioids."
+  },
   "example": {
     "name": "Diphenhydramine",
     "smiles": "CN(C)CCOC(c1ccccc1)c1ccccc1",

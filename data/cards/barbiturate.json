@@ -15,6 +15,14 @@
   "what_it_is": "The barbituric acid ring — a six-membered ring with two nitrogens at 1,3 and three carbonyls at 2,4,6 (a cyclic malonylurea). Drugs are 5,5-disubstituted.",
   "disambiguation": "Six-membered with three C=O, versus hydantoin (five-membered imidazolidine-2,4-dione, two C=O). Not aromatic like pyrimidine, and carries one more carbonyl than uracil (pyrimidine-2,4-dione). Replacing the C2=O with C2=S gives a thiobarbiturate (e.g. thiopental). Parent barbituric acid has a very acidic C5–H (pKa ~4); 5,5-disubstituted drugs lose that H and are instead weakly acidic at the imide N–H (pKa ~7.5–8).",
   "med_chem_notes": "C5 is the substitution site that defines each drug. The imide N–H of 5,5-disubstituted barbiturates (pKa ~7.5–8) gives pH-dependent ionization and solubility. CNS depressants acting as GABA-A positive modulators; notable CYP induction and a historically narrow therapeutic index.",
+  "med_chem": {
+    "physical": "The C5-disubstituted imide N-H has pKa ~7.5-8, so the ring sits near its ionisation midpoint at physiological pH - which is why barbiturate solubility and distribution are so pH-sensitive and why the sodium salts are used for injection.",
+    "binding": "Three carbonyl acceptors and two N-H donors on a rigid ring. The C5 substituents, not the ring, set potency and duration: longer and more lipophilic means faster brain entry and shorter action.",
+    "metabolism": "C5 side-chain oxidation by CYP is the main route, and barbiturates are themselves powerful CYP inducers (CYP2B, CYP3A) - the classic cause of barbiturate drug-drug interactions and of their own tolerance.",
+    "use": "Positive allosteric modulators of GABA-A; at high occupancy they open the channel directly, which is what makes them anaesthetics rather than merely anxiolytics.",
+    "watch": "That direct channel opening is also why the therapeutic index is narrow and overdose is respiratory arrest - the structural reason benzodiazepines displaced them. Strong enzyme induction and dependence complete the picture.",
+    "seen_in": "Anticonvulsants and induction anaesthetics (phenobarbital, thiopental); largely superseded as sedatives."
+  },
   "example": {
     "name": "Phenobarbital",
     "smiles": "CCC1(C(=O)NC(=O)NC1=O)C2=CC=CC=C2",

@@ -61,7 +61,45 @@ This is the chemist's-eye pass, and the main reason the skill exists. For each c
 
 Keep a short list of every substantive repair. It goes in the commit and the final report.
 
-## 3. Enrich: example drugs and SMARTS
+## 3. Enrich: faceted med-chem notes
+
+The miner writes `med_chem_notes` as one block of general prose. Replace it with
+`med_chem`, the six-facet object in `schema.json`. **Every card in the deck has
+this; a card without it is not finished.** The site renders the facets and only
+falls back to the prose when `med_chem` is missing.
+
+Keep `med_chem_notes` as written — it is the miner's field and the fallback — and
+add `med_chem` alongside it:
+
+```json
+"med_chem": {
+  "physical": "pKa/pKaH, charge at pH 7.4, polarity, logP, planarity.",
+  "binding":  "Donors and acceptors, geometry, metal binding, stacking. Name the atom that binds.",
+  "metabolism": "Actual routes: CYP sites, hydrolysis, conjugation, reduction. What the metabolite is.",
+  "use": "Why a chemist reaches for it over the alternatives.",
+  "watch": "Liabilities: structural alerts, reactive metabolites, permeability, PAINS, tox.",
+  "seen_in": "Target or therapeutic CLASSES (kinase inhibitors, ACE inhibitors). Optional."
+}
+```
+
+Rules:
+- Write facts, not hedges. A number (pKa ~4.9, 26 kcal/mol, pi ~2.0) beats "fairly acidic".
+- Say what makes this group *different from its look-alikes*, not what is true of
+  all heterocycles. Generic filler is the failure mode this format exists to fix.
+- `watch` must be honest. If the group is a recognised structural alert
+  (thiocarbonyl, quinone, rhodanine, aniline, nitroaromatic), say so plainly.
+- `seen_in` is drug CLASSES, never individual molecules — those are `example_drugs`.
+- Leave a facet out rather than pad it. All six are optional except that a card
+  with none of them is incomplete.
+- Check pKa, strain energy and logP claims the same way as in step 2. Delete an
+  unsupported number; never invent one.
+
+Cross-links are generated from this prose automatically, so naming a look-alike
+in `binding` or `watch` makes it a link if that group has a card. If a card names
+a group the deck has no card for, note it in the report — those gaps are what
+step 8 asks about.
+
+## 4. Enrich: example drugs and SMARTS
 
 For each card, add:
 - `example_drugs`: 2–3 **marketed** drugs you are confident contain the group.
@@ -81,15 +119,15 @@ For each card, add:
     `[NX3][CX3](=[NX2])[NX3]` won't match amidines.
 - `canonical_smiles: null`. Keep `needs_review: true`, because a human flips it later.
 
-Field order follows `schema.json`. Write the repaired, enriched card to
+Field order follows `schema.json` (`med_chem` sits right after `med_chem_notes`). Write the repaired, enriched card to
 `data/cards/<id>.json`. Don't edit the copy in the drop folder.
 
-## 4. Verify and render
+## 5. Verify and render
 
 ```bash
 .venv/bin/python -I scripts/check_examples.py <ids...>   # every drug in PubChem AND contains the smarts
 .venv/bin/python -I scripts/validate_render.py           # all OK, no WARNING
-.venv/bin/python -I scripts/build_bank.py
+.venv/bin/python -I scripts/build_bank.py       # warns about any card with no med_chem facets
 .venv/bin/python -I scripts/build_site.py
 ```
 For any drug that fails `check_examples`: if it's NOT FOUND, try the generic or INN name. If it
@@ -101,14 +139,14 @@ folder, and report it.
 Optionally, look at a few rendered example SVGs (`assets/structures/<id>.example.svg`)
 to confirm the highlight is on the right atoms.
 
-## 5. Archive the miner's notes
+## 6. Archive the miner's notes
 
 ```bash
 mkdir -p data/mining-notes
 cp "<drop>/new-cards/NOTES.md" "data/mining-notes/$(date +%F).md"   # add a suffix if that file exists
 ```
 
-## 6. Commit and push
+## 7. Commit and push
 
 Commit on `main` (the site deploys from `main`): the new and changed cards, the SVGs,
 `bank.json` and `data/mining-notes/`. Commit message: `Integrate N cards: <ids>`, then a
@@ -117,7 +155,7 @@ Running this skill is the user's request to publish. Stop and ask first only if
 something unexpected shows up, such as unrelated uncommitted changes or a push
 rejection.
 
-## 7. Sync the drop folder (only after a successful push)
+## 8. Sync the drop folder (only after a successful push)
 
 ```bash
 .venv/bin/python -I scripts/sync_drop.py --integrated <ids...> --dry-run   # review it first
@@ -128,10 +166,11 @@ files and `NOTES.md` (once the batch is fully handled), copies over the current
 `master_list.json` and `NIGHTLY_PROMPT.md`, and removes empty directories.
 Include duplicates from step 1 in `--integrated`.
 
-## 8. Report
+## 9. Report
 
 Keep it short:
 - the cards integrated, and the total deck size now
+- any look-alike named on a new card that has no card of its own (a cross-link gap)
 - the substantive repairs, per card (one line each)
 - any example drugs dropped, and why
 - cards left waiting, and why

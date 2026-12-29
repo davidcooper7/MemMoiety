@@ -13,6 +13,14 @@
   "what_it_is": "An R-N=C=S group: the sulfur analog of an isocyanate.",
   "disambiguation": "vs isocyanate (R-N=C=O): the sulfur version is a softer, less reactive electrophile that favors thiols and amines, giving thioureas/thiocarbamates. vs thiocyanate (R-S-C#N, S-bound): different connectivity (S-C#N vs N=C=S).",
   "med_chem_notes": "Soft electrophile: forms thioureas with amines (a thiourea-forming reagent) and reversibly adducts cysteine thiols, so it can act as a covalent warhead (reactive/tox flag). This card ships without an example structure: the motif's best-known bioactive form is dietary rather than pharmaceutical - sulforaphane, the glucosinolate-derived Nrf2 activator from broccoli, is sold as a supplement, not as an approved drug. 'Mustard oil' pungency.",
+  "med_chem": {
+    "physical": "Linear and neutral, a softer and more selective electrophile than the oxygen analogue - it reacts with thiols far faster than with water.",
+    "binding": "It forms a covalent, and importantly reversible, adduct with cysteine thiols, which is a genuine mode of action rather than simple destruction.",
+    "metabolism": "Conjugated with glutathione and excreted through the mercapturic acid pathway; the adducts can dissociate and re-release the isothiocyanate downstream.",
+    "use": "The warhead of the dietary Nrf2 activators - sulforaphane modifies the sensor cysteines of KEAP1, releasing NRF2 and inducing the antioxidant response. Also the Edman reagent in protein sequencing.",
+    "watch": "A soft electrophile is still an electrophile: promiscuous cysteine modification is the liability. This card ships without an example structure because the best-known bioactive isothiocyanate, sulforaphane, is a supplement rather than an approved drug.",
+    "seen_in": "Dietary chemoprevention and Nrf2 biology (sulforaphane); protein-sequencing reagents."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

@@ -12,6 +12,14 @@
   "what_it_is": "An imidazole fused to a pyridine across a shared bridgehead nitrogen: a flat 5-6 bicyclic aromatic with one bridgehead N and one pyridine-type N in the five-membered ring.",
   "disambiguation": "vs indolizine: indolizine has only the bridgehead N (all-carbon otherwise); imidazo[1,2-a]pyridine adds a second, pyridine-type N (N1) in the 5-ring. vs imidazo[1,5-a]pyridine: the non-bridgehead N sits one position over (a 1,5- vs 1,2-fusion). vs purine / benzimidazole: those have their two ring N's arranged differently and no bridgehead N. The bridgehead N has no free lone pair, so the OTHER ring N (N1) is the basic / H-bond-accepting one.",
   "med_chem_notes": "Weakly basic; protonation and H-bond acceptance occur at the non-bridgehead N1 (parent conjugate-acid pKaH ~6.8, substituent-dependent), while the bridgehead N is non-basic. Planar, lipophilic, privileged scaffold and a purine/benzimidazole/indole bioisostere (zolpidem, minodronic acid); some members carry reactive-metabolite / idiosyncratic-tox flags.",
+  "med_chem": {
+    "physical": "Weakly basic at the non-bridgehead N1 (pKaH ~6.8, strongly substituent-dependent), so partly protonated near physiological pH. The bridgehead nitrogen has no available lone pair and is not basic at all.",
+    "binding": "A flat, electron-rich bicycle with one well-defined acceptor - a purine, benzimidazole and indole mimic that reaches the same contacts with a different vector set.",
+    "metabolism": "Zolpidem is cleared by CYP3A4 on its methyl groups. Some members of the class carry reactive-metabolite flags, and the electron-rich ring can be oxidised directly.",
+    "use": "A privileged bridgehead-nitrogen scaffold: rigid, flat, synthetically very accessible by one-pot condensation, and a good purine replacement.",
+    "watch": "Do not assume the bridgehead nitrogen behaves like a pyridine N - it cannot protonate or accept a hydrogen bond, and SAR that assumes otherwise will mislead.",
+    "seen_in": "Z-drug hypnotics (zolpidem), bisphosphonates (minodronic acid), and antimycobacterial and kinase programmes."
+  },
   "example": {
     "name": "Zolpidem",
     "smiles": "Cc1ccc(-c2nc3ccc(C)cn3c2CC(=O)N(C)C)cc1",

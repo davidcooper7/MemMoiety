@@ -15,6 +15,14 @@
   "what_it_is": "A rigid diamond-lattice C10 tricyclic cage (three fused chair cyclohexanes).",
   "disambiguation": "vs tert-butyl: adamantyl is much larger, roughly spherical, and far more rigid, and it offers two distinct attachment positions (bridgehead 1- vs the 2-position). vs bicyclo[1.1.1]pentane (BCP) and cubane: those are small strained cages used as benzene/alkyne bioisosteres, whereas adamantane is a large, essentially unstrained lipophilic cage.",
   "med_chem_notes": "Very lipophilic, metabolically robust cage that boosts membrane permeability and half-life (but can hurt solubility). Found in amantadine, rimantadine, memantine, and the DPP-4 inhibitors saxagliptin and vildagliptin (adamantyl). Bridgehead/ring C-H can undergo CYP oxidation to hydroxy-adamantyl metabolites.",
+  "med_chem": {
+    "physical": "A rigid, symmetrical, very lipophilic hydrocarbon cage (pi ~3). It raises logP substantially and usually hurts aqueous solubility.",
+    "binding": "No hydrogen bonding at all. It fills a lipophilic pocket with a large, perfectly rigid, roughly spherical volume - in the influenza M2 channel it physically plugs the pore.",
+    "metabolism": "Robust but not inert: CYP hydroxylates the bridgehead and secondary C-H positions to hydroxy-adamantyl metabolites. Saxagliptin's hydroxy metabolite is itself active.",
+    "use": "A bulky lipophilic anchor that increases membrane permeability and half-life, and in the gliptins a rigid group that fills the S2 pocket.",
+    "watch": "The solubility cost is real and often the limiting factor. Adamantane also tends to push a molecule's logP past where it should be, so it should be paired with polarity elsewhere.",
+    "seen_in": "Antivirals and NMDA antagonists (amantadine, memantine) and DPP-4 inhibitors (saxagliptin, vildagliptin)."
+  },
   "example": {
     "name": "Memantine",
     "smiles": "CC12CC3CC(C1)(CC(C3)(C2)N)C",

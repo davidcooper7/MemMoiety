@@ -13,6 +13,14 @@
   "what_it_is": "A six-membered aromatic ring of three carbons and three nitrogens strictly alternating, so all three carbons are equivalent.",
   "disambiguation": "Symmetric (N at 1,3,5), unlike 1,2,4-triazine (unsymmetrical, contains an N-N) and unlike the two-nitrogen pyrimidine/pyrazine/pyridazine. Not a triazole (that is a 5-membered ring). Three equivalent, electrophilic carbons is the giveaway.",
   "med_chem_notes": "Strongly pi-deficient; the ring carbons are electrophilic, exploited in cyanuric chloride, where the three chlorines are displaced sequentially by amines/alkoxides to build tri-substituted scaffolds. Ring N are weak H-bond acceptors and only very weakly basic. Marketed examples: the melamine-type alkylating agent altretamine and the IDH2 inhibitor enasidenib. Do not confuse lamotrigine, which is a 1,2,4-triazine.",
+  "med_chem": {
+    "physical": "Strongly pi-deficient and only very weakly basic, with three weak acceptor nitrogens on a symmetric flat ring. The ring carbons are electrophilic.",
+    "binding": "Three weak acceptors arranged symmetrically; the ring is usually a scaffold holding three substituents rather than a binding element in itself.",
+    "metabolism": "Stable as the fully substituted triazine. Altretamine is an exception by design: CYP N-demethylates it to release formaldehyde and reactive intermediates, which is its cytotoxic mechanism.",
+    "use": "Cyanuric chloride is the workhorse: its three chlorines are displaced sequentially by amines and alkoxides at increasing temperatures, which makes tri-substituted scaffolds unusually easy to build.",
+    "watch": "Do not confuse lamotrigine with this ring - lamotrigine is a 1,2,4-triazine, a different isomer with different electronics. The electrophilic ring carbons also mean residual chloro-triazine is an alkylation risk.",
+    "seen_in": "Alkylating cytotoxics (altretamine), IDH2 inhibitors (enasidenib), and herbicides (atrazine)."
+  },
   "example": {
     "name": "Altretamine",
     "smiles": "CN(C)c1nc(N(C)C)nc(N(C)C)n1",

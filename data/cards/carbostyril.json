@@ -15,6 +15,14 @@
   "what_it_is": "A benzo-fused 2-pyridone: the 2-oxo-1,2-dihydroquinoline lactam, i.e. the keto tautomer of 2-hydroxyquinoline.",
   "disambiguation": "Carbostyril bears the carbonyl at the 2-position (adjacent to N1); the antibacterial 4-quinolone core bears it at the 4-position - same quinoline skeleton, different oxo position. Its lactam ring is 6-membered, unlike oxindole and isoindolinone whose lactam rings are 5-membered. It is the benzo-fused analogue of 2-pyridone (pyridinone).",
   "med_chem_notes": "Scaffold in brexpiprazole; the lactam NH is a weak H-bond donor, the ring a rigid amide bioisostere with a minor 2-hydroxyquinoline tautomer; planar, lipophilic and metabolically stable. Watch the oxidation state: aripiprazole, cilostazol and carteolol are the 3,4-DIHYDRO version (C3-C4 saturated), not the unsaturated carbostyril drawn here.",
+  "med_chem": {
+    "physical": "A planar aromatic lactam; the N-H is a weak donor and the C2 carbonyl a good acceptor. A minor 2-hydroxyquinoline tautomer exists but the lactam dominates.",
+    "binding": "A rigid flat donor/acceptor pair - an amide bioisostere that cannot rotate, which is exactly what is wanted at the end of a long aminergic side chain.",
+    "metabolism": "Metabolically stable; clearance in this drug class happens on the side chain, typically by CYP3A4 and CYP2D6.",
+    "use": "The aryl head group of the dopamine partial agonists, held rigid so the butoxy linker presents the piperazine at a fixed distance.",
+    "watch": "Check the oxidation state before reasoning about this scaffold: aripiprazole, cilostazol and carteolol carry the 3,4-DIHYDRO version with C3-C4 saturated, not the unsaturated carbostyril drawn here, and the two are routinely conflated.",
+    "seen_in": "Dopamine D2 partial agonists (brexpiprazole), and as the dihydro form aripiprazole and cilostazol."
+  },
   "example": {
     "name": "Brexpiprazole",
     "smiles": "O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1",

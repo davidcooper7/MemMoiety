@@ -14,6 +14,14 @@
   "what_it_is": "An amidine in which the =NH is replaced by =N-OH: R-C(=N-OH)-NH2 (an N-hydroxyamidine).",
   "disambiguation": "Closest look-alikes: amidine (R-C(=NH)-NH2) has no oxygen and is strongly basic (conjugate-acid pKa ~12), while the N-OH of the amidoxime tames the basicity to a weak base (conjugate-acid pKa ~5, e.g. benzamidoxime). Oxime (R2C=N-OH) shares the =N-OH but lacks the second nitrogen (no -NH2). Also distinct from its cyclodehydration product, the 1,2,4-oxadiazole, which amidoximes form on O-acylation then ring closure.",
   "med_chem_notes": "Classic prodrug motif for amidines: the poorly permeable, strongly basic amidine is masked as the weakly basic amidoxime and bioreduced in vivo (mARC / cytochrome-b5 system) back to the active amidine. Ximelagatran, the double prodrug of the thrombin inhibitor melagatran, is the canonical example; it reached the market in 2004 and was withdrawn in 2006 for hepatotoxicity, so marketed amidoximes are rare. Acts as both H-bond donor and acceptor.",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~4-5) rather than strongly basic, because the N-hydroxyl withdraws. That single change takes the molecule from permanently cationic to largely neutral at pH 7.4.",
+    "binding": "Donor and acceptor both, but it is not designed to bind - it is designed to be reduced.",
+    "metabolism": "This is the whole point. The mitochondrial amidoxime-reducing component (mARC), with cytochrome b5 and its reductase, reduces the N-O bond back to the active amidine after absorption.",
+    "use": "The standard prodrug strategy for a permeability-limited amidine: mask the base, absorb the neutral form, let mARC unmask it.",
+    "watch": "Marketed amidoximes are rare. Ximelagatran reached the market in 2004 and was withdrawn in 2006 for hepatotoxicity, which has made the field cautious; reduction efficiency also varies between species, so animal data can flatter the design.",
+    "seen_in": "Amidine prodrugs in anticoagulation (ximelagatran) and antiprotozoal programmes."
+  },
   "example": {
     "name": "Ximelagatran",
     "smiles": "CCOC(=O)CN[C@@H](C(=O)N1CC[C@H]1C(=O)NCc1ccc(/C(N)=N/O)cc1)C1CCCCC1",

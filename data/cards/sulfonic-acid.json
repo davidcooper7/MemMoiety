@@ -12,6 +12,14 @@
   "what_it_is": "A strongly acidic S(VI) group, R-SO2-OH, with two S=O bonds and an acidic S-OH.",
   "disambiguation": "Much stronger acid than a carboxylic acid (sulfonic pKa ~ -1 to 1 vs carboxylic ~4-5), so it is essentially fully ionized and anionic at pH 7.4. vs a sulfonate ester, the O-H is esterified to carbon; vs a sulfonamide, the OH is replaced by N. vs a sulfinic acid (R-S(=O)-OH, only one S=O, weaker).",
   "med_chem_notes": "Permanently anionic and very polar at physiological pH - poor passive permeability and oral absorption, blocks membrane crossing while boosting aqueous solubility. Common in dyes and anionic solubilizers; also widely used as a salt-forming counterion (mesylate, tosylate, besylate).",
+  "med_chem": {
+    "physical": "A strong acid (pKa ~-1 to 1), so permanently and completely anionic at any physiological pH. Extremely hydrophilic, with a very low logP.",
+    "binding": "A hard, fully charged anion that makes strong salt bridges and mimics phosphate or sulfate in anion-recognition sites.",
+    "metabolism": "Metabolically inert and cleared renally; it is essentially a terminal, non-metabolised group.",
+    "use": "Used when you want a molecule to stay out of cells - mesna works in the urinary tract, acamprosate acts at low systemic exposure - and very widely as a salt-forming counterion (mesylate, tosylate, besylate) where the drug itself is basic.",
+    "watch": "Passive permeability is effectively zero, so oral absorption is poor and CNS penetration negligible. In most designs the sulfonic acid is the counterion, not the drug.",
+    "seen_in": "Uroprotectants (mesna), anticraving agents (acamprosate), dyes and contrast agents, and pharmaceutical salt counterions."
+  },
   "example": {
     "name": "Mesna",
     "smiles": "C(CS(=O)(=O)[O-])S.[Na+]",

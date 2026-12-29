@@ -13,6 +13,14 @@
   "what_it_is": "An octahedral sulfur(VI) bearing five fluorines and one bond to carbon; a compact, strongly electron-withdrawing, highly lipophilic substituent.",
   "disambiguation": "Compare with the two groups it is usually swapped against. Versus CF3 (trifluoromethyl): SF5 is bigger (octahedral, roughly tert-butyl in volume) and MORE electron-withdrawing - sigma-p ~0.69, sigma-m ~0.61 vs CF3 sigma-p ~0.53. Versus OCF3 (trifluoromethoxy): SF5 is bonded straight to carbon with no linking oxygen. Also distinct from a sulfonyl/SO2 group, which carries two oxygens and is cleavable - SF5 is a saturated, hexacoordinate, chemically inert cap, not a redox-active S=O center.",
   "med_chem_notes": "Nicknamed 'super-CF3'. Strongly electron-withdrawing (sigma-p ~0.69) and highly lipophilic (Hansch pi ~1.2), raising logP more than CF3 does. Exceptional chemical and metabolic stability from the inert S-F bonds. Large steric bulk - used as a bioisostere for CF3, NO2 or tert-butyl when more withdrawing character plus lipophilicity is wanted. No marketed drug yet carries an SF5 group; synthetic access is the main practical limitation, so it remains a lead-optimization and agrochemical motif.",
+  "med_chem": {
+    "physical": "Nicknamed 'super-CF3'. Strongly electron-withdrawing (sigma-p ~0.69) and more lipophilic than CF3 (pi ~1.2), with large steric bulk and exceptional chemical stability from the inert S-F bonds.",
+    "binding": "A big, inert, strongly withdrawing lipophilic group - it fills space and tunes electronics rather than making contacts.",
+    "metabolism": "Essentially inert; the S-F bonds are not cleaved metabolically, so it is a permanent metabolic block.",
+    "use": "A bioisostere for CF3, nitro or tert-butyl when you want more electron withdrawal and more lipophilicity than CF3 can give.",
+    "watch": "Synthetic access is the real constraint and is why it remains rare. No marketed drug yet carries an SF5 group, so this card ships without an example structure; the lipophilicity gain also needs offsetting elsewhere.",
+    "seen_in": "Agrochemicals and lead-optimisation campaigns; not yet in an approved drug."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

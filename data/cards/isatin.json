@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring fused to a five-membered N-heterocycle bearing two adjacent carbonyls — a 2-oxo (amide/lactam) and a 3-oxo (aryl ketone) — with an N–H.",
   "disambiguation": "Differs from oxindole (indolin-2-one), which has only the 2-oxo amide and a CH2 at C3; isatin adds the extra C3 ketone, making it an α-ketoamide. Unlike phthalimide/isoindolinone, where both carbonyls flank the nitrogen as amides, isatin's C3 carbonyl is a true (electrophilic) aryl ketone while only C2 is the amide.",
   "med_chem_notes": "The C3 ketone is electrophilic and condenses readily with amines/active methylenes - the entry point to spirooxindoles; C3 can be reduced to oxindole. N-H is an H-bond donor and an alkylation handle. This card ships without an example structure: no marketed drug keeps the intact 2,3-dione. The isatin-derived drugs are all condensation products in which C3 is no longer a ketone - sunitinib and nintedanib are C3-alkylidene oxindoles, and methisazone is the C3 thiosemicarbazone. Privileged starting material in kinase and antiproliferative chemistry.",
+  "med_chem": {
+    "physical": "Planar and polar, with two carbonyls and a donor N-H. The C3 ketone is strongly electrophilic because it is flanked by the amide carbonyl and the aryl ring.",
+    "binding": "Not usually a binder in its own right. Its importance is as the electrophile that builds other scaffolds.",
+    "metabolism": "Isatin is itself an endogenous compound - a MAO-B inhibitor found in human tissue - and is cleared by reduction and conjugation.",
+    "use": "The privileged starting material. C3 condenses with amines, thiosemicarbazides and active methylenes, which is how the 3-alkylidene oxindoles and the spirooxindoles are made.",
+    "watch": "This card ships without an example structure because no marketed drug keeps the intact 2,3-dione: sunitinib and nintedanib are C3-alkylidene oxindoles, and methisazone is the C3 thiosemicarbazone. The electrophilic C3 is why.",
+    "seen_in": "As a synthetic precursor to kinase inhibitors and spirooxindole MDM2 inhibitors; not as a drug itself."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

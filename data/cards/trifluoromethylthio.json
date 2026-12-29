@@ -14,6 +14,14 @@
   "what_it_is": "A trifluoromethyl group joined to the scaffold through a sulfur atom, R-S-CF3.",
   "disambiguation": "The linker atom is the tell: SCF3 (sulfur) vs OCF3 trifluoromethoxy (oxygen) vs CF3 trifluoromethyl (direct carbon). SCF3 is markedly more lipophilic than either (Hansch pi ~1.4, among the highest of common substituents; OCF3 ~1.0, CF3 ~0.9). Unlike CF3/OCF3 the sulfur can be oxidized to -S(O)CF3 and -S(O)2CF3.",
   "med_chem_notes": "One of the most lipophilic substituents available (pi ~1.4), used to raise membrane permeability and CNS exposure; strongly sigma electron-withdrawing; the sulfur is a metabolic soft spot, oxidizable to the sulfoxide and sulfone. Common in agrochemicals; in medicine the clearest marketed example is the VETERINARY coccidiostat toltrazuril, and the human anorectic tiflorex never reached wide use - SCF3 remains uncommon in approved human drugs.",
+  "med_chem": {
+    "physical": "One of the most lipophilic substituents available (pi ~1.4) and strongly sigma electron-withdrawing. Large and polarisable.",
+    "binding": "No hydrogen bonding; it is a pure lipophilicity and electronics lever, used to push membrane and CNS penetration.",
+    "metabolism": "The sulfur is the weak point - oxidation to the sulfoxide and sulfone destroys much of the lipophilicity advantage and must be checked.",
+    "use": "The strongest readily available lipophilicity boost when CNS exposure is the goal, and a lever for electron withdrawal at the same time.",
+    "watch": "Rare in approved human drugs, and this is informative. The clearest marketed example is the VETERINARY coccidiostat toltrazuril; the human anorectic tiflorex never reached wide use. S-oxidation and the sheer lipophilicity are the practical reasons.",
+    "seen_in": "Agrochemicals, veterinary antiparasitics (toltrazuril), and occasional CNS lead-optimisation work."
+  },
   "example": {
     "name": "Toltrazuril",
     "smiles": "CC1=C(C=CC(=C1)N2C(=O)NC(=O)N(C2=O)C)OC3=CC=C(C=C3)SC(F)(F)F",

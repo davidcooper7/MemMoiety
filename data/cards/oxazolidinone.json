@@ -14,6 +14,14 @@
   "what_it_is": "A saturated five-membered ring with ring O and N and a carbonyl at C2 between them: a carbamate (-O-C(=O)-NH-) closed into a ring.",
   "disambiguation": "vs oxazole / oxazoline: those are aromatic or unsaturated and lack the carbamate C=O. vs lactam: a lactam is a cyclic amide (C-C(=O)-N); oxazolidinone is a cyclic CARBAMATE (O-C(=O)-N). vs cyclic urea / imidazolidinone: the urea carbonyl sits between two N's, here it sits between O and N. vs hydantoin: hydantoin has two carbonyls and two N's. vs oxazolidine-2-thione: C=S not C=O.",
   "med_chem_notes": "Carbamate N-H is a weak H-bond donor and the carbonyl O a good acceptor; more hydrolytically stable than an acyclic ester or carbamate. Non-basic ring. Pharmacophore of the oxazolidinone antibiotic class (linezolid) and a classic Evans chiral auxiliary.",
+  "med_chem": {
+    "physical": "A cyclic carbamate: neutral, non-basic, with one weak donor N-H and two acceptors. More hydrolytically stable than either an acyclic carbamate or an ester.",
+    "binding": "Donor and acceptor fixed in a small rigid ring, with the C5 substituent held on a defined stereocentre - the S enantiomer is the active one in the antibacterials.",
+    "metabolism": "The ring is stable; linezolid is cleared mainly by non-enzymatic morpholine oxidation rather than by ring opening, which is unusual and gives it reliable oral exposure.",
+    "use": "A compact, metabolically robust, stereodefined core. It is also the Evans chiral auxiliary, so the enantiopure building blocks are cheap and available.",
+    "watch": "Linezolid is a reversible MAO inhibitor, giving serotonin-syndrome and tyramine interactions, and long courses cause myelosuppression and optic neuropathy - class effects, not ring chemistry.",
+    "seen_in": "Oxazolidinone antibacterials (linezolid, tedizolid) and factor Xa inhibitors (rivaroxaban)."
+  },
   "example": {
     "name": "Linezolid",
     "smiles": "CC(=O)NC[C@H]1CN(c2ccc(N3CCOCC3)c(F)c2)C(=O)O1",

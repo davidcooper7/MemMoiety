@@ -13,6 +13,14 @@
   "what_it_is": "A five-membered ring with sulfur and nitrogen in a 1,3 arrangement and a single C=N double bond at C2; the 4,5-positions are saturated.",
   "disambiguation": "vs thiazole (aromatic, two ring double bonds), vs oxazoline (oxygen instead of the ring sulfur), vs thiazolidine (fully saturated, no C=N) and vs thiazolidinedione (two ring carbonyls). Like oxazoline but with a soft sulfur donor; biosynthetically derived from cysteine (where oxazoline comes from serine/threonine).",
   "med_chem_notes": "Cysteine-derived motif common in natural products (siderophores, firefly luciferin) and an intermediate on the way to the aromatic thiazole in nonribosomal-peptide biosynthesis. Serves as a rigidified H-bond acceptor / metal-binding element. This card ships without an example structure: the marketed drugs usually associated with it keep a different oxidation state or ring - bleomycin carries aromatic bithiazole, and levamisole's C=N sits at a ring fusion rather than inside the thiazoline ring.",
+  "med_chem": {
+    "physical": "Non-aromatic, with an sp3 C4-C5 and a C=N that is a moderate acceptor. The sulfur is soft and polarisable.",
+    "binding": "A rigidified acceptor and a good soft-metal ligand - which is exactly its role in the siderophores, where thiazolines help wrap iron.",
+    "metabolism": "Hydrolytically labile relative to the aromatic thiazole, and readily oxidised to it.",
+    "use": "A cysteine-derived motif from nonribosomal peptide biosynthesis, where it is the intermediate on the way to the aromatic thiazole. Used in chemical biology for metal binding and as a conformational constraint.",
+    "watch": "This card ships without an example structure, because the marketed drugs usually associated with it carry a different oxidation state or ring - bleomycin has the aromatic bithiazole, and levamisole's C=N sits at a ring fusion rather than inside a thiazoline.",
+    "seen_in": "Siderophores, firefly luciferin, and nonribosomal peptide natural products."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

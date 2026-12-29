@@ -14,6 +14,14 @@
   "what_it_is": "A thiophene fused to a pyridine ring. In medicinal chemistry 'the thienopyridines' are the antiplatelet class built on a 4,5,6,7-tetrahydrothieno[3,2-c]pyridine (saturated N-ring); fully aromatic thieno[x,y-z]pyridine isomers also serve as scaffolds.",
   "disambiguation": "vs thienopyrimidine (TWO N in the 6-ring -- a pyrimidine kinase-hinge scaffold; thienopyridine has one ring N); vs tetrahydroisoquinoline (benzo, not thiophene, fused); vs benzothiophene (no ring N). Several fusion isomers exist ([2,3-b], [3,2-b], [2,3-c], [3,2-c]); the P2Y12 drugs are specifically the tetrahydro-[3,2-c].",
   "med_chem_notes": "The antiplatelet thienopyridines (ticlopidine, clopidogrel, prasugrel) are PRODRUGS -- CYP oxidation opens the thiophene to a reactive thiol that covalently blocks P2Y12. Flags: CYP2C19 variability (clopidogrel), thiophene bioactivation/idiosyncratic tox. The saturated ring N is a basic aliphatic amine.",
+  "med_chem": {
+    "physical": "The saturated ring nitrogen is a basic aliphatic amine, cationic at pH 7.4; the fused thiophene is lipophilic and aromatic.",
+    "binding": "The parent drug does not bind the target at all. The active species is a ring-opened thiol metabolite that forms a disulfide bond with a cysteine of the P2Y12 receptor - irreversible, so platelet inhibition lasts the life of the platelet.",
+    "metabolism": "This is the whole story. CYP oxidation opens the thiophene to a thiolactone and then to the active thiol. Clopidogrel needs two CYP steps including CYP2C19, prasugrel needs one and is far less variable, and ticlopidine was displaced for toxicity.",
+    "use": "An irreversible antiplatelet prodrug class, where the bioactivation is deliberate rather than accidental.",
+    "watch": "CYP2C19 poor metabolisers get substantially less active metabolite from clopidogrel and have worse outcomes after stenting - a clinically actionable pharmacogenetic interaction, and the reason prasugrel and ticagrelor exist. Thiophene bioactivation also brings idiosyncratic toxicity, which is why ticlopidine causes neutropenia.",
+    "seen_in": "P2Y12 antiplatelet agents (clopidogrel, prasugrel, ticlopidine)."
+  },
   "example": {
     "name": "Clopidogrel",
     "smiles": "COC(=O)[C@H](c1ccccc1Cl)N1CCc2sccc2C1",

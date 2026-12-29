@@ -13,6 +13,14 @@
   "what_it_is": "Six-membered saturated ring with sulfur at position 1 and an NH at position 4 - morpholine with its ring oxygen replaced by sulfur.",
   "disambiguation": "vs morpholine: identical ring but O1 to S1, so thiomorpholine is more lipophilic and its sulfur is oxidizable (to sulfoxide and sulfone). vs piperazine: the second heteroatom is a basic NH, not S. vs thiane: thiane has no ring N. The ring N is a weakly basic secondary amine (comparable to morpholine, pKaH ~8.4); the sulfur, not the nitrogen, is what distinguishes it chemically and metabolically.",
   "med_chem_notes": "Ring S is readily oxidized metabolically to the sulfoxide and sulfone; the thiomorpholine 1,1-dioxide (sulfone) is a more polar, metabolically hardened surrogate and is in fact the form that reaches the market (nifurtimox), which is why no plain-thiomorpholine example is shown here. More lipophilic than morpholine. Ring NH is weakly basic and an H-bond donor/acceptor.",
+  "med_chem": {
+    "physical": "More lipophilic than morpholine. The ring N-H is weakly basic (pKaH ~9) and a donor; the sulfur is a weak acceptor and readily oxidised.",
+    "binding": "A donor and a basic centre plus a soft polarisable sulfur - morpholine's shape with more lipophilicity and less acceptor strength at the heteroatom.",
+    "metabolism": "The sulfur oxidises to the sulfoxide and sulfone in vivo, which changes polarity substantially and is usually the first clearance step.",
+    "use": "A more lipophilic morpholine replacement. In practice the 1,1-dioxide is the version that gets used, because it is metabolically hardened and more polar.",
+    "watch": "This card ships without an example structure because the marketed form is the sulfone, not the plain sulfide - nifurtimox carries a thiomorpholine 1,1-dioxide. Expect to install the dioxide rather than the parent.",
+    "seen_in": "As the 1,1-dioxide: antitrypanosomals (nifurtimox) and various discovery compounds."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

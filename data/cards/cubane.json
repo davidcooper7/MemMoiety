@@ -12,6 +12,14 @@
   "what_it_is": "A rigid cubic C8 cage hydrocarbon — eight CH vertices at the corners of a cube, every carbon sp3 and bonded to three others.",
   "disambiguation": "A saturated (sp3) benzene bioisostere: a 1,4-disubstituted cubane mimics a para-disubstituted benzene (its 1,4 vertices sit ~2.7 Å apart, close to benzene's para distance), and newer chemistry extends cubane to ortho/meta isosteres too. Distinct from bicyclo[1.1.1]pentane (BCP), a smaller cage that mimics a shorter para-phenyl/alkyne spacer, and from adamantane, a larger lipophilic diamondoid that is not a benzene isostere. Strained but kinetically stable.",
   "med_chem_notes": "Replacing a flat phenyl with a cubane raises Fsp3 ('escaping flatland'), often improving aqueous solubility and reducing CYP-mediated metabolism and pi-stacking off-target liabilities, while holding similar substituent geometry. Highly strained yet surprisingly robust under normal conditions; metal catalysts can trigger cage rearrangement. Still a frontier building block - no marketed drug contains a cubane, so this card ships without an example structure.",
+  "med_chem": {
+    "physical": "Extremely strained, yet kinetically robust at ordinary temperatures. Rigid, saturated, and it holds its 1,4-substituents at a separation close to a para-phenyl's.",
+    "binding": "A purely steric, three-dimensional filler - no aromaticity, no hydrogen bonding, no stacking.",
+    "metabolism": "No aromatic or benzylic positions, so it removes those oxidation routes entirely.",
+    "use": "A benzene bioisostere taken further than BCP: raising Fsp3, improving solubility, and cutting the CYP metabolism and off-target pi-stacking that flat rings bring.",
+    "watch": "Transition-metal catalysts can trigger cage rearrangement, which constrains the synthetic routes available. Still a frontier building block - no marketed drug contains a cubane, so this card ships without an example structure.",
+    "seen_in": "Discovery-stage compounds and energetic materials; not yet in any approved drug."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

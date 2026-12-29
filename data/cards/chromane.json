@@ -15,6 +15,14 @@
   "what_it_is": "A benzene ring fused to a saturated six-membered oxygen-containing ring (a benzo-fused tetrahydropyran), with the ring oxygen adjacent to the aromatic ring.",
   "disambiguation": "Fully saturated in the O-ring and carbonyl-free, which separates it from chromene (one C=C in the O-ring), chromone (4H-chromen-4-one, a 4-pyranone with a ring ketone) and coumarin (2H-chromen-2-one, a lactone with a 2-oxo). Swapping the ring O for N gives tetrahydroquinoline; contracting the O-ring to five members gives 2,3-dihydrobenzofuran.",
   "med_chem_notes": "Lipophilic, oxidatively more robust saturated scaffold; 6-hydroxychromane (chromanol) is the antioxidant pharmacophore of the tocopherols/vitamin E and of trolox. C2 (O-adjacent) and the benzylic C4 are the main sites of oxidative metabolism; C2 is a common stereocentre.",
+  "med_chem": {
+    "physical": "Lipophilic and neutral, with the pyran oxygen a weak acceptor. The saturated ring puckers, and C2 is commonly a stereocentre.",
+    "binding": "A three-dimensional lipophilic bicycle with one weak acceptor. The 6-hydroxychromane (chromanol) version adds a phenol that is the actual antioxidant pharmacophore of vitamin E.",
+    "metabolism": "More oxidatively robust than chromene or chromone, but the O-adjacent C2 and the benzylic C4 are the predictable CYP sites.",
+    "use": "A saturated, Fsp3-rich replacement for a flat benzofused aromatic, and the core of the tocopherols. Nebivolol uses two chromane units to build its unusual stereochemistry.",
+    "watch": "Multiple stereocentres: nebivolol is a mixture of enantiomers with different pharmacology - one blocks beta-1, the other mediates the nitric-oxide effect - so 'the drug' is really two drugs.",
+    "seen_in": "Vasodilating beta-blockers (nebivolol), vitamin E and trolox, and chromanol natural products."
+  },
   "example": {
     "name": "Nebivolol",
     "smiles": "C1CC2=C(C=CC(=C2)F)OC1C(CNCC(C3CCC4=C(O3)C=CC(=C4)F)O)O",

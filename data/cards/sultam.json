@@ -12,6 +12,14 @@
   "what_it_is": "A cyclic sulfonamide: a ring that incorporates the -S(=O)2-N< linkage (the sulfonamide analog of a lactam). SMILES shown is a representative 5-membered gamma-sultam; ring size varies.",
   "disambiguation": "Key is what sits in the ring next to the sulfonyl: sultam has ring N-S(=O)2 (nitrogen), whereas a sultone has ring O-S(=O)2 (oxygen, a cyclic sulfonate ester that is an alkylating/genotoxic alert). A lactam has ring N-C(=O) (carbonyl, not sulfonyl). Versus an ordinary acyclic sulfonamide (R-SO2-NR2), the sultam is simply the intramolecular/cyclic version.",
   "med_chem_notes": "Metabolically robust and conformationally constrained; the sulfonyl leaves the nitrogen essentially non-basic and, if N-H, a weak H-bond donor. Appears in marketed drugs, e.g. the benzothiazine 1,1-dioxide core of the oxicams (piroxicam, meloxicam), and in the benzisothiazole dioxide of the sweetener saccharin.",
+  "med_chem": {
+    "physical": "A cyclic sulfonamide. The sulfonyl group leaves the nitrogen entirely non-basic, and an N-H sultam is a weak donor; conformationally constrained by the ring.",
+    "binding": "A rigid, non-basic, strongly accepting unit. In the oxicams the enolised benzothiazine dioxide is acidic (pKa ~4-6) and binds COX as an anion.",
+    "metabolism": "Metabolically robust - the sulfonamide bond resists hydrolysis and the ring constrains oxidation.",
+    "use": "Lock an acyclic sulfonamide into a ring and you gain rigidity and stability at no cost in polarity. The oxicam NSAIDs are built on exactly this.",
+    "watch": "The oxicams are long-half-life, highly protein-bound NSAIDs, which concentrates the usual GI toxicity - a property of the pharmacology rather than the ring.",
+    "seen_in": "Oxicam NSAIDs (piroxicam, meloxicam) and, as the benzisothiazole dioxide, saccharin."
+  },
   "example": {
     "name": "Piroxicam",
     "smiles": "CN1C(C(=O)Nc2ccccn2)=C(O)c2ccccc2S1(=O)=O",

@@ -14,6 +14,14 @@
   "what_it_is": "An aryl ether joined to a 3-amino-2-hydroxypropyl chain: Ar-O-CH2-CH(OH)-CH2-NH-R; the oxypropanolamine side chain of beta-blockers.",
   "disambiguation": "Versus the phenylethanolamine (beta-agonist) core, this inserts an -O-CH2- between the ring and the aminoalcohol, so the chain is an aryloxy-AMINOPROPANOL (ether O + 3 C) instead of an aryl-AMINOETHANOL (2 C) - that single homologation is what shifts agonist pharmacology to antagonism. The amine is usually a secondary isopropyl or tert-butyl amine.",
   "med_chem_notes": "Defines the '-olol' beta-blockers (propranolol, metoprolol, atenolol); the beta-hydroxyl is a stereocenter (S is the eutomer); basic secondary amine pKaH ~9.5, cationic at physiological pH; the aryl ether linkage is metabolically more robust than a benzylic C-O.",
+  "med_chem": {
+    "physical": "The secondary amine is basic (pKaH ~9.5) and cationic at pH 7.4; the benzylic-adjacent hydroxyl is polar and is a stereocentre, with S as the eutomer in the beta-blockers.",
+    "binding": "A three-point pharmacophore in one motif: the aryl ether fills the lipophilic pocket, the hydroxyl hydrogen bonds to the receptor serine, and the protonated amine salt-bridges to the conserved aspartate. This is what makes every '-olol' a beta-blocker.",
+    "metabolism": "The aryl ether oxygen is far more robust than a benzylic C-O would be, which is a deliberate design feature. Clearance is usually CYP2D6 on the aryl ring or N-dealkylation; propranolol is extensively first-pass metabolised while atenolol, being much more polar, is renally cleared.",
+    "use": "The defining beta-adrenergic antagonist scaffold. Ring substitution tunes beta-1 selectivity and lipophilicity tunes CNS penetration.",
+    "watch": "Only one enantiomer carries the activity, so racemic dosing means half the material is ballast. Lipophilic members cross into the CNS and cause vivid dreams and fatigue; the polar ones do not.",
+    "seen_in": "Beta-blockers (propranolol, metoprolol, atenolol, bisoprolol)."
+  },
   "example": {
     "name": "Propranolol",
     "smiles": "CC(C)NCC(O)COc1cccc2ccccc12",

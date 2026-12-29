@@ -15,6 +15,14 @@
   "what_it_is": "A fully saturated seven-membered ring containing one nitrogen -- piperidine ring-expanded by one CH2.",
   "disambiguation": "vs piperidine (6-membered, one N); vs azepine (unsaturated 7-ring); vs azocane (8-membered) and pyrrolidine (5-membered); vs diazepane (two N in the 7-ring). Key: 7 ring atoms, exactly one N, fully saturated.",
   "med_chem_notes": "Secondary aliphatic amine, pKaH ~11 - protonated/cationic at pH 7.4, like piperidine. The larger, more flexible ring samples more conformations than piperidine (an entropic cost, but it can reach deeper pockets). Marketed examples: the azepan-4-yl of azelastine and the azepan-1-yl of the sulfonylurea tolazamide. Informally 'homopiperidine'.",
+  "med_chem": {
+    "physical": "A secondary aliphatic amine, pKaH ~11, so fully protonated and cationic at pH 7.4 - essentially the same basicity as piperidine.",
+    "binding": "A cationic donor on a larger, more flexible ring. The seven-membered ring samples more conformations than piperidine, which costs entropy on binding but lets the substituents reach deeper or more awkward pockets.",
+    "metabolism": "Ring oxidation alpha to nitrogen and N-dealkylation, as for any saturated amine; the extra CH2 groups add CYP sites.",
+    "use": "The 'homopiperidine' move: swap a six-ring for a seven-ring when the vectors are nearly right but the reach is short. It changes geometry without changing basicity.",
+    "watch": "Flexibility is the trade - more conformers means a larger entropic penalty and often weaker binding unless the extra reach genuinely pays.",
+    "seen_in": "Antihistamines (azelastine) and sulfonylureas (tolazamide)."
+  },
   "example": {
     "name": "Azelastine",
     "smiles": "CN1CCCC(n2nc(Cc3ccc(Cl)cc3)c3ccccc3c2=O)CC1",

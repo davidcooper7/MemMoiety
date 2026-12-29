@@ -12,6 +12,14 @@
   "what_it_is": "The condensation product of a carbonyl (aldehyde or ketone) with a hydrazine: a C=N double bond whose nitrogen is itself bonded to a second (amino) nitrogen (C=N-N).",
   "disambiguation": "vs imine / Schiff base (C=N-C or C=N-H): the hydrazone has an extra N-N bond (C=N-NR2); the adjacent nitrogen lone pair stabilizes the C=N, so hydrazones are much more hydrolytically stable than simple imines. vs oxime (C=N-O): N-N vs N-O on the imine nitrogen. vs azo (-N=N-): hydrazone is C=N-N, azo is N=N. vs hydrazide (R-C(=O)-NH-NH2): a hydrazide has a carbonyl and a saturated N-N and no C=N; an acylhydrazone is the hydrazone made from a hydrazide.",
   "med_chem_notes": "The C=N-N (especially acylhydrazone) is a pH-sensitive cleavable linkage - hydrolyzes faster at acidic pH, exploited as an acid-labile linker for endosomal/lysosomal payload release (ADCs, prodrugs). Often flagged as a potentially reactive/metabolically labile (PAINS-adjacent) motif and avoided as a permanent pharmacophore unless stabilized.",
+  "med_chem": {
+    "physical": "Planar and conjugated; more hydrolytically stable than a plain imine because the second nitrogen donates into the C=N, and acylhydrazones are more stable still.",
+    "binding": "A planar donor/acceptor array that also chelates metals through the C=N nitrogen and the acyl oxygen.",
+    "metabolism": "Hydrolysis back to the carbonyl and hydrazide is the governing reaction, and it is strongly pH-dependent - slow at pH 7.4 and much faster at the pH 5 of the endosome.",
+    "use": "That pH dependence is exploited deliberately: the acylhydrazone is the classic acid-labile linker, stable in plasma and cleaved after endocytosis, used in antibody-drug conjugates and targeted prodrugs.",
+    "watch": "A recognised PAINS-adjacent motif - acylhydrazones are frequent assay artefacts - and the hydrazine it releases on hydrolysis brings its own genotoxicity question. E/Z isomerism complicates characterisation.",
+    "seen_in": "Nitrofuran antimicrobials (nitrofurantoin, nifurtimox) and acid-cleavable conjugate linkers."
+  },
   "example": {
     "name": "Nitrofurantoin",
     "smiles": "O=C1CN(/N=C/c2ccc([N+](=O)[O-])o2)C(=O)N1",

@@ -13,6 +13,14 @@
   "what_it_is": "An amide whose carbonyl oxygen is replaced by sulfur: R-C(=S)-NR2 (a thiocarbonyl bearing one nitrogen).",
   "disambiguation": "Count heteroatoms on the thiocarbonyl carbon: thioamide = C(=S) with one N; thiourea = C(=S) with two N; thioester = R-C(=O)-S-R, where the sulfur is single-bonded in the leaving-group position and the carbonyl O is kept (opposite placement of S). Versus a normal amide the only change is O to S, giving a larger, softer, more polarizable double-bond partner.",
   "med_chem_notes": "Metabolic/tox alert: thioamides are oxidatively bioactivated (CYP/FMO) to reactive S-oxides and are associated with hepatotoxicity - the antitubercular thioamides ethionamide and prothionamide are the clinical examples, and thioacetamide is the classic hepatotoxin. (Methimazole is a related cyclic thione, not a true thioamide: its C=S carries two ring nitrogens.) The N-H is more acidic and a stronger H-bond donor than an amide, while S is a weaker acceptor than O; raises logP and, like amides, shows restricted rotation.",
+  "med_chem": {
+    "physical": "More lipophilic than an amide and a worse acceptor at sulfur, but the N-H is more acidic and a stronger donor. Like an amide it shows restricted rotation.",
+    "binding": "A stronger donor and weaker acceptor than the amide it replaces, with a larger, softer sulfur - which can be an advantage against a soft metal or a lipophilic pocket.",
+    "metabolism": "The defining liability. CYP and FMO oxidise the C=S to the S-oxide and onward, releasing reactive sulfur that covalently modifies protein. This is a bioactivation pathway, not a clearance route.",
+    "use": "An amide replacement chosen for extra lipophilicity, a stronger N-H, or slower rotation. In the antituberculars the bioactivation is actually the mechanism - EthA activates ethionamide inside the mycobacterium.",
+    "watch": "A recognised structural alert with clinical precedent: ethionamide and prothionamide are hepatotoxic, and thioacetamide is a laboratory hepatotoxin. Note that methimazole is a cyclic thione, not a true thioamide - its C=S carries two ring nitrogens.",
+    "seen_in": "Second-line antituberculars (ethionamide, prothionamide)."
+  },
   "example": {
     "name": "Ethionamide",
     "smiles": "CCc1cc(C(N)=S)ccn1",

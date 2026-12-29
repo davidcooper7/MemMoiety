@@ -13,6 +13,14 @@
   "what_it_is": "A strained cage of two bridgehead carbons joined by three CH2 bridges; the 1,3-disubstituted form presents its two exit vectors nearly linearly, like the 1,4 (para) vectors of a benzene ring.",
   "disambiguation": "vs para-substituted benzene (phenyl): BCP is the saturated, non-aromatic, non-planar surrogate that mimics the 1,4 geometry but with no aromatic ring, no pi-stacking and higher Fsp3. vs cubane and bicyclo[2.2.2]octane (BCO): other rigid para-benzene surrogates with longer bridgehead-bridgehead distances (BCP is the shortest, ~1.9 A). vs a simple cyclopentane or spirocycle: BCP is a rigid bridged cage, not a flexible monocycle.",
   "med_chem_notes": "The classic para-phenyl bioisostere: replacing a benzene with BCP typically raises solubility, lowers logP, removes aromatic C-H oxidation liabilities and increases Fsp3/3D character while preserving substituent geometry. Chemically and metabolically robust; made from [1.1.1]propellane. No marketed drug yet carries a BCP, so no example structure is shown here.",
+  "med_chem": {
+    "physical": "Rigid, strained and saturated, with the two bridgehead substituents held almost exactly 1,4 - the same separation as a para-disubstituted benzene. It lowers logP and raises Fsp3 relative to phenyl.",
+    "binding": "No pi system, so no stacking: it preserves the geometry of a para-phenyl while removing the flat aromatic surface. That is simultaneously the gain and the loss.",
+    "metabolism": "Chemically and metabolically robust, with no aromatic C-H to hydroxylate and no benzylic positions.",
+    "use": "The classic para-phenyl bioisostere. Swapping benzene for BCP typically improves solubility, cuts logP, removes an aromatic oxidation soft spot and reduces pi-stacking-driven off-target binding.",
+    "watch": "If the phenyl was earning its keep by stacking, BCP will lose potency - it is a geometric replacement, not an electronic one. Made from [1.1.1]propellane, which is not trivial at scale. No marketed drug yet carries one, so this card ships without an example structure.",
+    "seen_in": "Clinical-stage compounds across several companies; a leading escape-from-flatland building block."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

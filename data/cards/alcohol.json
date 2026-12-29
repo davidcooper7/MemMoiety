@@ -13,6 +13,14 @@
   "what_it_is": "A hydroxyl (-OH) bonded to an sp3 (aliphatic) carbon.",
   "disambiguation": "Neutral -OH on a plain carbon; acts as both H-bond donor and acceptor. vs phenol: -OH on an aromatic ring — far more acidic (pKa ~10 vs aliphatic ~16) and a stronger donor/conjugation site. vs ether: O-C with no H. vs carboxylic acid: -OH on a carbonyl (acidic).",
   "med_chem_notes": "H-bond donor and acceptor; raises solubility and lowers logP. Common phase II handle (glucuronidation/sulfation) and oxidation site (-> ketone/aldehyde/acid), so it can help potency but may be a clearance liability. Chiral when on a stereocenter.",
+  "med_chem": {
+    "physical": "A donor and an acceptor in one small group; neutral across the physiological range (pKa ~16). It lowers logP by roughly 1 log unit relative to the parent CH.",
+    "binding": "The most economical way to add a hydrogen-bond donor - one oxygen, one hydrogen, high ligand efficiency. On a stereocentre it also fixes geometry.",
+    "metabolism": "A phase II handle: glucuronidation and sulfation are fast and are the usual clearance route. It can also be oxidised to the ketone, aldehyde or acid.",
+    "use": "The default polarity and donor addition. When conjugation clears it too fast, the standard responses are to block the position sterically or replace it with a difluoromethyl, which keeps the donor and loses the conjugation.",
+    "watch": "Rapid glucuronidation can dominate clearance and limit exposure; and a primary alcohol next to an aromatic ring oxidises readily to the aldehyde, which brings its own reactivity.",
+    "seen_in": "Beta-2 agonists (salbutamol), antimycobacterials (ethambutol), antibacterials (chloramphenicol), and most steroid and sugar-containing drugs."
+  },
   "example": {
     "name": "Ethambutol",
     "smiles": "CC[C@@H](CO)NCCN[C@@H](CC)CO",

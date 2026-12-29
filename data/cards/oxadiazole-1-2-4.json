@@ -13,6 +13,14 @@
   "what_it_is": "Aromatic 5-membered ring with one oxygen and two nitrogens at positions 1, 2 and 4 (ring sequence O-N-C-N-C).",
   "disambiguation": "1,2,4 has the O next to one N, with the second N across the ring (O-N-C-N-C). 1,3,4-oxadiazole puts the O between the two carbons with the N-N together (O-C-N-N-C). 1,2,5 (furazan) has the two N's flanking the O.",
   "med_chem_notes": "Widely used as a hydrolytically stable bioisostere for esters and amides. Mildly electron-poor; contributes little basicity.",
+  "med_chem": {
+    "physical": "Flat, mildly electron-poor and essentially non-basic. Low molecular weight for the polarity it adds.",
+    "binding": "Two weak acceptors on a small planar ring. It reproduces the spatial arrangement and dipole of an ester or amide without the carbonyl.",
+    "metabolism": "Hydrolytically stable, which is exactly the point - it survives the esterases and amidases that would cleave the group it replaces.",
+    "use": "The standard hydrolytically stable ester and amide bioisostere. Where an ester is needed for geometry but not for cleavage, this ring is the usual answer.",
+    "watch": "It is a weaker acceptor than the carbonyl it replaces, so potency can drop even when geometry is preserved; and it is more lipophilic than an amide.",
+    "seen_in": "Nonsense-mutation readthrough agents (ataluren), antitussives (oxolamine), and widely in discovery as an amide replacement."
+  },
   "example": {
     "name": "Ataluren",
     "smiles": "O=C(O)c1cccc(c1)-c1noc(-c2ccccc2F)n1",

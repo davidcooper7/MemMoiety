@@ -15,6 +15,14 @@
   "what_it_is": "A benzofused dihydropyran (chromane) carrying a benzylic ketone at C4; the 2,3-dihydro (saturated) counterpart of chromone.",
   "disambiguation": "vs chromone (4H-chromen-4-one) = retains the C2=C3 double bond (an unsaturated gamma-pyranone / vinylogous ester). vs chromane = no carbonyl at all. vs coumarin (2H-chromen-2-one) = the carbonyl is a LACTONE at C2 (O-C=O, next to the ring O), NOT a C4 ketone. Key: chromanone's C=O is a true aryl KETONE at C4 and C2-C3 are saturated sp3.",
   "med_chem_notes": "C4 is a conjugated aryl ketone (H-bond acceptor); C2/C3 are sp3 handles bearing stereochemistry (flavanones are 2-aryl chromanones). C3 is enolizable for functionalization. Moderate lipophilicity; the scaffold reaches the clinic mostly through plant flavanonols - silibinin, the main milk-thistle constituent, is marketed as a hepatoprotectant and as an intravenous antidote for amatoxin poisoning.",
+  "med_chem": {
+    "physical": "Moderately lipophilic; the C4 aryl ketone is conjugated into the ring and is a good acceptor. C2 and C3 are sp3 and carry stereochemistry.",
+    "binding": "A single strong acceptor on a semi-rigid bicycle, with the sp3 C2 substituent projecting out of plane - the arrangement that makes the flavanones three-dimensional where the flavones are flat.",
+    "metabolism": "C3 is enolizable and oxidisable; the saturated positions are the CYP sites. Flavanone natural products are heavily glucuronidated and sulfated.",
+    "use": "A partly saturated chromone - used to break planarity while keeping the C4 acceptor, and the scaffold of the flavanones and flavanonols.",
+    "watch": "C2 epimerisation through the enol is possible, so enantiopure flavanones can racemise; polyphenolic members carry the usual promiscuity flags.",
+    "seen_in": "Hepatoprotectants and amatoxin antidotes (silibinin) and the flavanone natural products (naringenin, hesperetin)."
+  },
   "example": {
     "name": "Silibinin",
     "smiles": "COC1=C(C=CC(=C1)[C@@H]2[C@H](OC3=C(O2)C=C(C=C3)[C@@H]4[C@H](C(=O)C5=C(C=C(C=C5O4)O)O)O)CO)O",

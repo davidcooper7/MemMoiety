@@ -13,6 +13,14 @@
   "what_it_is": "A carbonyl (C=O) bearing one hydrogen and one carbon substituent (R-CHO).",
   "disambiguation": "The lone H on the carbonyl carbon is the signature. vs ketone: carbonyl flanked by two carbons (no H), markedly less electrophilic and not easily oxidized. vs carboxylic acid: an -OH on the carbonyl. The C-H distinguishes aldehyde and makes it the most reactive of the simple carbonyls.",
   "med_chem_notes": "Highly electrophilic — a reactivity/tox flag (Schiff-base formation with Lys, protein crosslinking); rarely retained in a final drug except as a deliberate warhead. Readily oxidized to the acid or reduced to a primary alcohol; forms hydrates and hemiacetals.",
+  "med_chem": {
+    "physical": "Neutral and polar. The most electrophilic of the ordinary carbonyls, because the single hydrogen offers neither the steric bulk nor the electron donation that flanking carbons give a ketone. Electron-poor aldehydes hydrate appreciably.",
+    "binding": "A strong acceptor, but it rarely binds and stays bound: with a lysine it condenses to an imine, and with an active-site serine or cysteine it forms a hemiacetal or thiohemiacetal - a reversible covalent transition-state mimic.",
+    "metabolism": "Short-lived in vivo. Aldehyde dehydrogenase oxidises it to the carboxylic acid and aldo-keto reductases reduce it to the primary alcohol, usually within minutes.",
+    "use": "Chosen only when the electrophilicity IS the mechanism - peptidic protease inhibitors and reversible covalent warheads. Otherwise it is an intermediate, not a destination.",
+    "watch": "A structural alert. Schiff-base formation with lysine crosslinks protein, and the genotoxicity of formaldehyde and acetaldehyde colours the whole class. Rapid clearance also makes exposure hard to sustain.",
+    "seen_in": "Reversible covalent protease inhibitors, and aminoglycosides such as streptomycin where the aldehyde is part of the sugar."
+  },
   "example": {
     "name": "Streptomycin",
     "smiles": "CN[C@@H]1[C@H](O[C@H]2[C@H](O[C@H]3[C@H](O)[C@@H](O)[C@H](N=C(N)N)[C@@H](O)[C@@H]3N=C(N)N)O[C@@H](C)[C@]2(O)C=O)O[C@@H](CO)[C@H](O)[C@H]1O",

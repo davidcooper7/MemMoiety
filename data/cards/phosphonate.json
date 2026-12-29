@@ -13,6 +13,14 @@
   "what_it_is": "A phosphorus(V) centre with a direct carbon-phosphorus bond, a P=O, and two hydroxyl (or ester) oxygens: C-P(=O)(OH)2.",
   "disambiguation": "The defining feature is the direct C-P bond. Not phosphate (C-O-P: phosphorus bound to carbon through oxygen, and far more readily hydrolysed/metabolised); not phosphinate (two C-P bonds, one OH); not phosphonamidate (one P-N). The C-P bond is the stability tell.",
   "med_chem_notes": "Diacid: pKa1 ~1-2, pKa2 ~6-8, so largely dianionic at physiological pH -> very polar, poor passive permeability, usually dosed as POM/ProTide-type prodrug esters. Common phosphate/carboxylate bioisostere with a hydrolytically stable C-P bond; strong metal chelation (bisphosphonates bind bone mineral).",
+  "med_chem": {
+    "physical": "A diacid: pKa1 ~1-2 and pKa2 ~6-8, so largely dianionic at physiological pH. Extremely polar, with essentially no passive permeability.",
+    "binding": "A tetrahedral dianion that mimics a phosphate or a carboxylate, and chelates divalent metals strongly - the bisphosphonates bind hydroxyapatite calcium, which is how they target bone.",
+    "metabolism": "The C-P bond is hydrolytically and enzymatically stable, unlike the O-P bond of a phosphate - that stability is the entire reason for using a phosphonate instead.",
+    "use": "A metabolically stable phosphate mimic. Because the charge blocks absorption, it is almost always dosed as a prodrug ester - the POM esters of tenofovir disoproxil or the ProTide of tenofovir alafenamide.",
+    "watch": "Oral bioavailability of the free acid is very low (bisphosphonates are around 1%), and metal chelation means food and antacids interfere badly. Bisphosphonates also accumulate in bone for years.",
+    "seen_in": "Antivirals (tenofovir), bisphosphonates for bone disease (alendronate), and antibacterials (fosfomycin)."
+  },
   "example": {
     "name": "Fosfomycin",
     "smiles": "C[C@@H]1O[C@@H]1P(=O)(O)O",

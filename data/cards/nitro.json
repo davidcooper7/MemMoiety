@@ -13,6 +13,14 @@
   "what_it_is": "A carbon-bound nitrogen doubly oxidized to two equivalent N-O bonds (resonance-averaged), written -N(+)(=O)O(-).",
   "disambiguation": "C-N bonded with two equivalent N-O bonds. Not nitroso (R-N=O, a single oxygen); not nitrite ester (R-O-N=O) or nitrate ester (R-O-NO2), where N binds through oxygen; not an N-oxide (one N-O on an amine or ring N). Both aromatic C-NO2 and aliphatic count.",
   "med_chem_notes": "Strongly electron-withdrawing (-I and -M); lowers the pKa of neighbouring groups and deactivates aromatic rings toward electrophilic substitution. Non-basic. Classic metabolic/tox liability: nitroreduction to nitroso and N-hydroxylamine intermediates drives mutagenicity and idiosyncratic toxicity, so aromatic nitro is a standard structural alert usually removed in lead optimization.",
+  "med_chem": {
+    "physical": "Strongly electron-withdrawing by both induction and resonance, and non-basic. It lowers the pKa of neighbouring acids and phenols substantially and deactivates an aromatic ring toward electrophilic substitution.",
+    "binding": "A reasonable acceptor and a large dipole, but it is chosen for electronics, not for contacts.",
+    "metabolism": "Nitroreduction is the defining reaction: nitro to nitroso to hydroxylamine to amine, through intermediates that are electrophilic and redox-active. In anaerobes and protozoa this happens fast and selectively, which is the entire basis of metronidazole's antimicrobial action.",
+    "use": "Selective bioreduction in low-oxygen organisms is a real therapeutic strategy. Outside that, the group is used in synthesis as a masked amine and a powerful activating group.",
+    "watch": "A standard structural alert, routinely removed in lead optimisation. The same nitroreduction that kills anaerobes gives mutagenic intermediates in the host; aromatic nitro groups are presumed genotoxic until shown otherwise.",
+    "seen_in": "Antiprotozoals and anti-anaerobes (metronidazole, tinidazole), urinary antiseptics (nitrofurantoin), and COX-2 inhibitors (nimesulide)."
+  },
   "example": {
     "name": "Metronidazole",
     "smiles": "Cc1ncc([N+](=O)[O-])n1CCO",

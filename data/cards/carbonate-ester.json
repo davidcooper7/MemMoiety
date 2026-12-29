@@ -13,6 +13,14 @@
   "what_it_is": "A diester of carbonic acid: a central carbonyl carbon flanked by two O-C ester oxygens, R-O-C(=O)-O-R'.",
   "disambiguation": "vs an ester (only one ester oxygen; the carbonyl carbon also bears a C-C bond), vs a carbamate (one flanking O replaced by N: R-O-C(=O)-N) and vs a urea (both flanking atoms N). So a carbonate (O,O) sits between an ester (C,O), a carbamate (O,N) and a urea (N,N). Unlike an anhydride it has a single carbonyl.",
   "med_chem_notes": "Esterase-cleavable linker frequently used as a prodrug promoiety (masking alcohols/phenols) and in self-immolative linkers. More hydrolytically labile than an ether or amide but tunable; cyclic carbonates are reactive. Low intrinsic tox, but the released leaving group governs safety.",
+  "med_chem": {
+    "physical": "Neutral and non-ionizable; three oxygens around one carbonyl make it polar but with no donor at all.",
+    "binding": "Acceptors only, and in practice it is not a binding element - it is designed to disappear.",
+    "metabolism": "Cleaved by esterases faster than an ordinary ester, because both flanking oxygens activate the carbonyl. Cleavage releases an alcohol, CO2 and a second alcohol, so nothing acidic is left behind.",
+    "use": "The workhorse prodrug promoiety for masking an alcohol or phenol, and the trigger in self-immolative linkers. Tenofovir disoproxil's two carbonates are what get the charged phosphonate across the gut wall.",
+    "watch": "Lability cuts both ways: carbonate prodrugs can hydrolyse in the formulation or in gut lumen before absorption. The safety profile is really that of the released promoiety, which must be innocuous.",
+    "seen_in": "Oral prodrugs of charged drugs (tenofovir disoproxil, candesartan cilexetil) and antibody-drug-conjugate self-immolative linkers."
+  },
   "example": {
     "name": "Tenofovir disoproxil",
     "smiles": "C[C@H](CN1C=NC2=C(N=CN=C21)N)OCP(=O)(OCOC(=O)OC(C)C)OCOC(=O)OC(C)C",

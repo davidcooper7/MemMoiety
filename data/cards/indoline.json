@@ -13,6 +13,14 @@
   "what_it_is": "Indole with the C2-C3 double bond reduced: a benzene fused to a pyrrolidine-like ring, with an aniline-type secondary amine N-H.",
   "disambiguation": "vs indole: indoline's five-membered ring is non-aromatic (sp3 C2/C3) and its nitrogen is a reduced, weakly basic aniline-type amine - not the non-basic, weakly acidic pyrrole N-H of aromatic indole. vs oxindole (indolin-2-one): oxindole adds a C2 carbonyl (lactam); indoline has none. vs 1,2,3,4-tetrahydroquinoline: indoline is a 5-membered N-ring (benzo-fused pyrrolidine), tetrahydroquinoline a 6-membered one. vs isoindoline: nitrogen at a different ring position (flanked by two benzylic CH2, not at the ring fusion).",
   "med_chem_notes": "Aniline-type nitrogen: weakly basic (pKaH ~5, far less basic than an aliphatic secondary amine) and an oxidizable aromatic amine, so it carries the usual arylamine metabolic/tox considerations and is frequently acylated or sulfonylated. Raises Fsp3 vs indole; benzylic C2/C3 are oxidation sites. Common privileged scaffold.",
+  "med_chem": {
+    "physical": "The nitrogen is an aniline-type amine, weakly basic (pKaH ~5) - far less basic than an aliphatic secondary amine, because the lone pair conjugates into the ring. Higher Fsp3 than indole.",
+    "binding": "A partly saturated bicycle with a weak donor N-H and a flat aromatic face; the sp3 C2 and C3 give out-of-plane vectors indole cannot offer.",
+    "metabolism": "Two liabilities: the benzylic C2 and C3 oxidise readily, often aromatising to the indole, and the arylamine nitrogen is subject to N-oxidation and N-hydroxylation with the usual nitrenium concern.",
+    "use": "An indole replacement that adds three-dimensionality. In practice the nitrogen is almost always acylated or sulfonylated, which removes the arylamine liability and fixes the conformation.",
+    "watch": "A free indoline N-H is an arylamine, and carries the arylamine bioactivation alert - which is precisely why marketed indolines (indapamide, silodosin) have it capped.",
+    "seen_in": "Thiazide-like diuretics (indapamide), alpha-1 blockers (silodosin), and vasodilators."
+  },
   "example": {
     "name": "Indapamide",
     "smiles": "CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1",

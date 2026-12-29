@@ -13,6 +13,14 @@
   "what_it_is": "Two guanidine units sharing a nitrogen -- a linear N-C(=N)-N-C(=N)-N chain; a doubly conjugated amidine/guanidine superbase (metformin is the N,N-dimethyl member).",
   "disambiguation": "vs guanidine (one C(=N) centre, pKaH ~13.6) -- biguanide is even more basic, among the strongest neutral organic bases in water (metformin pKa ~11.5-12.4, cationic at pH 7.4); vs amidine (one carbon, two N); vs cyanoguanidine (a C#N on the guanidine collapses basicity to near-neutral). Signature: the extended N-C-N-C-N cation delocalization.",
   "med_chem_notes": "Essentially fully protonated monocation at physiological pH (pKaH ~11.5-12.4); very polar/hydrophilic with low passive permeability (relies on OCT/MATE transporters). Antidiabetics (metformin, phenformin). Flags: lactic acidosis (phenformin withdrawn), GI effects.",
+  "med_chem": {
+    "physical": "Extremely basic - essentially a fully protonated monocation at physiological pH (pKaH ~11.5-12.4) - and exceptionally hydrophilic, with a very low logP.",
+    "binding": "A delocalised planar cation with many donors; it binds phosphates and anionic surfaces rather than classical pockets.",
+    "metabolism": "Metformin is not metabolised at all. It is absorbed and cleared entirely by transporters - OCT1 and OCT2 in and MATE1/2 out - so its pharmacokinetics are transporter pharmacology, not enzyme pharmacology.",
+    "use": "Where a permanently cationic, highly polar, transporter-handled molecule is wanted - which in practice means the antidiabetic biguanides and the cationic antiseptics.",
+    "watch": "Lactic acidosis is the class liability and is why phenformin was withdrawn; renal impairment, which blocks clearance, is the main risk factor. Negligible passive permeability means absorption depends entirely on transporter expression.",
+    "seen_in": "Antidiabetics (metformin), antimalarials (proguanil), and cationic antiseptics (chlorhexidine)."
+  },
   "example": {
     "name": "Metformin",
     "smiles": "CN(C)C(=N)N=C(N)N",

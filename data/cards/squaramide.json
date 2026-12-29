@@ -13,6 +13,14 @@
   "what_it_is": "A four-membered cyclobutenedione ('squarate') core carrying two nitrogen substituents — a rigid, partially aromatic vinylogous diamide derived from squaric acid.",
   "disambiguation": "Packs two N-H donors and two C=O acceptors on a rigid, planar 4-ring. vs urea: a single carbonyl between two N's, flexible and acyclic — squaramide is a more preorganized, stronger double H-bond donor and a urea bioisostere. vs amide: one C=O, one N. vs squaric acid: the di-hydroxy/di-one parent (no amine).",
   "med_chem_notes": "Strong, directional double H-bond donor; urea/guanidine bioisostere and a workhorse motif in anion-binding organocatalysis. The N-H's are moderately acidic (deprotonation gains ring aromatic stabilization). Rigid spacer that fixes the two N substituents at a defined distance and angle; a good carboxylate-binding mimic. Still confined to tool compounds and clinical-stage chemotypes, so no marketed example is shown here.",
+  "med_chem": {
+    "physical": "Rigid, planar and partially aromatic. The two N-H are moderately acidic, because deprotonation gains the ring aromatic stabilisation that makes squarate chemistry distinctive.",
+    "binding": "Two parallel N-H donors held at a fixed distance and angle by a four-membered ring - far more pre-organised than a urea, with a deeper, more directional double hydrogen bond. An excellent carboxylate and anion binder.",
+    "metabolism": "The cyclobutenedione core is chemically robust; little is established about its in vivo fate, because so few squaramides have been dosed.",
+    "use": "A urea or guanidine bioisostere when you need a rigid, strongly donating, neutral anion-binder - and a mainstay of anion-binding organocatalysis.",
+    "watch": "Still confined to tool compounds and clinical-stage chemotypes, so there is no accumulated safety or pharmacokinetic experience to lean on; no marketed drug contains one.",
+    "seen_in": "Chemokine-receptor antagonists in development, anion-binding catalysis, and peptidomimetic design."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

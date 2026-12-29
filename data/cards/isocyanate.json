@@ -12,6 +12,14 @@
   "what_it_is": "An R-N=C=O group: a cumulated N=C=O double-bond system (heterocumulene).",
   "disambiguation": "vs isothiocyanate (R-N=C=S): S replaces O, making it softer and less reactive. vs cyanate (R-O-C#N, O-bound) and nitrile/cyanide (R-C#N, C-bound): different connectivity. vs isocyanide/isonitrile (R-N#C). Isocyanate is the N=C=O cumulene, highly electrophilic at the central carbon.",
   "med_chem_notes": "Strongly electrophilic: reacts fast with amines to form ureas and with alcohols to form carbamates, so it is a urea/carbamate-forming REAGENT rather than a drug feature - no marketed drug carries an intact N=C=O, which is why this card ships without an example structure. Respiratory sensitizer and hydrolytically labile (reactive/tox flag).",
+  "med_chem": {
+    "physical": "Linear, neutral and strongly electrophilic at the central carbon.",
+    "binding": "Not a binding group; it acylates.",
+    "metabolism": "Hydrolyses rapidly in water to the carbamic acid and then the amine plus CO2.",
+    "use": "A reagent for making ureas and carbamates, not a drug feature. No marketed drug carries an intact N=C=O, so this card ships without an example structure.",
+    "watch": "A potent respiratory sensitiser and a cause of occupational asthma; methyl isocyanate was the Bhopal agent. Treat it as a handling hazard with real precedent.",
+    "seen_in": "Synthesis and polymer chemistry; not in drugs."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

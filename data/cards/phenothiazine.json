@@ -13,6 +13,14 @@
   "what_it_is": "A tricyclic scaffold: two benzene rings fused onto a central six-membered ring that carries a bridging N-H and, para to it, a bridging sulfur.",
   "disambiguation": "The central ring has BOTH a bridging N-H and a 1,4-related bridging sulfur. Swap that S for O and it is phenoxazine; remove the S and aromatize the central ring and it is acridine (planar, basic ring N, no N-H); a five-membered central ring with only N gives carbazole. Phenothiazine itself is butterfly-folded, not planar.",
   "med_chem_notes": "Classic antipsychotic scaffold (e.g. chlorpromazine); the ring N bears the basic aminoalkyl side chain while the folded tricycle drives D2/H1/muscarinic polypharmacology. Redox-active (easily oxidized to a colored radical cation) and linked to phototoxicity.",
+  "med_chem": {
+    "physical": "A folded, butterfly-shaped tricycle - the central ring is non-aromatic, which is what gives the dihedral between the two benzene rings. Very lipophilic, and the ring nitrogen bears the basic side chain rather than being basic itself.",
+    "binding": "The fold is the pharmacophore: the angle between the two rings positions the basic aminoalkyl chain for D2, H1, muscarinic and alpha-1 receptors simultaneously. This scaffold is promiscuous by construction, not by accident.",
+    "metabolism": "Extensively metabolised by CYP2D6 - S-oxidation, N-demethylation and ring hydroxylation - with many active metabolites and wide interindividual variation.",
+    "use": "The original antipsychotic and antihistamine scaffold. Side-chain length and the C2 substituent tune potency and receptor balance.",
+    "watch": "Redox-active: it oxidises easily to a coloured radical cation, which underlies the well-known phototoxicity and the blue-grey skin discolouration on long-term use. The receptor promiscuity gives extrapyramidal, anticholinergic and orthostatic effects together.",
+    "seen_in": "Typical antipsychotics (chlorpromazine, fluphenazine) and sedating antihistamines (promethazine)."
+  },
   "example": {
     "name": "Chlorpromazine",
     "smiles": "CN(C)CCCN1C2=CC=CC=C2SC3=C1C=C(C=C3)Cl",

@@ -13,6 +13,14 @@
   "what_it_is": "A five-membered cyclic imide (two carbonyls flanking the N) with an electron-poor C=C between the carbonyls -- an activated Michael acceptor.",
   "disambiguation": "vs succinimide (the saturated ring, NO C=C, so not electrophilic and not a Michael acceptor); vs phthalimide (the C=C is replaced by a fused benzene, so it is not a thiol warhead); vs acrylamide (an acyclic Michael acceptor, generally slower/more tunable). The ring C=C conjugated to two C=O is what makes maleimide thiol-reactive.",
   "med_chem_notes": "The workhorse thiol-Michael acceptor for cysteine bioconjugation (ADC linkers, chemical probes); fast and Cys-selective near pH 6.5-7.5. Liability: retro-Michael / thiol exchange and thiosuccinimide ring hydrolysis, addressed by self-hydrolyzing next-gen linkers. It is a conjugation reagent rather than a pharmacophore - it reaches patients inside antibody-drug conjugate linkers, not as a small-molecule drug, so no example structure is shown here.",
+  "med_chem": {
+    "physical": "Planar, neutral and strongly electron-poor: two carbonyls polarise the C=C, which is what makes it an activated Michael acceptor rather than an inert imide.",
+    "binding": "It does not bind, it conjugates. The ring C=C adds a cysteine thiolate to give a thiosuccinimide, fast and selectively near pH 6.5-7.5 where thiols are deprotonated but amines are not.",
+    "metabolism": "The adduct is the problem, not the reagent: retro-Michael exchange hands the payload to albumin and glutathione in circulation, so first-generation conjugates slowly deconjugate.",
+    "use": "The default cysteine bioconjugation chemistry for antibody-drug conjugates and chemical probes. Self-hydrolysing next-generation maleimides open the thiosuccinimide deliberately to lock the linkage.",
+    "watch": "Retro-Michael payload loss, thiosuccinimide hydrolysis giving isomeric products, and cross-reactivity with any accessible free thiol. It is a reagent, so it reaches patients only inside a conjugate.",
+    "seen_in": "Antibody-drug-conjugate linkers and cysteine-directed chemical probes; not a small-molecule pharmacophore."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

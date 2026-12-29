@@ -13,6 +13,14 @@
   "what_it_is": "A sulfur bearing a single S=O oxygen plus a lone pair, flanked by two carbons; pyramidal and stereogenic at S.",
   "disambiguation": "One oxygen on sulfur, versus two for a sulfone and none for a sulfide/thioether. The retained lone pair makes the sulfur pyramidal, so a sulfoxide with two different substituents is chiral at sulfur - a sulfone is not. Replacing the lone pair with =NR gives a sulfoximine. The S=O is a strong H-bond acceptor but not a donor.",
   "med_chem_notes": "Very polar, strong H-bond acceptor, non-basic; the stereogenic sulfur can be a defined single enantiomer in a drug. Metabolically interconverts - it can be oxidized up to the sulfone or reduced back to the sulfide - so it is more of a metabolic handle than a dead end.",
+  "med_chem": {
+    "physical": "Very polar and a strong H-bond acceptor, with a large dipole, yet non-basic. The sulfur is stereogenic and configurationally stable, so single enantiomers are isolable drugs.",
+    "binding": "One of the strongest neutral acceptors available, with the oxygen on a defined stereochemical vector.",
+    "metabolism": "Unlike the sulfone it is a two-way junction: it can be oxidised up to the sulfone or reduced back to the sulfide, and both happen in vivo. Sulindac is a prodrug reduced to the active sulfide; omeprazole's sulfoxide is the reactive centre that rearranges in acid to inhibit the proton pump.",
+    "use": "Add strong polarity and a stereocentre at once. Esomeprazole is the single-enantiomer version of omeprazole, marketed on its more uniform metabolism.",
+    "watch": "Interconversion with both the sulfide and the sulfone means the circulating species may not be the dosed one; and the sulfur stereocentre must be controlled.",
+    "seen_in": "Proton-pump inhibitors (omeprazole, esomeprazole), wakefulness agents (modafinil), and NSAID prodrugs (sulindac)."
+  },
   "example": {
     "name": "Modafinil",
     "smiles": "NC(=O)CS(=O)C(c1ccccc1)c1ccccc1",

@@ -12,6 +12,14 @@
   "what_it_is": "Two four-membered rings sharing a single spiro carbon - a cyclobutane joined spiro to an azetidine - with the ring nitrogen (as N-H) in the azetidine ring.",
   "disambiguation": "A rigid 3D amine, not a flat ring: distinguish from a lone azetidine (a single four-ring) and from the six-membered amines it replaces (piperidine, piperazine, morpholine), to which it is a high-Fsp3 spirocyclic bioisostere with fixed exit vectors. The '2-aza' label and the absence of a second ring heteroatom separate it from other azaspiro[3.3]heptane isomers.",
   "med_chem_notes": "Rigid, sp3-rich 'escape from flatland' scaffold used as a piperidine/piperazine/morpholine surrogate to improve solubility and intellectual-property novelty; the strained secondary amine is somewhat less basic than a simple piperidine, which affects permeability and salt selection. A recent building block that has not yet reached a marketed drug, so this card ships without an example structure.",
+  "med_chem": {
+    "physical": "A strained spirocyclic secondary amine, somewhat less basic than piperidine because the azetidine-like ring compresses the C-N-C angle. Very sp3-rich and compact.",
+    "binding": "A donor and acceptor at nitrogen held on a completely rigid three-dimensional frame - the two ring systems lock the exit vectors in a way a piperidine never can.",
+    "metabolism": "The strained ring resists the ring oxidation that clears piperidines, and there are no benzylic or alpha-heteroatom positions to attack.",
+    "use": "The archetypal escape-from-flatland building block: a piperidine, piperazine or morpholine surrogate that raises Fsp3, usually improves solubility, and opens fresh intellectual-property space.",
+    "watch": "The lower basicity changes salt selection and permeability relative to the piperidine it replaces, so do not assume a straight swap. A recent building block with no marketed drug yet, so this card ships without an example structure.",
+    "seen_in": "Discovery-stage compounds across kinase and CNS programmes; an increasingly common saturated-ring replacement."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

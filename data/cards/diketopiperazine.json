@@ -15,6 +15,14 @@
   "what_it_is": "A six-membered ring with two nitrogens at the 1,4 positions and two amide carbonyls at the 2,5 (para) positions — effectively a cyclized dipeptide.",
   "disambiguation": "Both carbonyls are amides, so unlike piperazine (a saturated 1,4-diamine with two basic nitrogens, pKaH ~9.8 and ~5.6) a DKP has two non-basic amide N–H's. The two C=O are 1,4 (across the ring from each other at 2 and 5), distinguishing it from glutarimide (piperidine-2,6-dione: one nitrogen, carbonyls flanking it) and from hydantoin (a 5-membered imidazolidine-2,4-dione). Replacing one ring N with O gives a glycolide/morpholine-2,5-dione.",
   "med_chem_notes": "Rigid, achiral-to-chiral privileged scaffold presenting two H-bond donors (NH) and two acceptors (C=O); conformationally constrained and generally metabolically robust. Commonly arises as a degradation product when N-terminal dipeptide sequences cyclize in peptides/formulations.",
+  "med_chem": {
+    "physical": "Neutral, rigid and nearly planar in the ring, with two donors and two acceptors arranged para across it. More polar than its ring size suggests.",
+    "binding": "A pre-organised cyclic dipeptide: two N-H donors and two C=O acceptors locked at fixed angles, which is why it works as a peptide-turn mimic without the entropic cost of a linear peptide.",
+    "metabolism": "Unusually robust for a peptide-derived motif, because cyclisation removes the free N- and C-termini that exopeptidases need.",
+    "use": "The standard rigidified dipeptide for peptidomimetics, and a fused building block - tadalafil's core is a diketopiperazine.",
+    "watch": "It also forms spontaneously: an N-terminal dipeptide on a peptide drug will cyclise and clip itself off, which is a real formulation and stability degradation route rather than a design choice.",
+    "seen_in": "PDE5 inhibitors (tadalafil), peptidomimetics and turn mimics, and fungal natural products."
+  },
   "example": {
     "name": "Tadalafil",
     "smiles": "CN1CC(=O)N2[C@@H](C1=O)CC3=C([C@H]2C4=CC5=C(C=C4)OCO5)NC6=CC=CC=C36",

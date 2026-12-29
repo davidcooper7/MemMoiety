@@ -13,6 +13,14 @@
   "what_it_is": "Aromatic five-membered ring with one sulfur donating a lone pair to the aromatic sextet; the most benzene-like of the single-heteroatom five-membered aromatics.",
   "disambiguation": "Sulfur analog of furan (O) and pyrrole (N-H). It is the MOST aromatic of the three (the diffuse S lone pair overlaps well), so it resists Diels-Alder and behaves much like benzene. A classic phenyl bioisostere. Adding a ring N at the 3-position gives thiazole; the fully saturated ring is thiolane (tetrahydrothiophene).",
   "med_chem_notes": "Electron-rich aromatic and a widely used benzene/phenyl bioisostere that tunes lipophilicity and geometry. Liability: CYP S-oxidation and ring epoxidation can give reactive metabolites implicated in idiosyncratic toxicity, so it is a structural alert despite being very common in marketed drugs.",
+  "med_chem": {
+    "physical": "Electron-rich and aromatic, lipophilic, essentially non-polar and non-basic. Very close to benzene in size and shape, which is the basis of its use.",
+    "binding": "Pi-stacking and lipophilic contact, with a polarisable sulfur that makes favourable S-pi and S-carbonyl contacts a phenyl cannot.",
+    "metabolism": "The liability. CYP S-oxidation gives an S-oxide that is a reactive Michael acceptor, and ring epoxidation gives electrophiles that bind protein. Both are implicated in idiosyncratic toxicity.",
+    "use": "The standard phenyl bioisostere - slightly smaller, slightly more lipophilic, with a different vector geometry and an extra polarisable atom.",
+    "watch": "A genuine structural alert despite being extremely common. Ticlopidine's neutropenia and tienilic acid's immune hepatitis are both traced to thiophene bioactivation. Blocking the reactive positions or placing electron-withdrawing substituents reduces the risk.",
+    "seen_in": "Antidepressants (duloxetine), antiplatelets (clopidogrel), antipsychotics (olanzapine), and a large share of marketed drugs."
+  },
   "example": {
     "name": "Duloxetine",
     "smiles": "CNCC[C@H](Oc1cccc2ccccc12)c1cccs1",

@@ -12,6 +12,14 @@
   "what_it_is": "An amine nitrogen bonded to an sp2 vinylic carbon of a C=C: R2N-C=C (the nitrogen analog of an enol).",
   "disambiguation": "The classic trap is the imine (Schiff base): imine is C=N-R (nitrogen double-bonded), enamine is C=C-N (nitrogen single-bonded on the double bond); the two are tautomers, and an enamine from a primary amine usually collapses to the more stable imine, so isolable enamines are generally from secondary amines. Versus an enamide the nitrogen is a plain basic/nucleophilic amine, not an amide N-C(=O). Versus an enol ether the heteroatom is N rather than O, making the beta-carbon even more nucleophilic.",
   "med_chem_notes": "Electron-rich and nucleophilic at the beta-carbon (the Stork enamine). Simple enamines are hydrolytically labile (they revert to carbonyl + amine), so they are a chemical/metabolic liability unless stabilized by conjugation. The stabilized push-pull form is common in drugs: the 1,4-dihydropyridines (nifedipine, amlodipine) carry two enamine units, each conjugated to an ester as a vinylogous carbamate.",
+  "med_chem": {
+    "physical": "Electron-rich and nucleophilic at the beta-carbon. A simple enamine is hydrolytically labile and reverts to the carbonyl and amine; conjugation to an electron-withdrawing group stabilises it enormously.",
+    "binding": "The stabilised push-pull form is planar and conjugated, with the nitrogen donating and the carbonyl accepting - a vinylogous carbamate rather than a reactive enamine.",
+    "metabolism": "The dihydropyridines are oxidised by CYP3A4 to the aromatic pyridine, which destroys activity. This is the principal clearance route for nifedipine and amlodipine and the reason grapefruit juice raises their exposure.",
+    "use": "Almost never installed as a free enamine. It matters as the stabilised unit inside the 1,4-dihydropyridine calcium-channel blockers, which carry two of them.",
+    "watch": "An unstabilised enamine is a stability liability, not a design element; and the dihydropyridines are light-sensitive, oxidising to the pyridine on the bench as well as in the liver.",
+    "seen_in": "1,4-Dihydropyridine calcium-channel blockers (nifedipine, amlodipine) and enamine-containing natural products."
+  },
   "example": {
     "name": "Nifedipine",
     "smiles": "COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]",

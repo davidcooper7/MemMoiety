@@ -13,6 +13,14 @@
   "what_it_is": "R-C(=NH)-NR2: one carbon carrying a doubly-bonded imine nitrogen and a singly-bonded amino nitrogen; the nitrogen analog of an ester/amide carbonyl.",
   "disambiguation": "Count the heteroatoms on the central carbon: an amidine has TWO N (plus one C/R); a guanidine has THREE N; an amide has ONE N and a =O. If the imine N carries an -OH it is an amidoxime, not an amidine. Strongly basic but less so than guanidine: amidine pKaH ~11-12 vs guanidine pKaH ~13.6, both giving resonance-stabilized cations.",
   "med_chem_notes": "Strongly basic (pKaH ~11-12), so protonated and cationic at physiological pH - excellent for salt bridges to Asp/Glu and as an arginine-side-chain mimic (e.g. pentamidine; thrombin / factor-Xa P1 groups). The permanent charge hurts passive permeability, which is why amidines are often dosed as amidoxime (N-hydroxy) prodrugs. H-bond donor and acceptor.",
+  "med_chem": {
+    "physical": "Very strongly basic (pKaH ~11-12), because protonation gives a symmetric, fully delocalised cation. It is therefore permanently charged at pH 7.4 and very hydrophilic.",
+    "binding": "An arginine side-chain mimic. The planar cation makes a bidentate salt bridge into an aspartate or glutamate pocket - the S1 pocket of thrombin and factor Xa is the classic case - with two donors pointing the same way.",
+    "metabolism": "Metabolically robust; the problem is absorption, not clearance. It is cleared largely unchanged.",
+    "use": "Use it when a carboxylate-recognising pocket demands a permanent cation and nothing weaker will fill it.",
+    "watch": "The permanent charge destroys passive permeability and oral bioavailability. The standard fix is to dose the amidoxime prodrug, as dabigatran etexilate and ximelagatran do.",
+    "seen_in": "Thrombin and factor Xa inhibitors (dabigatran), antiprotozoals (pentamidine), and alpha-adrenergic imidazolines."
+  },
   "example": {
     "name": "Pentamidine",
     "smiles": "N=C(N)c1ccc(OCCCCCOc2ccc(C(=N)N)cc2)cc1",

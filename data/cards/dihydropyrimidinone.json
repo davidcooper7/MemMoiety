@@ -14,6 +14,14 @@
   "what_it_is": "A six-membered ring with a C2 carbonyl set between two ring N-H groups (a cyclic urea), an sp3 C4, and a C5=C6 double bond.",
   "disambiguation": "Less oxidized than the aromatic pyrimidinone and than uracil (pyrimidine-2,4-dione, which has two carbonyls). Unlike the 1,4-dihydropyridine (Hantzsch) scaffold, which has a single ring N, the DHPM has two ring nitrogens flanking a urea-type C2=O. Classic Biginelli products carry an aryl at the sp3 C4 and an ester at C5.",
   "med_chem_notes": "Cyclic-urea H-bond donor/acceptor array; the C4 stereocenter governs activity. Assembled in one pot by the Biginelli three-component reaction, which makes it a heavily mined library scaffold. No marketed drug carries the 2-one ring, so this card ships without an example structure: the best-known DHPM, the Eg5/kinesin-5 inhibitor monastrol, is a chemical-biology tool AND is the 2-thioxo analog (C2=S), not the 2-one drawn here.",
+  "med_chem": {
+    "physical": "Neutral. A cyclic urea, so both ring N-H are weak donors and non-basic; the sp3 C4 breaks planarity and carries the stereocentre.",
+    "binding": "Two adjacent N-H donors flanking one carbonyl acceptor - a compact, directional three-point array, with the C4 substituent projecting out of the ring plane.",
+    "metabolism": "The enamide C5=C6 is the reactive point, open to oxidation; the cyclic urea itself is robust.",
+    "use": "A privileged library scaffold, because the Biginelli three-component reaction builds it in one pot from an aldehyde, a beta-ketoester and urea - cheap diversity around a rigid core.",
+    "watch": "C4 is a stereocentre and the two enantiomers usually differ in activity, so racemic Biginelli products need resolving before SAR means anything.",
+    "seen_in": "Kinesin-5/Eg5 chemical biology (monastrol, which is the 2-thioxo analogue) and calcium-channel libraries; no marketed drug carries the 2-one ring."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

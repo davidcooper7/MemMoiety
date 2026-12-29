@@ -13,6 +13,14 @@
   "what_it_is": "A thiophene ring fused to a pyrimidine; a sulfur bioisostere of the pyrrolo[2,3-d]pyrimidine/quinazoline cores.",
   "disambiguation": "vs quinazoline (benzo-fused pyrimidine -- thienopyrimidine swaps the benzo ring for a smaller, electron-rich thiophene); vs pyrrolo[2,3-d]pyrimidine (the pyrrole N-H donor is replaced by thiophene S, so the hinge N-H donor is lost); the [2,3-d] and [3,2-d] isomers differ only in sulfur orientation.",
   "med_chem_notes": "Common kinase/PI3K hinge-binding scaffold and quinazoline bioisostere; the pyrimidine N1 is the key hinge acceptor. Thiophene adds lipophilicity and a possible S-oxidation metabolic consideration.",
+  "med_chem": {
+    "physical": "Flat and more lipophilic than quinazoline, since the thiophene ring is greasier than benzene. Weakly basic pyrimidine nitrogens.",
+    "binding": "The pyrimidine N1 is the hinge acceptor, exactly as in quinazoline; the thiophene simply changes the size, shape and electron density of the fused ring.",
+    "metabolism": "S-oxidation of the thiophene is the added consideration relative to quinazoline, and thiophene bioactivation is a known alert.",
+    "use": "The standard quinazoline bioisostere when you need a smaller, more electron-rich fused ring or want to escape quinazoline intellectual property.",
+    "watch": "Thiophene S-oxide and epoxide formation is a recognised reactive-metabolite route - the lipophilicity gain comes with a bioactivation question.",
+    "seen_in": "PI3K and EGFR inhibitors (olmutinib) and kinase programmes generally."
+  },
   "example": {
     "name": "Olmutinib",
     "smiles": "C=CC(=O)Nc1cccc(Oc2nc(Nc3ccc(N4CCN(C)CC4)cc3)nc3ccsc23)c1",

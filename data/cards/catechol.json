@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring bearing two hydroxyl groups on adjacent (ortho, 1,2) carbons.",
   "disambiguation": "One of three benzenediols: catechol = 1,2 (ortho), resorcinol = 1,3 (meta), hydroquinone = 1,4 (para). Only the 1,2 arrangement chelates a metal as a bidentate pair and oxidizes cleanly to an ortho-quinone; resorcinol's 1,3 oxygens do neither. Distinct from a simple phenol (one OH).",
   "med_chem_notes": "Classic metabolic liability: rapid O-methylation by COMT plus glucuronidation/sulfation give poor oral exposure; readily oxidized to a reactive ortho-quinone (reactive-metabolite / tox flag); strong Fe(III) chelator; phenolic OH pKa ~9.5. Often swapped for a resorcinol or saligenin bioisostere to improve PK.",
+  "med_chem": {
+    "physical": "Two adjacent phenols, pKa ~9.5 for the first, so largely neutral at pH 7.4. Very polar, with two donors and two acceptors on one edge.",
+    "binding": "The two adjacent oxygens chelate Fe(III) strongly - this is how siderophores work - and in the adrenergic receptors they hydrogen bond to two serines in the binding pocket.",
+    "metabolism": "The defining liability and a fast one. COMT methylates one hydroxyl within minutes, and glucuronidation and sulfation follow, so oral exposure is negligible. Levodopa must be co-dosed with a decarboxylase inhibitor and often a COMT inhibitor to reach the brain at all.",
+    "use": "Used where catechol recognition is unavoidable - the catecholamines and their precursors - and otherwise replaced.",
+    "watch": "Oxidation to the ortho-quinone is a genuine reactive-metabolite route, giving protein adducts and reactive oxygen species. The standard fix is a bioisostere: resorcinol or saligenin keeps the H-bonding pattern and blocks COMT.",
+    "seen_in": "Catecholamines and their precursors (dopamine, levodopa), and COMT inhibitors (entacapone, tolcapone)."
+  },
   "example": {
     "name": "Levodopa",
     "smiles": "N[C@@H](Cc1ccc(O)c(O)c1)C(=O)O",

@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic 5-membered ring with an oxygen and a nitrogen separated by one carbon (1,3).",
   "disambiguation": "O and N separated by a carbon (1,3) = oxazole. O and N adjacent (1,2) = isoxazole. The N (not the O) is the basic/H-bond-accepting atom.",
   "med_chem_notes": "Bare oxazole is relatively uncommon in marketed drugs; the fused benzoxazole shows up far more often. The ring N is a modest H-bond acceptor.",
+  "med_chem": {
+    "physical": "Weakly basic and a modest acceptor at nitrogen; the ring oxygen contributes almost nothing. Flat and small.",
+    "binding": "One usable acceptor on a compact planar ring, with 2-, 4- and 5-substitution giving three distinct vector sets.",
+    "metabolism": "More robust than furan because the ring nitrogen withdraws electron density and discourages epoxidation, but less robust than thiazole or imidazole.",
+    "use": "A small flat aromatic linker. In practice it is much less used than its benzo-fused form or than thiazole, largely because it offers weaker hydrogen bonding than either.",
+    "watch": "Ring-opening hydrolysis at C2 is possible, as for benzoxazole, so the 2-position should not be left too electrophilic.",
+    "seen_in": "NSAIDs (oxaprozin) and kinase inhibitors (mubritinib); uncommon compared with thiazole."
+  },
   "example": {
     "name": "Oxaprozin",
     "smiles": "O=C(O)CCc1oc(-c2ccccc2)c(-c2ccccc2)n1",

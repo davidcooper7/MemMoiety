@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring bridged across two adjacent positions by an O-CH2-O unit - a cyclic formaldehyde acetal fused to the ring (the methylenedioxyphenyl group).",
   "disambiguation": "vs catechol: benzodioxole is the catechol's two ortho-OH groups cyclized (capped) by a single methylene, masking the free catechol. vs 1,4-benzodioxane (2,3-dihydro-1,4-benzodioxine): a SIX-membered O-CH2-CH2-O ring, not the five-membered O-CH2-O. vs benzofuran: one ring oxygen, not two. The acetal CH2 (the methylenedioxy) is the metabolically reactive handle.",
   "med_chem_notes": "The methylenedioxy CH2 is oxidized by CYP (notably CYP3A4) to a carbene that chelates heme iron, forming a metabolic-intermediate complex (MIC) - a classic mechanism-based (time-dependent) CYP inhibition / structural-alert flag; metabolism can also unmask the catechol. Lipophilic and flat. Seen in paroxetine, tadalafil, and naturals (safrole, piperine).",
+  "med_chem": {
+    "physical": "Flat, lipophilic and essentially non-polar; the two ether oxygens are weak acceptors. It is a conformationally locked catechol diether.",
+    "binding": "A rigid lipophilic aryl with the catechol oxygens held coplanar - useful where you want catechol geometry without catechol's metabolic fate.",
+    "metabolism": "The defining property, and a liability. CYP (notably CYP3A4 and CYP2D6) oxidises the methylenedioxy CH2 to a carbene that coordinates heme iron, forming a metabolic-intermediate complex. That complex is quasi-irreversible, so the group is a mechanism-based, time-dependent CYP inhibitor. Oxidation can also unmask the free catechol.",
+    "use": "A way to lock a catechol and block COMT methylation, and a common lipophilic aryl in CNS agents and natural products.",
+    "watch": "Time-dependent CYP inhibition means drug-drug interactions that a standard reversible-inhibition screen will miss - the assay has to include preincubation. Treat this as a structural alert.",
+    "seen_in": "SSRIs (paroxetine), PDE5 inhibitors (tadalafil), and plant natural products (safrole, piperine, myristicin)."
+  },
   "example": {
     "name": "Paroxetine",
     "smiles": "Fc1ccc([C@@H]2CCNC[C@H]2COc2ccc3c(c2)OCO3)cc1",

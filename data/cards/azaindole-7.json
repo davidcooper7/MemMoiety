@@ -13,6 +13,14 @@
   "what_it_is": "Indole with the C7 carbon (the benzene carbon next to the ring-fusion carbon that bears the N-H) replaced by nitrogen; a pyrrolo[2,3-b]pyridine.",
   "disambiguation": "vs indole: adds a pyridine-type N into the six-membered ring. vs the other azaindoles (4-/5-/6-aza): they differ only in which benzo carbon is N. In 7-azaindole the pyridine N sits peri to the pyrrole N-H (both on adjacent ring-fusion positions), giving an adjacent H-bond donor (N-H) / acceptor (N) pair that mimics an amide and binds kinase hinges; in 4-azaindole the N is across the ring from the N-H.",
   "med_chem_notes": "Pyrrole-type N-H is a weak H-bond donor (N-H pKa ~17, like indole); the pyridine-type N is a weak base / H-bond acceptor. The adjacent donor-acceptor pair is a privileged kinase hinge-binding motif (e.g. the vemurafenib core). Aza-substitution lowers logP and can improve solubility vs indole.",
+  "med_chem": {
+    "physical": "Adding the ring nitrogen to indole lowers logP by roughly a log unit and improves solubility. The pyrrole N-H is a weak donor (pKa ~17) and the pyridine-type N a weak base.",
+    "binding": "The privileged kinase hinge motif: a donor N-H and an acceptor N on adjacent atoms, spaced exactly to make the two-point hydrogen bond to the hinge backbone that adenine makes. Vemurafenib's core is built on it.",
+    "metabolism": "More robust than indole, because the electron-withdrawing ring nitrogen deactivates the system toward the C2/C3 oxidation that plagues indoles.",
+    "use": "The standard swap when an indole hinge binder has too high a logP or too soft a metabolic profile - you keep the donor/acceptor pair and lose the liabilities.",
+    "watch": "The N-H is essential to the hinge contact, so capping it usually destroys potency - which constrains how you can tune solubility.",
+    "seen_in": "Kinase inhibitors, particularly BRAF and CSF1R (vemurafenib, pexidartinib)."
+  },
   "example": {
     "name": "Vemurafenib",
     "smiles": "CCCS(=O)(=O)Nc1ccc(F)c(C(=O)c2c[nH]c3ncc(-c4ccc(Cl)cc4)cc23)c1F",

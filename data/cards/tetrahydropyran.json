@@ -14,6 +14,14 @@
   "what_it_is": "A saturated six-membered ring with a single ring oxygen: the fully reduced form of pyran, i.e. cyclohexane with one CH2 replaced by O.",
   "disambiguation": "vs tetrahydrofuran: 6-membered vs 5-membered. vs 1,4-dioxane: one ring O vs two. vs piperidine / morpholine: those carry a basic ring N; tetrahydropyran's O is non-basic. vs pyran: pyran is unsaturated. Note: the 2-tetrahydropyranyl (THP) protecting group is this ring attached through C2, where it is an acid-labile O,O-acetal; that acetal, not the plain ring ether, is the protecting group.",
   "med_chem_notes": "Non-basic H-bond-acceptor oxygen; lowers logP and adds solubility and sp3 / 3D character vs phenyl or cyclohexane. No ionization. Metabolic soft spots at the O-adjacent (alpha) C-H positions (CYP oxidation).",
+  "med_chem": {
+    "physical": "Non-basic, with an acceptor oxygen, and it sits in a well-defined chair like cyclohexane. Lower logP than cyclohexane or phenyl, with no ionisation.",
+    "binding": "One acceptor on a conformationally defined saturated ring - the substituents are cleanly axial or equatorial, which makes SAR interpretable.",
+    "metabolism": "The O-adjacent alpha positions are the CYP soft spots, as in THF, though the six-ring is somewhat more robust.",
+    "use": "A polar, three-dimensional replacement for phenyl or cyclohexane that lowers logP and improves solubility. The glucose-derived pyranose of the gliflozins is a substituted tetrahydropyran.",
+    "watch": "In the SGLT2 inhibitors the C-glycoside linkage was chosen deliberately over the O-glycoside, because a true acetal would be hydrolysed by glycosidases - the carbon link is what gives those drugs their oral durability.",
+    "seen_in": "SGLT2 inhibitors (empagliflozin, dapagliflozin) and the pyranose sugars of glycoside drugs."
+  },
   "example": {
     "name": "Empagliflozin",
     "smiles": "OC[C@H]1O[C@@H](c2ccc(Cl)c(Cc3ccc(O[C@H]4CCOC4)cc3)c2)[C@H](O)[C@@H](O)[C@@H]1O",

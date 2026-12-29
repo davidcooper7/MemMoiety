@@ -13,6 +13,14 @@
   "what_it_is": "A pyrrole ring fused to a pyrimidine; equivalently purine with the imidazole N7 replaced by carbon (a '7-deazapurine').",
   "disambiguation": "vs purine (purine's 5-ring is an imidazole with an extra ring N; swapping N7->CH removes one H-bond acceptor and a tautomer); vs pyrazolo[3,4-d]pyrimidine (its 5-ring has two adjacent N, N-N, vs pyrrole's single N-H); vs 7-azaindole (pyrrole fused to a pyridine -- only one ring N besides the pyrrole N-H, not a pyrimidine).",
   "med_chem_notes": "Privileged ATP-mimetic kinase hinge-binding scaffold: the pyrimidine N1 (acceptor) and pyrrole N-H (donor) mimic adenine's hinge contacts. Also the deazapurine of many nucleoside analogs.",
+  "med_chem": {
+    "physical": "Flat and modestly polar; the pyrrole N-H is a weak donor and the pyrimidine nitrogens weak acceptors. Replacing purine's N7 with carbon removes one acceptor and a little polarity.",
+    "binding": "A deliberate adenine mimic: pyrimidine N1 accepts and the pyrrole N-H donates, reproducing the two hinge hydrogen bonds. This is the scaffold behind the JAK inhibitors.",
+    "metabolism": "Robust. Tofacitinib is cleared mainly by CYP3A4 on the side chain rather than on the ring.",
+    "use": "The 7-deazapurine - used when you want adenine's hinge contacts but need a carbon at the 7-position for substitution, or want to escape adenosine-deaminase and xanthine-oxidase chemistry.",
+    "watch": "Close purine mimicry cuts both ways: off-target activity across the kinome and at nucleoside-handling enzymes needs explicit profiling.",
+    "seen_in": "JAK inhibitors (tofacitinib, ruxolitinib), antifolates (pemetrexed), and deazapurine nucleoside analogues."
+  },
   "example": {
     "name": "Tofacitinib",
     "smiles": "C[C@@H]1CCN(C(=O)CC#N)C[C@@H]1N(C)c1ncnc2[nH]ccc12",

@@ -15,6 +15,14 @@
   "what_it_is": "Indole's five-membered ring reduced and oxidized to a lactam: a benzene fused to a ring bearing an N-H, a C2 carbonyl and a C3 methylene (indolin-2-one).",
   "disambiguation": "vs indole: oxindole's five-membered ring is non-aromatic, with a C2 amide carbonyl and an sp3 C3; indole is fully aromatic. vs indoline (2,3-dihydroindole): indoline has no carbonyl (C2 and C3 both sp3, N amine-like); oxindole is the C2-oxo (lactam) version. vs isatin: isatin is the 2,3-DIOXO indoline (carbonyls at BOTH C2 and C3); oxindole has one. vs isoindolinone: same atom count but different benzo-fusion/carbonyl regiochemistry (N on the ring vs carbonyl on the ring).",
   "med_chem_notes": "The acidic, nucleophilic C3 methylene readily condenses with aldehydes to give 3-ylidene oxindoles (the sunitinib-type kinase scaffold); the lactam N-H/C=O act as a hinge-binding donor/acceptor pair. Reasonably stable amide; a privileged kinase-inhibitor scaffold.",
+  "med_chem": {
+    "physical": "A planar benzolactam with an acidic, nucleophilic C3 methylene flanked by the carbonyl and the ring.",
+    "binding": "The lactam N-H and C=O form the donor/acceptor pair that binds the kinase hinge directly - this is why oxindole is a privileged kinase scaffold rather than merely a convenient one.",
+    "metabolism": "A stable amide ring; sunitinib is cleared by CYP3A4 on its diethylaminoethyl side chain to an active N-desethyl metabolite.",
+    "use": "Condense an aldehyde onto C3 and you get the 3-ylidene oxindole - the sunitinib and nintedanib class of multi-kinase inhibitors, where the exocyclic alkene fixes the geometry of the hinge-binding pair.",
+    "watch": "The 3-ylidene alkene is an E/Z isomer pair and can photoisomerise, so these drugs are light-sensitive and the isomer ratio must be controlled.",
+    "seen_in": "Multi-kinase inhibitors (sunitinib, nintedanib) and atypical antipsychotics (ziprasidone)."
+  },
   "example": {
     "name": "Sunitinib",
     "smiles": "CCN(CC)CCNC(=O)c1c(C)[nH]c(/C=C2\\C(=O)Nc3ccc(F)cc32)c1C",

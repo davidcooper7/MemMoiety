@@ -12,6 +12,14 @@
   "what_it_is": "A sulfur(VI) center with two S=O bonds and an S-F bond attached to carbon (R-SO2F).",
   "disambiguation": "vs sulfonamide (S-N instead of S-F; the sulfonamide is stable and unreactive, the sulfonyl fluoride is an electrophilic warhead); vs sulfonyl chloride (S-Cl is far more reactive and water-labile -- SO2F is uniquely balanced, stable to bulk water yet reactive to protein nucleophiles); vs sulfonate ester (S-O-R); vs sulfone (two carbons on S, no leaving group).",
   "med_chem_notes": "The SuFEx 'privileged' covalent warhead: a latent electrophile relatively inert to water and glutathione that labels activated Ser/Thr/Tyr/Lys (and His) residues, giving tunable, context-dependent covalent inhibitors and chemical probes. Still a chemical-biology tool rather than a drug motif - no marketed drug carries one, so no example structure is shown here.",
+  "med_chem": {
+    "physical": "Neutral and, unusually for a good electrophile, fairly stable to water and to glutathione - the S-F bond is strong and only becomes labile when the right protein environment activates it.",
+    "binding": "A context-dependent covalent warhead. It labels activated serine, threonine, tyrosine and lysine residues, which is a much wider residue set than the cysteine-directed electrophiles reach.",
+    "metabolism": "Hydrolyses slowly to the sulfonic acid; the slowness is the design feature.",
+    "use": "The SuFEx warhead. Because it is unreactive until a binding event positions it next to an activated nucleophile, it gives genuinely proximity-driven labelling - the basis of a large body of chemical-probe and activity-based protein profiling work.",
+    "watch": "Still a chemical-biology tool rather than a drug motif: no marketed drug carries one, so this card ships without an example structure. Selectivity depends entirely on binding, so a weak binder gives a promiscuous labeller.",
+    "seen_in": "Activity-based probes and covalent fragment screening; serine-hydrolase and kinase chemical biology."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

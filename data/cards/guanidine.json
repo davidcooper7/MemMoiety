@@ -13,6 +13,14 @@
   "what_it_is": "A single carbon bonded to three nitrogens with one C=N double bond; the arginine side-chain group.",
   "disambiguation": "Three N's on the central carbon set it apart from amidine, which has only two (R-C(=NH)-NH2). Urea has the same Y-shaped core but with C=O instead of C=N, and is non-basic. Basicity ranking: guanidine (guanidinium pKaH ~13.6) > amidine (~12) >> urea (non-basic). On protonation the positive charge is delocalized over all three N's.",
   "med_chem_notes": "Very strong base — essentially fully protonated at physiological pH, so it is a permanent cation that mimics arginine and binds carboxylates/phosphates through a planar H-bond array. The charge usually hurts passive permeability and oral absorption. Acylation (acylguanidine, e.g. guanfacine) lowers the basicity substantially.",
+  "med_chem": {
+    "physical": "One of the strongest neutral organic bases (pKaH ~13), so it is a permanent cation at any physiological pH. Extremely hydrophilic.",
+    "binding": "The arginine mimic: a planar, Y-shaped, fully delocalised cation with up to five donor hydrogens, making bidentate salt bridges to carboxylates and phosphates. Zanamivir's guanidine binds the sialidase active-site glutamates.",
+    "metabolism": "Metabolically inert; clearance is renal and transporter-mediated.",
+    "use": "Use it when the target pocket demands a strong, planar, multi-donor cation - sialidases, serine-protease S1 pockets, and arginine-recognition sites.",
+    "watch": "Permeability is the price, and it is steep: guanidine drugs are typically injected, inhaled or poorly bioavailable. Acylation to an acylguanidine (as in guanfacine and famotidine) drops pKaH to ~8 and recovers much of the permeability.",
+    "seen_in": "Neuraminidase inhibitors (zanamivir), H2 antagonists (famotidine), and alpha-2 agonists (guanfacine)."
+  },
   "example": {
     "name": "Zanamivir",
     "smiles": "CC(=O)N[C@H]1[C@H]([C@H](O)[C@H](O)CO)OC(C(=O)O)=C[C@@H]1N=C(N)N",

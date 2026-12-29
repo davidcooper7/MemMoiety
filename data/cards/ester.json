@@ -13,6 +13,14 @@
   "what_it_is": "A carbonyl carbon bonded to an -OR group (R-C(=O)-O-R').",
   "disambiguation": "vs amide (-NR2 instead of -OR; the ester is much more hydrolytically labile and a weaker resonance donor, so its C=O is more electrophilic); vs carboxylic acid (-OH instead of -OR); vs carbonate (O-C(=O)-O, two oxygens); vs lactone (the cyclic version). The ester C=O is a moderate H-bond acceptor; it is NOT an H-bond donor.",
   "med_chem_notes": "Hydrolytically labile and readily cleaved by ubiquitous esterases -> a classic prodrug handle (masks a carboxylic acid or alcohol to boost permeability) but also a metabolic soft spot limiting plasma stability.",
+  "med_chem": {
+    "physical": "Neutral and moderately polar: an acceptor carbonyl and an acceptor ether oxygen, with no donor. Masking a carboxylic acid as its ester removes the negative charge and typically adds 1-2 log units of logP.",
+    "binding": "Acceptors only. It binds less well than the amide it resembles, and in most drugs it is not meant to bind at all.",
+    "metabolism": "The defining property: cleaved by carboxylesterases, which are abundant in gut wall, plasma and liver. Half-lives range from minutes to hours and are tunable by steric bulk around the carbonyl.",
+    "use": "The classic prodrug handle. Mask an acid or an alcohol, gain permeability, let esterases reveal the drug. Oseltamivir is the textbook case.",
+    "watch": "If you did NOT want a prodrug, the same lability is a metabolic soft spot that kills plasma stability - and esterase activity differs markedly between species, so rodent data can mislead.",
+    "seen_in": "Oral prodrugs across every class, local anaesthetics designed for rapid breakdown, and natural-product alkaloids (atropine)."
+  },
   "example": {
     "name": "Aspirin",
     "smiles": "CC(=O)Oc1ccccc1C(=O)O",

@@ -13,6 +13,14 @@
   "what_it_is": "A fully saturated six-membered ring with one N-H adopting a chair; a cyclic secondary aliphatic amine (reduced pyridine).",
   "disambiguation": "vs pyridine (aromatic, weakly basic pKaH ~5) - piperidine is saturated and strongly basic (pKaH ~11.1). vs pyrrolidine (five-membered saturated amine), morpholine (an O at the 4-position drops basicity to pKaH ~8.4), piperazine (a second N at the 4-position), azepane (seven-membered).",
   "med_chem_notes": "Strong aliphatic base (pKaH ~11.1), cationic at physiological pH (aids solubility); extremely common scaffold with equatorial/axial substituent control; basic amines bring hERG, P-gp efflux, and CYP2D6 liabilities; N-H is a donor/acceptor.",
+  "med_chem": {
+    "physical": "A strong aliphatic base (pKaH ~11.1), fully cationic at pH 7.4. The chair conformation is well defined, so substituents are cleanly axial or equatorial.",
+    "binding": "The single most common cationic anchor in medicinal chemistry: a protonated nitrogen making a salt bridge, on a rigid chair that places substituents at predictable angles.",
+    "metabolism": "N-dealkylation and alpha-to-nitrogen ring oxidation are the standard routes; the ring is also a frequent site of CYP2D6 metabolism.",
+    "use": "The default saturated basic ring - cheap, conformationally defined, and tolerant of substitution at every position. It is in an enormous fraction of CNS and aminergic drugs.",
+    "watch": "A basic amine plus lipophilicity is the classic hERG pharmacophore, and piperidines are also prone to P-glycoprotein efflux, phospholipidosis and CYP2D6-dependent clearance. An N-H piperidine is additionally an N-nitrosamine risk.",
+    "seen_in": "Opioids (fentanyl), antipsychotics (haloperidol), cholinesterase inhibitors (donepezil), and antihistamines."
+  },
   "example": {
     "name": "Haloperidol",
     "smiles": "O=C(CCCN1CCC(O)(c2ccc(Cl)cc2)CC1)c1ccc(F)cc1",

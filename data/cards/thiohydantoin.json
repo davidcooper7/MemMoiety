@@ -14,6 +14,14 @@
   "what_it_is": "A hydantoin whose C2 carbonyl is replaced by a thiocarbonyl (C=S): a 5-membered ring with one thiourea-type C=S and one amide C=O, flanked by two ring NH.",
   "disambiguation": "vs hydantoin = BOTH ring carbonyls are C=O (2,4-dione); thiohydantoin swaps the C2 oxygen for sulfur (C2=S). vs thiazolidinedione = sulfur is a RING atom, not a thiocarbonyl, and it is a 2,4-dione. vs rhodanine (2-thioxothiazolidin-4-one) = same thioxo/one pattern but with a ring S. Key: thiohydantoin = 5-ring, two N, C2=S + C4=O.",
   "med_chem_notes": "The C=S raises lipophilicity and alters H-bonding vs hydantoin; N3-H is acidic. It is the core pharmacophore of the second-generation AR antagonists enzalutamide and apalutamide; C5 is readily di-substituted. Thiocarbonyl can be a metabolic soft spot / metal binder.",
+  "med_chem": {
+    "physical": "The C=S raises lipophilicity over hydantoin and weakens H-bond acceptance; the N3-H remains acidic.",
+    "binding": "The thiocarbonyl and the ring carbonyl flank the N-H in the same compact array as hydantoin, but the softer, bulkier sulfur changes the fit - and in the androgen receptor it is the difference between agonist and antagonist behaviour.",
+    "metabolism": "The thiocarbonyl is a soft spot: S-oxidation is possible, and enzalutamide is cleared largely by CYP2C8 with an active N-desmethyl metabolite.",
+    "use": "The core of the second-generation androgen-receptor antagonists. C5 is readily disubstituted, which is where the aryl groups go.",
+    "watch": "Enzalutamide is a strong CYP3A4 inducer, so drug-drug interactions are substantial, and seizure risk is a recognised class effect. Thiocarbonyls generally carry a bioactivation question.",
+    "seen_in": "Androgen-receptor antagonists in prostate cancer (enzalutamide, apalutamide)."
+  },
   "example": {
     "name": "Enzalutamide",
     "smiles": "CC1(C(=O)N(C(=S)N1C2=CC(=C(C=C2)C(=O)NC)F)C3=CC(=C(C=C3)C#N)C(F)(F)F)C",

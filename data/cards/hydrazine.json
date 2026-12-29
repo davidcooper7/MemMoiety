@@ -13,6 +13,14 @@
   "what_it_is": "An N-N single bond bearing nitrogens (R-NH-NH2 and substituted variants).",
   "disambiguation": "vs hydrazone (N-N=C): a hydrazone's terminal nitrogen is part of a C=N, hydrazine has no C=N. vs hydrazide (R-C(=O)-NH-NH2): a hydrazide is an acyl hydrazine (has a carbonyl), hydrazine does not. vs azo (R-N=N-R): azo has an N=N double bond, hydrazine an N-N single bond. vs amine: hydrazine has two bonded N's, an amine one.",
   "med_chem_notes": "Nucleophilic (alpha-effect) and basic (parent conjugate-acid pKa ~8.1); readily condenses to hydrazones and hydrazides. Structural alert: free and aryl hydrazines carry genotoxicity/hepatotoxicity concerns and oxidative metabolic liabilities, so they are usually masked (e.g., as hydrazides). Seen in isoniazid, hydralazine, and phenelzine.",
+  "med_chem": {
+    "physical": "Basic (pKaH ~8.1) and unusually nucleophilic for its basicity, because of the alpha-effect - the adjacent nitrogen lone pair raises reactivity without raising basicity.",
+    "binding": "Donor-rich, but its reactivity nearly always matters more than its binding.",
+    "metabolism": "Oxidised to diazene and radical intermediates; isoniazid's hydrazine is acetylated polymorphically and the downstream acetylhydrazine is the hepatotoxic species.",
+    "use": "Chiefly a synthetic building block - it condenses with carbonyls to hydrazones and with esters to hydrazides, and it builds pyrazoles and other N-N heterocycles. As a pharmacophore it is kept only where it is the mechanism, as in the MAO-inhibiting hydrazines.",
+    "watch": "A serious structural alert. Free and aryl hydrazines carry well-documented genotoxicity and hepatotoxicity, and hydralazine causes drug-induced lupus in slow acetylators. Mask it as a hydrazide or avoid it.",
+    "seen_in": "MAO inhibitors (phenelzine), antituberculars (isoniazid), and vasodilators (hydralazine)."
+  },
   "example": {
     "name": "Phenelzine",
     "smiles": "C1=CC=C(C=C1)CCNN",

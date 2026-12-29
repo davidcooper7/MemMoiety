@@ -13,6 +13,14 @@
   "what_it_is": "A benzene ring fused to a saturated five-membered carbocycle (benzocyclopentane).",
   "disambiguation": "vs tetralin: indane's aliphatic ring is five-membered, tetralin's is six-membered (one more CH2). vs indene: indene has a double bond in the five-ring (partly unsaturated), indane is fully saturated there. vs indoline/indole: those replace a ring CH2/CH with N; indane is all-carbon.",
   "med_chem_notes": "Rigid lipophilic scaffold presenting defined benzylic exit vectors at the 1- and 2-positions; those benzylic CH2 sites are CYP oxidation soft spots. Appears in rasagiline and various sympathomimetic/aminoindane scaffolds. Adds combined flat-aromatic plus sp3 character.",
+  "med_chem": {
+    "physical": "A rigid lipophilic bicycle combining a flat aromatic ring with a saturated five-membered ring; neutral and non-ionizable.",
+    "binding": "Flat aromatic face plus sp3 vectors at C1 and C2 - more three-dimensional than naphthalene, at similar size.",
+    "metabolism": "The benzylic C1 and C3 positions are CYP soft spots, giving the indanol metabolites.",
+    "use": "A rigid arylalkyl surrogate that locks the conformation of what would otherwise be a flexible side chain. Rasagiline's aminoindane holds the propargylamine at a fixed angle to the ring.",
+    "watch": "Benzylic oxidation is predictable and usually the first clearance route; blocking or substituting those positions is the standard countermeasure.",
+    "seen_in": "MAO-B inhibitors (rasagiline), HIV protease inhibitors (indinavir), and the aminoindane sympathomimetics."
+  },
   "example": {
     "name": "Rasagiline",
     "smiles": "C#CCN[C@@H]1CCC2=CC=CC=C12",

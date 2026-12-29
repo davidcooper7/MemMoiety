@@ -13,6 +13,14 @@
   "what_it_is": "The 4,5-dihydro form of imidazole: a five-membered ring with two nitrogens and a single C2=N amidine, the 4,5-positions saturated (-CH2-CH2-).",
   "disambiguation": "vs imidazole (fully aromatic, pKaH ~7) -- 2-imidazoline is a non-aromatic cyclic AMIDINE and much more basic (2-alkyl pKaH ~11); vs imidazolidine (both C-N reduced -- a saturated aminal, not a basic amidine); vs oxazoline/thiazoline (O or S replacing one ring N). NOTE: clonidine-type 2-(arylamino)imidazolines are actually cyclic GUANIDINES (an extra N on C2), with aryl-modulated pKaH ~8.",
   "med_chem_notes": "2-Alkyl-2-imidazolines are strong bases (amidine, pKaH ~11) -- cationic at pH 7.4. Core of alpha-adrenergic / imidazoline-receptor ligands (clonidine, oxymetazoline, naphazoline, tizanidine). Flags: CNS/cardiovascular effects; amidine metabolic stability generally good.",
+  "med_chem": {
+    "physical": "A cyclic amidine, so 2-substituted imidazolines are strongly basic (pKaH ~11) and fully cationic at pH 7.4 - very different from aromatic imidazole.",
+    "binding": "A planar delocalised cation with two donors, binding the alpha-adrenoceptor aspartate the way an arginine side chain would. It also binds the distinct imidazoline receptors, which is where clonidine's central hypotensive action comes from.",
+    "metabolism": "Amidines are metabolically stable; these drugs are generally cleared renally or by ring-substituent oxidation.",
+    "use": "The alpha-adrenergic agonist head group - decongestants, and the centrally acting antihypertensives.",
+    "watch": "Topical decongestants cause rebound congestion on withdrawal, and paediatric ingestion of imidazoline nasal drops causes profound CNS and cardiovascular depression. Clonidine withdrawal gives rebound hypertension.",
+    "seen_in": "Topical decongestants (oxymetazoline, naphazoline, xylometazoline), centrally acting antihypertensives (clonidine), and muscle relaxants (tizanidine)."
+  },
   "example": {
     "name": "Naphazoline",
     "smiles": "c1ccc2c(CC3=NCCN3)cccc2c1",

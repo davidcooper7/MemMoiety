@@ -13,6 +13,14 @@
   "what_it_is": "Two acyl groups sharing one bridging oxygen, R-C(=O)-O-C(=O)-R' - formally two carboxylic acids minus water.",
   "disambiguation": "vs an ester (a single carbonyl, R-C(=O)-O-R): the anhydride carries a SECOND carbonyl on the bridging oxygen, making it far more electrophilic. vs a carbonate ester (R-O-C(=O)-O-R), where there is only one carbonyl carbon flanked by two O-C. More reactive than an ester, less than an acyl chloride. Cyclic forms (succinic, maleic, phthalic anhydride) are common.",
   "med_chem_notes": "Highly electrophilic acylating agent - hydrolyses rapidly in water and acylates amines/alcohols, so it is almost never a stable drug pharmacophore, mainly a reagent or prodrug-forming group. The rare therapeutic exception is the rigid bicyclic natural product cantharidin, whose strained anhydride survives formulation and is applied topically for molluscum contagiosum and warts. Reactive anhydrides are protein-haptenating respiratory sensitizers (occupational asthma) - a handling/tox flag.",
+  "med_chem": {
+    "physical": "Neutral and strongly electrophilic - two electron-withdrawing acyl groups competing for one bridging oxygen leaves both carbonyls activated.",
+    "binding": "Not a binding group. It acylates whatever nucleophile reaches it first.",
+    "metabolism": "Hydrolyses in water within seconds to minutes, giving two carboxylic acids. No enzyme is needed.",
+    "use": "A reagent and an acylating prodrug former, not a pharmacophore. The exception is a strained bicyclic anhydride such as cantharidin, rigid enough to survive formulation and used topically.",
+    "watch": "Reactive anhydrides haptenate protein and are established respiratory sensitisers - a recognised cause of occupational asthma. Treat as a handling hazard as well as a tox flag.",
+    "seen_in": "Topical keratolytics (cantharidin); otherwise a synthetic reagent and an industrial sensitiser."
+  },
   "example": {
     "name": "Cantharidin",
     "smiles": "C[C@@]12[C@H]3CC[C@@H]([C@@]1(C(=O)OC2=O)C)O3",

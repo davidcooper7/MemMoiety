@@ -13,6 +13,14 @@
   "what_it_is": "Quinoline with the pyridine ring reduced (positions 1-4 saturated): a benzene ortho-fused to a piperidine-like ring whose nitrogen is bonded directly to the benzene (an aniline nitrogen).",
   "disambiguation": "vs quinoline (fully aromatic, sp2 pyridine-type N); vs 1,2,3,4-tetrahydroisoquinoline (THIQ -- the N is one position further from the fusion, a benzylic-region aliphatic amine, pKaH ~9); vs indoline (5-membered saturated ring). THQ's N is an aniline (aryl-N), so only weakly basic (pKaH ~5), unlike THIQ's much more basic amine.",
   "med_chem_notes": "Aniline-type secondary amine, pKaH ~5 -- largely neutral at pH 7.4; the N-aryl aniline is a potential metabolic/idiosyncratic-tox consideration. The saturated ring adds sp3 character and a stereocenter at C2 when substituted; a common screening/scaffold core (e.g. oxamniquine).",
+  "med_chem": {
+    "physical": "The nitrogen is an aniline-type amine (pKaH ~5), so largely neutral at pH 7.4 - the key difference from tetrahydroisoquinoline, whose nitrogen is a genuine aliphatic base.",
+    "binding": "A weak donor on a partly saturated bicycle; C2 becomes a stereocentre when substituted, giving out-of-plane vectors.",
+    "metabolism": "Two concerns: benzylic oxidation on the saturated ring, and arylamine N-oxidation with the usual nitrenium-ion question.",
+    "use": "A common screening-library core that adds sp3 character to a quinoline-like shape without adding a basic centre.",
+    "watch": "The N-aryl aniline carries the arylamine metabolic and idiosyncratic-toxicity flag, so the nitrogen is usually acylated or sulfonylated in optimised compounds.",
+    "seen_in": "Antischistosomals (oxamniquine) and a wide range of discovery scaffolds."
+  },
   "example": {
     "name": "Oxamniquine",
     "smiles": "CC(C)NCC1CCc2cc(CO)c([N+](=O)[O-])cc2N1",

@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring ortho-fused to a five-membered cyclic imide (one nitrogen flanked by two carbonyls) — the imide of phthalic acid.",
   "disambiguation": "Two C=O on one N plus a fused benzene. vs isoindolinone: only ONE carbonyl (a lactam), not an imide. vs glutarimide: a 6-membered ALIPHATIC imide with no fused benzene (glutarimide is the cereblon-binding ring of thalidomide/IMiDs). vs maleimide: a 5-membered imide with a C=C and no benzo fusion. Thalidomide = phthalimide end + glutarimide end.",
   "med_chem_notes": "N-H is weakly acidic (pKa ~8.3 in water) due to the two flanking carbonyls; flat, lipophilic, π-stacking. Classic protected primary amine (Gabriel synthesis) and a recurring thalidomide/PROTAC-adjacent motif. Imide ring is a hydrolytic/metabolic liability (can open to phthalamic acid).",
+  "med_chem": {
+    "physical": "Flat, lipophilic and weakly acidic at N-H (pKa ~8.3), because two carbonyls and the fused ring all withdraw.",
+    "binding": "A large planar face with two acceptor carbonyls - good for pi-stacking plus a defined acceptor pair. In the IMiDs it is the solvent-exposed end, which is precisely why it tolerates a linker.",
+    "metabolism": "The imide can hydrolyse open to the phthalamic acid, and in thalidomide this non-enzymatic ring opening is a major clearance route.",
+    "use": "The classic protected primary amine (Gabriel synthesis), and in the degrader field the attachment point: linkers go on the phthalimide ring while the glutarimide does the binding.",
+    "watch": "Hydrolytic ring-opening in aqueous formulation, and the teratogenicity inherited from the thalidomide scaffold.",
+    "seen_in": "IMiDs and PROTACs (thalidomide, pomalidomide), PDE4 inhibitors (apremilast), and amine protection in synthesis."
+  },
   "example": {
     "name": "Thalidomide",
     "smiles": "O=C1CCC(N2C(=O)c3ccccc3C2=O)C(=O)N1",

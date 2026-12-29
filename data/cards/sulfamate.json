@@ -13,6 +13,14 @@
   "what_it_is": "An ester of sulfamic acid: R-O-SO2-NR2; a sulfonyl flanked by an oxygen on one side and a nitrogen on the other.",
   "disambiguation": "Identify the two atoms bonded to the SO2: a sulfamate is O/N, a SULFONAMIDE is C/N (R-SO2-NR2), a sulfamide is N/N, and a sulfate ester is O/O. So a sulfamate is a sulfate monoester with one -O- replaced by -N<. The N-H is an H-bond donor; the aryl O-S bond is cleavable.",
   "med_chem_notes": "Aryl sulfamates irreversibly inactivate steroid sulfatase (e.g. irosustat); the sulfamoyl group also engages the carbonic-anhydrase zinc (topiramate is a sulfamate anticonvulsant with CA activity). Watch aryl-sulfamate hydrolytic/metabolic lability. H-bond donor (N-H) and acceptor (S=O).",
+  "med_chem": {
+    "physical": "An N-H sulfamate is acidic (pKa ~8-10) and polar; the sulfonyl group makes the nitrogen non-basic. Both a donor and a strong acceptor.",
+    "binding": "The sulfamoyl NH2 coordinates the catalytic zinc of carbonic anhydrase in the same way a primary sulfonamide does - which is why topiramate, an anticonvulsant, also inhibits carbonic anhydrase.",
+    "metabolism": "Aryl sulfamates are hydrolytically and metabolically labile; alkyl ones such as topiramate's are robust and largely renally cleared.",
+    "use": "Two distinct uses: a zinc-binding group, and a steroid-sulfatase inactivator - aryl sulfamates sulfamoylate the enzyme's catalytic formylglycine irreversibly, which is how irosustat works.",
+    "watch": "Carbonic-anhydrase inhibition is an off-target effect of every primary sulfamate and sulfonamide - metabolic acidosis, kidney stones and paraesthesia on topiramate come from exactly this.",
+    "seen_in": "Anticonvulsants (topiramate) and steroid-sulfatase inhibitors in oncology (irosustat)."
+  },
   "example": {
     "name": "Topiramate",
     "smiles": "CC1(C)O[C@@H]2[C@@H](CO[C@@]3(COS(N)(=O)=O)OC(C)(C)O[C@@H]23)O1",

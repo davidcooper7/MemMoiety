@@ -14,6 +14,14 @@
   "what_it_is": "A saturated seven-membered ring with two ring nitrogens in a 1,4 relationship; the ring-expanded (one extra CH2) homolog of piperazine.",
   "disambiguation": "vs piperazine = 6-membered, 1,4-diN, and symmetric. vs azepane = 7-membered but only ONE nitrogen. vs 1,4-diazepan-one = adds a ring carbonyl. Key: 7-ring, two N in a 1,4 arrangement with asymmetric -CH2CH2- and -CH2CH2CH2- bridges, so (unlike piperazine) the two nitrogens are NOT symmetry-equivalent.",
   "med_chem_notes": "Two basic sp3 amines (secondary-amine-like conjugate-acid pKa, roughly high single digits); greater flexibility and a longer N...N distance than piperazine, used to retune vector geometry and basicity while keeping two H-bond donors. Each N is independently functionalizable; basic centers aid aqueous solubility.",
+  "med_chem": {
+    "physical": "Two basic sp3 nitrogens, each with a conjugate-acid pKa in the high single digits; the first protonation lowers the second substantially. Polar and water-soluble.",
+    "binding": "Two donors with a longer N-to-N distance and more conformational freedom than piperazine - the point of the homologation. Each nitrogen is independently functionalisable.",
+    "metabolism": "N-dealkylation and ring oxidation; the basic centres also make it a P-glycoprotein substrate in many series.",
+    "use": "A piperazine replacement used to retune vector geometry and basicity while keeping two handles. Fasudil's homopiperazine is what distinguishes it from a plain piperazine Rho-kinase inhibitor.",
+    "watch": "A secondary amine in the ring is an N-nitrosamine risk, which regulators now scrutinise closely; capping or using the N,N-disubstituted form avoids it.",
+    "seen_in": "Rho-kinase inhibitors (fasudil) and antihistamines (emedastine)."
+  },
   "example": {
     "name": "Fasudil",
     "smiles": "C1CNCCN(C1)S(=O)(=O)C2=CC=CC3=C2C=CN=C3",

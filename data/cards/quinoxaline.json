@@ -13,6 +13,14 @@
   "what_it_is": "A bicyclic aromatic: benzene fused to a pyrazine, so the two ring nitrogens sit at 1 and 4 (opposite ends of the fused ring).",
   "disambiguation": "N at 1,4 (each adjacent to a ring-fusion carbon, on opposite sides). Not quinazoline (N at 1,3); not cinnoline (N-N 1,2) or phthalazine (N-N 2,3). Two well-separated H-bond-acceptor N is the tell.",
   "med_chem_notes": "pi-deficient; two weakly basic H-bond-acceptor N (pKaH ~0.6); prone to N-oxidation. Quinoxaline-2,3-diones are AMPA/kainate antagonists (CNQX, NBQX); the aromatic scaffold itself appears in brimonidine and, fused into a benzazepine, in varenicline.",
+  "med_chem": {
+    "physical": "Pi-deficient with two weakly basic nitrogens at 1,4 (pKaH ~0.6), pointing in opposite directions across the ring so they cannot chelate.",
+    "binding": "Two opposed acceptors on a flat bicycle. As the 2,3-dione it becomes an acidic, strongly H-bonding glutamate mimic - the basis of the AMPA/kainate antagonists CNQX and NBQX.",
+    "metabolism": "Prone to N-oxidation, which is the main ring liability.",
+    "use": "A planar electron-poor bicycle with acceptors on both ends; the dione form is a purpose-built excitatory-amino-acid antagonist head group.",
+    "watch": "N-oxidation can be a significant clearance route and the N-oxide may be pharmacologically distinct.",
+    "seen_in": "Alpha-2 agonists (brimonidine), smoking-cessation agents (varenicline, where it is fused into a benzazepine), and AMPA antagonists."
+  },
   "example": {
     "name": "Brimonidine",
     "smiles": "Brc1c(NC2=NCCN2)ccc2nccnc12",

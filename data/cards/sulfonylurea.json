@@ -13,6 +13,14 @@
   "what_it_is": "A sulfonyl group bonded to a urea nitrogen: R-SO2-NH-C(=O)-NH-R'. A sulfonamide N-H sitting next to a urea carbonyl.",
   "disambiguation": "vs sulfonamide (R-SO2-NH-R': no urea carbonyl); vs urea (no sulfonyl -- essentially neutral, far less acidic); vs acyl sulfonamide (R-SO2-NH-C(=O)-R': the carbonyl is C-bound, whereas a sulfonylurea has N between the SO2 and the C=O); vs sulfamate (O-SO2-N). Two flanking EWGs make the central N-H acidic (pKa ~5-6), anionic at pH 7.4 -- unlike plain urea.",
   "med_chem_notes": "Acidic N-H, pKa ~5-6 (tolbutamide ~5.4) -> anionic at pH 7.4; typically high plasma-protein binding. Antidiabetic K_ATP-channel (SUR1) blockers (glibenclamide, glipizide, tolbutamide). Flags: hypoglycemia; the same motif is the herbicidal sulfonylurea class.",
+  "med_chem": {
+    "physical": "The N-H between the sulfonyl and the carbonyl is acidic (pKa ~5-6; tolbutamide ~5.4), so the group is anionic at pH 7.4. Highly plasma-protein bound as a result.",
+    "binding": "The anion binds the SUR1 subunit of the pancreatic K-ATP channel, closing it, depolarising the beta cell and triggering insulin release - an entirely glucose-independent mechanism.",
+    "metabolism": "CYP2C9 is the main route and it is polymorphic; poor metabolisers clear glibenclamide and tolbutamide slowly and are at higher hypoglycaemia risk.",
+    "use": "The classic insulin secretagogue head group. The aryl and the second N-substituent set potency and duration.",
+    "watch": "Because insulin release does not depend on glucose, hypoglycaemia is the defining and sometimes severe adverse effect, worst with the long-acting glibenclamide. The same chemotype is a major herbicide class, acting on a plant enzyme.",
+    "seen_in": "Antidiabetic insulin secretagogues (tolbutamide, glibenclamide, glipizide, gliclazide)."
+  },
   "example": {
     "name": "Tolbutamide",
     "smiles": "CCCCNC(=O)NS(=O)(=O)c1ccc(C)cc1",

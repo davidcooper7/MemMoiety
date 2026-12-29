@@ -13,6 +13,14 @@
   "what_it_is": "A guanidine in which one nitrogen carries a nitrile (N-C#N), giving an *N-C(N*)=N-C#N array.",
   "disambiguation": "Unlike plain guanidine, which is strongly basic (pKaH ~13.6) and cationic at physiological pH, the electron-withdrawing N-cyano makes cyanoguanidine essentially non-basic and neutral. Distinguish from cyanamide (a single N-C#N with no guanidine core) and from urea/thiourea, which it mimics without thiourea's toxicity.",
   "med_chem_notes": "Neutral, non-basic guanidine surrogate with a rich planar H-bond donor/acceptor array (the nitrile N accepts); metabolically robust; present in cimetidine and in the K-ATP opener pinacidil; a common non-toxic replacement for thiourea.",
+  "med_chem": {
+    "physical": "Neutral and non-basic - the nitrile pulls the guanidine's basicity down from pKaH ~13 to roughly zero. Planar and polar without being charged.",
+    "binding": "A rich flat array of donors and acceptors, with the nitrile nitrogen as an extra acceptor pointing away from the core. It reproduces much of a guanidine's hydrogen bonding without the cation.",
+    "metabolism": "Robust; cimetidine is largely cleared renally unchanged.",
+    "use": "The neutral guanidine surrogate, and specifically the designed replacement for thiourea - cimetidine's development is the textbook case of swapping a thiourea out for a cyanoguanidine to remove toxicity while keeping potency.",
+    "watch": "Cimetidine is a potent inhibitor of several CYPs and of renal cation transport, so its interaction profile is broad - a property of the whole molecule rather than this group.",
+    "seen_in": "H2-receptor antagonists (cimetidine) and K-ATP channel openers (pinacidil)."
+  },
   "example": {
     "name": "Cimetidine",
     "smiles": "CC1=C(N=CN1)CSCCNC(=NC)NC#N",

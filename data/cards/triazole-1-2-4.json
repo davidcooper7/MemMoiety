@@ -13,6 +13,14 @@
   "what_it_is": "Aromatic five-membered ring with nitrogens at 1,2,4 (an N-N pair at 1,2 plus a lone N at 4) and carbons at 3 and 5.",
   "disambiguation": "Has one N-N bond (1,2) and a separate N at 4 split off by carbons; contrast 1,2,3-triazole, which has all three N's contiguous. Versus imidazole (N at 1,3): the 1,2,4-triazole carries an extra ring N and the N-N bond. It is amphoteric: weakly acidic NH (pKa ~10) and weakly basic ring (pKaH ~2.4), vs imidazole's much more basic pKaH ~7.",
   "med_chem_notes": "Amphoteric but neutral at physiological pH: the NH is only weakly acidic (pKa ~10) and the ring weakly basic (pKaH ~2.4). Ring N's are good H-bond acceptors and the ring is metabolically stable. In N1-substituted triazoles, N4 coordinates the CYP heme iron — the basis of the azole antifungals (fluconazole) and the aromatase inhibitors (letrozole, anastrozole).",
+  "med_chem": {
+    "physical": "Amphoteric but neutral at physiological pH: weakly acidic N-H (pKa ~10) and weakly basic ring (pKaH ~2.4). Small, flat, polar and metabolically stable.",
+    "binding": "The crucial interaction is with metal, not protein: in an N1-substituted triazole, N4 coordinates the heme iron of a cytochrome P450. That single contact is the basis of both the azole antifungals and the aromatase inhibitors.",
+    "metabolism": "The ring itself is very stable; these drugs are cleared on their other substituents.",
+    "use": "The heme-iron-binding head group. Choose triazole over imidazole for better selectivity and metabolic stability - fluconazole and itraconazole displaced the earlier imidazole antifungals for exactly this reason.",
+    "watch": "Heme coordination is intrinsically unselective: azole antifungals inhibit human CYP3A4 as well as fungal CYP51, which makes them among the most interaction-prone drugs in use. Hepatotoxicity and QT prolongation are class concerns.",
+    "seen_in": "Azole antifungals (fluconazole, voriconazole, itraconazole) and aromatase inhibitors (letrozole, anastrozole)."
+  },
   "example": {
     "name": "Fluconazole",
     "smiles": "OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F",

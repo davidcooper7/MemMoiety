@@ -13,6 +13,14 @@
   "what_it_is": "Two sulfur atoms single-bonded to each other, each also bonded to carbon (or H): R-S-S-R.",
   "disambiguation": "Count the sulfurs in the chain: a sulfide/thioether has one (R-S-R); a disulfide has two bonded in a row (R-S-S-R); a thiol is the free R-S-H. A disulfide is the oxidized dimer of two thiols. It is distinct from sulfoxide/sulfone, which have a single sulfur in a higher oxidation state (S=O bonds) and no S-S bond.",
   "med_chem_notes": "Redox-labile: cleaved by thiol-disulfide exchange and by the reducing intracellular environment (glutathione), which is the basis of reduction-cleavable linkers in ADCs and prodrugs but also a plasma-stability liability and a scrambling risk with free cysteines. A general reactivity alert; structurally, the cystine bridge that staples peptides and proteins.",
+  "med_chem": {
+    "physical": "Neutral and lipophilic; the S-S bond is long, weak and freely rotating, with a characteristic 90-degree dihedral.",
+    "binding": "Structural rather than interactive: the cystine bridge is what staples peptide and protein folds together, and octreotide's ring is closed by one.",
+    "metabolism": "Redox-labile and that is the whole story. Thiol-disulfide exchange with glutathione cleaves it, and the intracellular compartment is reducing enough to do so quickly - plasma, being oxidising, is not.",
+    "use": "The plasma-stable, cytosol-cleavable linker. Antibody-drug conjugates and prodrugs use exactly this gradient to release payload only inside the cell.",
+    "watch": "Scrambling is the practical problem: a disulfide will exchange with any free cysteine it meets, in the formulation, in plasma albumin, or in the wrong protein. Disulfiram's activity depends on being cleaved to reactive metabolites.",
+    "seen_in": "Cyclic peptide drugs (octreotide, oxytocin), reduction-cleavable ADC linkers, and aldehyde-dehydrogenase inhibitors (disulfiram)."
+  },
   "example": {
     "name": "Disulfiram",
     "smiles": "CCN(CC)C(=S)SSC(=S)N(CC)CC",

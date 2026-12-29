@@ -13,6 +13,14 @@
   "what_it_is": "A five-membered cyclic imide -- two carbonyls flanking one nitrogen (the cyclic imide of succinic acid), with a saturated -CH2-CH2- backbone.",
   "disambiguation": "vs maleimide (same ring but a C=C between the carbonyls -- a Michael-acceptor warhead; succinimide is saturated/non-electrophilic); vs glutarimide (6-membered imide); vs phthalimide (benzo-fused imide); vs a simple lactam (only ONE carbonyl on N). Signature: a saturated 5-ring with two carbonyls on one N and no alkene.",
   "med_chem_notes": "Imide N-H weakly acidic (pKa ~9.5). Non-electrophilic, unlike maleimide. Anticonvulsants (ethosuximide, methsuximide); N-hydroxysuccinimide (NHS) esters are the standard amine-coupling reagents. Also forms as the aspartate-isomerization intermediate in peptide backbone degradation.",
+  "med_chem": {
+    "physical": "A five-membered saturated imide. The N-H is weakly acidic (pKa ~9.5) and the ring is unstrained and neutral.",
+    "binding": "Two coplanar acceptor carbonyls flanking one donor - the same three-point array as maleimide, but with a saturated backbone and therefore no electrophilicity at all.",
+    "metabolism": "Cleared by oxidation of the C2/C3 substituents; the ring itself is reasonably robust, though it can hydrolyse open under basic conditions.",
+    "use": "A small rigid polar cap, and - as N-hydroxysuccinimide ester - the standard amine-coupling reagent in bioconjugation.",
+    "watch": "It is the aspartate-isomerisation intermediate in peptides: an Asp-Gly sequence cyclises to a succinimide and reopens to iso-aspartate, a major degradation route in biologics.",
+    "seen_in": "Absence-seizure anticonvulsants (ethosuximide, methsuximide) and NHS-ester conjugation chemistry."
+  },
   "example": {
     "name": "Ethosuximide",
     "smiles": "CCC1(C)CC(=O)NC1=O",

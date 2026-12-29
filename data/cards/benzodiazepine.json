@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring fused to a seven-membered 1,4-diazepine; the CNS pharmacophore is the 5-aryl-1,3-dihydro-2H-1,4-benzodiazepin-2-one (N1-H/C2=O lactam plus an N4=C5 imine bearing a 5-aryl).",
   "disambiguation": "vs 1,5-benzodiazepines (clobazam: ring N at 1 and 5, not 1 and 4) -- locate where the two ring N sit; vs benzimidazole/benzoxazole (5-membered fusions) -- the diazepine ring is 7-membered. Hallmark: a 7-membered ring carrying a 2-lactam and a 4,5-imine. Triazolo members (alprazolam, triazolam) add a fused 1,2,4-triazole.",
   "med_chem_notes": "Weakly basic -- the N4 imine protonates with pKaH ~3.4 (diazepam), so neutral at physiological pH; GABA-A positive allosteric modulators. The 7-membered ring is non-aromatic and puckered. Flags: CNS depression/dependence; triazolo members are CYP3A4 substrates.",
+  "med_chem": {
+    "physical": "Weakly basic - the N4 imine has pKaH ~3.4 in diazepam - so neutral at physiological pH. The seven-membered ring is non-aromatic and puckered, and it inverts between two boat conformers.",
+    "binding": "A positive allosteric modulator, binding at the alpha/gamma subunit interface of GABA-A rather than at the GABA site. It increases the frequency of channel opening; it cannot open the channel alone.",
+    "metabolism": "CYP3A4 and CYP2C19 N-demethylate and hydroxylate, and several metabolites are themselves active with long half-lives - diazepam gives nordazepam, temazepam and oxazepam. Lorazepam and oxazepam skip this by being directly glucuronidated, which is why they are preferred in liver disease.",
+    "use": "The standard anxiolytic, hypnotic and anticonvulsant scaffold. Ring substitution tunes potency and the 1,2-fused triazolo ring gives the short-acting agents.",
+    "watch": "Because they only modulate, the ceiling effect makes them far safer in overdose than barbiturates - but tolerance, dependence and withdrawal seizures are real, and the combination with opioids is a major cause of respiratory depression deaths.",
+    "seen_in": "Anxiolytics, hypnotics and anticonvulsants (diazepam, lorazepam, clonazepam, midazolam)."
+  },
   "example": {
     "name": "Diazepam",
     "smiles": "CN1C(=O)CN=C(c2ccccc2)c2cc(Cl)ccc21",

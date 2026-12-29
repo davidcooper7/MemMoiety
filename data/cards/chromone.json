@@ -15,6 +15,14 @@
   "what_it_is": "A benzene ring fused to a 4-pyranone (gamma-pyranone): a benzopyran with ring oxygen at position 1 and a ketone carbonyl at position 4.",
   "disambiguation": "Chromone and coumarin share the benzopyran skeleton but differ in carbonyl position and type: chromone = 4-one, a vinylogous ring KETONE not directly bonded to the ring O; coumarin = 2-one, a LACTONE with the carbonyl adjacent to the ring O (hydrolyzable). Flavone is 2-phenylchromone; chromanone is the 2,3-dihydro (non-aromatic) pyranone.",
   "med_chem_notes": "Scaffold of flavones/isoflavones and of cromolyn and khellin; the 4-pyranone C=O is an H-bond acceptor in a conjugated (vinylogous) system; more hydrolytically stable than the coumarin lactone; a privileged scaffold hitting kinases and many other targets.",
+  "med_chem": {
+    "physical": "Planar, conjugated and neutral. The 4-pyranone carbonyl is a vinylogous ester carbonyl and a good acceptor; the ring oxygen is weak.",
+    "binding": "A flat bicycle with a well-positioned acceptor - a reliable ATP-site stacker, which is why chromones recur across kinase programmes and in the flavonoids built on them.",
+    "metabolism": "More hydrolytically stable than the coumarin lactone, because the carbonyl is at C4 and vinylogous rather than at C2 and ester-like. This is the main practical difference between the two.",
+    "use": "A privileged planar scaffold, and the parent of the flavones and isoflavones. Cromolyn uses two chromones linked by a flexible chain.",
+    "watch": "Cromolyn is essentially not absorbed orally and must be given topically or by inhalation - a consequence of its two carboxylates rather than the ring itself.",
+    "seen_in": "Mast-cell stabilisers (cromoglicic acid), antispasmodics (flavoxate), and the flavonoid natural products."
+  },
   "example": {
     "name": "Cromoglicic acid",
     "smiles": "O=C(O)c1cc(=O)c2c(OCC(O)COc3cccc4oc(C(=O)O)cc(=O)c34)cccc2o1",

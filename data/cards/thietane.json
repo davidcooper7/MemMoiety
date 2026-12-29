@@ -14,6 +14,14 @@
   "what_it_is": "A saturated four-membered ring containing one sulfur - the sulfur analog of oxetane/azetidine; a strained cyclic thioether.",
   "disambiguation": "vs oxetane = 4-ring with O; vs azetidine = 4-ring with NH; thietane swaps that heteroatom for S. vs thiolane/tetrahydrothiophene = 5-membered S ring. vs thietane 1,1-dioxide = the sulfone (S oxidized, +2 O). Key: 4-membered ring, ONE ring sulfur, no carbonyl; the ring S oxidizes readily to sulfoxide/sulfone.",
   "med_chem_notes": "Ring sulfur is a metabolic liability - oxidation to sulfoxide/sulfone (the stable, more polar thietane 1,1-dioxide is sometimes installed deliberately). A compact sp3 ring that tunes lipophilicity and can serve as a gem-disubstituted-carbon surrogate. Much rarer than oxetane and azetidine: no marketed drug contains a thietane, so this card ships without an example structure.",
+  "med_chem": {
+    "physical": "A strained four-membered ring with sulfur; compact, lipophilic and non-basic.",
+    "binding": "Little hydrogen bonding as the sulfide. As the 1,1-dioxide it becomes a strong acceptor and much more polar.",
+    "metabolism": "The ring sulfur is the liability - it oxidises to the sulfoxide and sulfone readily. The sulfone is often installed deliberately to pre-empt this.",
+    "use": "A compact sp3 ring that tunes lipophilicity, and a surrogate for a gem-disubstituted carbon. It is the sulfur member of the oxetane and azetidine family.",
+    "watch": "Much rarer than oxetane or azetidine, and for good reason - the oxidation liability outweighs the benefit in most series. No marketed drug contains a thietane, so this card ships without an example structure.",
+    "seen_in": "Discovery-stage compounds only."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

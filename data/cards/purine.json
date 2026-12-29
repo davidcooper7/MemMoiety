@@ -13,6 +13,14 @@
   "what_it_is": "Bicyclic aromatic scaffold: a pyrimidine ring fused to an imidazole ring, with four ring nitrogens at positions 1, 3, 7 and 9.",
   "disambiguation": "Closest look-alikes: (1) its own ring pieces - pyrimidine is the 6-membered ring alone and imidazole the 5-membered ring alone; purine is the two fused across the C4-C5 bond. (2) Deazapurines: 7-deazapurine (pyrrolo[2,3-d]pyrimidine) replaces N7 with CH, 9-deaza replaces N9, 3-deaza replaces N3 - tell them apart by which ring N has become a carbon. (3) Pteridine looks similar but fuses the pyrimidine to a six-membered pyrazine (two N in a 6-ring), not to a five-membered imidazole - so check the second ring's size and N count.",
   "med_chem_notes": "Privileged scaffold (adenine, guanine, caffeine, many kinase and adenosine-receptor ligands). Prototropic 9H/7H tautomerism shifts the H-bond donor/acceptor pattern and recognition. N9 is the usual substitution/attachment point (the glycosidic N in nucleosides). Weakly basic (purine pKaH ~2.4, protonation at N1); the N9-H is weakly acidic (~8.9). Oxidized by xanthine oxidase (clearance route and uric-acid liability).",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~2.4, protonating at N1) and weakly acidic at N9-H (pKa ~8.9). Flat and polar, with 9H/7H prototropic tautomerism that shifts the whole donor/acceptor pattern.",
+    "binding": "The most read-out recognition surface in biology: the adenine edge makes the two hinge hydrogen bonds that every ATP-competitive kinase inhibitor copies, and the Watson-Crick face pairs with pyrimidines.",
+    "metabolism": "Xanthine oxidase oxidises purines to uric acid - both a clearance route and the source of the hyperuricaemia liability. Thiopurines are additionally S-methylated by TPMT, whose polymorphism causes life-threatening myelosuppression in deficient patients.",
+    "use": "The natural template. Use it when you want to mimic ATP or a nucleoside; N9 is the glycosidic attachment point.",
+    "watch": "TPMT and NUDT15 genotype must be considered before thiopurine dosing. Tautomerism also means an unsubstituted purine presents two different faces, which complicates SAR.",
+    "seen_in": "Antimetabolites (mercaptopurine, azathioprine), antivirals (acyclovir), xanthine stimulants, and adenosine-receptor ligands."
+  },
   "example": {
     "name": "Mercaptopurine",
     "smiles": "S=c1nc[nH]c2nc[nH]c12",

@@ -13,6 +13,14 @@
   "what_it_is": "A bicyclic aromatic: a benzene ring fused to a pyrazole, so the five-membered ring carries two adjacent nitrogens (N1-N2).",
   "disambiguation": "Adjacent N-N in the five-ring. Not indole (benzene + pyrrole, a single N); not benzimidazole (two nitrogens 1,3, non-adjacent). 1H (N1-H, favoured) vs 2H tautomers. The N-N (1,2) pattern separates it from benzimidazole's 1,3.",
   "med_chem_notes": "N1-H weakly acidic (pKa ~14); N2 a weak H-bond acceptor; strongly favours the 1H tautomer. Flat, metabolically robust, and a frequent indole/benzimidazole bioisostere; recurs in kinase and PARP inhibitors (pazopanib, axitinib, niraparib).",
+  "med_chem": {
+    "physical": "Strongly favours the 1H tautomer. N1-H is weakly acidic (pKa ~14) and N2 is a weak acceptor; the ring is flat and metabolically robust.",
+    "binding": "An adjacent donor/acceptor pair on a flat bicycle - the kinase hinge motif again, and the reason indazole recurs so heavily in kinase and PARP inhibitors.",
+    "metabolism": "Notably stable. The indazole is rarely the metabolic soft spot, which is a real advantage over indole.",
+    "use": "The default indole bioisostere when indole's C2/C3 oxidation is a problem: you keep the donor N-H, gain an acceptor, and lose the reactive positions.",
+    "watch": "The 1H/2H tautomer question matters for N-substitution - N1 and N2 alkylation give different compounds and both form in the reaction.",
+    "seen_in": "Kinase inhibitors (axitinib, pazopanib, entrectinib) and PARP inhibitors (niraparib)."
+  },
   "example": {
     "name": "Axitinib",
     "smiles": "CNC(=O)c1ccccc1Sc1ccc2c(/C=C/c3ccccn3)n[nH]c2c1",

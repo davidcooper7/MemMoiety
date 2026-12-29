@@ -13,6 +13,14 @@
   "what_it_is": "A five-membered O1-N2-C3-N4-C5 ring bearing a C5 carbonyl and an acidic N4-H; it attaches to the scaffold through C3.",
   "disambiguation": "Not the aromatic parent 1,2,4-oxadiazole: adding the 5-one and the N4-H makes it an acidic, anionic carboxylic-acid bioisostere (N-H pKa ~5-7). Distinguish from the isomeric 1,3,4-oxadiazol-2(3H)-one (different N/O placement), and from other acid surrogates such as tetrazole (pKa ~4.5-4.9) and acyl sulfonamide. The carbonyl O and ring heteroatoms map onto a carboxylate.",
   "med_chem_notes": "Anionic COOH bioisostere with an acidic N-H (pKa ~5-7, substituent-dependent); typically more lipophilic and more permeable than the parent carboxylic acid; planar, with an H-bond-accepting carbonyl.",
+  "med_chem": {
+    "physical": "The N4-H is acidic, pKa ~5-7 depending on substitution, so it is anionic at pH 7.4 - the whole point of the group. It is nonetheless more lipophilic than the carboxylic acid it replaces.",
+    "binding": "Presents a delocalised anion over a planar five-membered ring, with the carbonyl as the main acceptor. It reaches the same salt bridge a carboxylate would, from a flatter and greasier scaffold.",
+    "metabolism": "Not a substrate for glucuronidation the way a carboxylic acid is, which removes the acyl-glucuronide liability that comes with the parent acid.",
+    "use": "A carboxylic-acid bioisostere chosen when the acid itself kills permeability. Azilsartan uses it in place of the tetrazole or acid of the other sartans.",
+    "watch": "It is still an anion, so permeability is improved but not solved; and the acidity is strongly substituent-dependent, so the pKa must be measured rather than assumed.",
+    "seen_in": "Angiotensin-receptor blockers (azilsartan) and acid-bioisostere campaigns generally."
+  },
   "example": {
     "name": "Azilsartan",
     "smiles": "CCOC1=NC2=CC=CC(=C2N1CC3=CC=C(C=C3)C4=CC=CC=C4C5=NOC(=O)N5)C(=O)O",

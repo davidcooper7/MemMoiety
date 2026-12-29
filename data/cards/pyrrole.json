@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic five-membered ring with a single NH whose lone pair is donated into the ring, making it electron-rich.",
   "disambiguation": "Unlike pyridine (a six-membered ring with a basic, in-plane N lone pair), pyrrole's N lone pair is in the aromatic sextet, so the ring N is NOT basic and the NH is instead weakly acidic (pKa ~17 in water). Swapping NH for O gives furan, for S gives thiophene. Adding a second N at position 3 gives imidazole (which, having a pyridine-type N, is basic); an N-N pair gives pyrazole.",
   "med_chem_notes": "pi-excessive (electron-rich), so it undergoes electrophilic substitution readily and is prone to oxidative metabolism and reactive-metabolite formation - a tox flag for unsubstituted/electron-rich pyrroles. Offers an H-bond-donor NH but a non-basic N; lipophilic. Appears in drugs such as atorvastatin and sunitinib.",
+  "med_chem": {
+    "physical": "Pi-excessive and electron-rich, with a non-basic nitrogen whose lone pair is in the aromatic sextet. The N-H is a donor; the ring is lipophilic.",
+    "binding": "A donor N-H plus a large electron-rich pi face - good for stacking against electron-poor aromatics and for cation-pi contacts.",
+    "metabolism": "Electron-rich, so it is oxidised readily, and unsubstituted pyrroles can form reactive metabolites. Substitution at the reactive 2- and 5-positions, as in atorvastatin, substantially tames this.",
+    "use": "A flat electron-rich donor-bearing ring. Atorvastatin's fully substituted pyrrole is the design lesson: block every reactive position and the liability largely disappears.",
+    "watch": "A structural alert for unsubstituted or electron-rich pyrroles, through oxidative ring opening and protein binding. The marketed examples are all heavily substituted.",
+    "seen_in": "Statins (atorvastatin), multi-kinase inhibitors (sunitinib), NSAIDs (tolmetin, ketorolac), and porphyrin biology."
+  },
   "example": {
     "name": "Tolmetin",
     "smiles": "Cc1ccc(C(=O)c2ccc(CC(=O)O)n2C)cc1",

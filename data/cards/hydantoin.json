@@ -13,6 +13,14 @@
   "what_it_is": "A saturated five-membered ring with two nitrogens and carbonyls at C2 and C4, combining a urea unit (N-C(=O)-N at C2) and an amide unit (N-C(=O)-C at C4).",
   "disambiguation": "vs imidazolidinone: that is a cyclic urea with a single C=O; hydantoin has two carbonyls. vs barbituric acid: 6-membered with three C=O. vs succinimide: two amide-type C=O and no urea nitrogen. vs oxazolidinedione: O replaces ring N1. vs 2-thiohydantoin: C2=S. The N3-H, flanked by both carbonyls (imide-like), is the acidic proton; N1-H is much less acidic.",
   "med_chem_notes": "N3-H is acidic, pKa ~9 for the parent (aryl substitution lowers it, e.g. phenytoin ~8.3), so it is partly ionised near physiological pH; two acceptor carbonyls plus a donor N-H make a strong recognition motif. Metabolically robust. Scaffold of anticonvulsants and antiandrogens.",
+  "med_chem": {
+    "physical": "N3-H is acidic, pKa ~9 for the parent and ~8.3 for phenytoin, so a meaningful fraction is anionic at pH 7.4 - which is why phenytoin's solubility and its injectable prodrug matter so much clinically.",
+    "binding": "Two carbonyl acceptors flanking a donor N-H on a small rigid ring: a compact three-point motif that reads as a peptide-bond mimic.",
+    "metabolism": "Metabolically robust; clearance usually happens on the C5 substituents (phenytoin's para-hydroxylation by CYP2C9) rather than on the ring.",
+    "use": "A small, rigid, strongly H-bonding core that tolerates two substituents at C5. It anchors both the anticonvulsants and, as the thio analogue, the modern antiandrogens.",
+    "watch": "Phenytoin's saturable CYP2C9 metabolism gives zero-order kinetics in the therapeutic range, so small dose increases cause large concentration jumps. Hydantoins are also associated with fetal hydantoin syndrome.",
+    "seen_in": "Anticonvulsants (phenytoin, fosphenytoin), nitrofuran antibacterials (nitrofurantoin), and as thiohydantoin the androgen-receptor antagonists."
+  },
   "example": {
     "name": "Phenytoin",
     "smiles": "O=C1NC(=O)C(c2ccccc2)(c2ccccc2)N1",

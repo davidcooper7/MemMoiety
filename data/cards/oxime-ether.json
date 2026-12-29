@@ -14,6 +14,14 @@
   "what_it_is": "An oxime whose hydroxyl oxygen is capped with an alkyl/aryl group — a C=N–O–R unit.",
   "disambiguation": "Differs from a free oxime (C=N–OH), whose OH is ionizable and hydrolytically labile; O-alkylation makes it non-ionizable, more lipophilic and more stable. Not an imine/Schiff base (C=N–C or C=N–H, no O on nitrogen), nor an amidoxime (the sp2 carbon also bears an –NH2). If the O carries an acyl group instead of alkyl it is an oxime ester. Shows E/Z (syn/anti) isomerism about C=N.",
   "med_chem_notes": "Capping the oxime OH blocks its metabolic/hydrolytic liability and raises logP while keeping the nitrogen non-basic (sp2, conjugated). E/Z isomers can differ markedly in potency and must be controlled; motif appears in several marketed drugs (certain antihistamines, macrolide derivatives).",
+  "med_chem": {
+    "physical": "Non-basic, sp2 and conjugated, and more lipophilic than the parent oxime because the O-H is capped. Planar.",
+    "binding": "A single weak acceptor at nitrogen; the group is mostly a rigid, metabolically stable linker.",
+    "metabolism": "Capping the oxime oxygen is exactly what removes the hydrolytic and conjugative liability of the free oxime, so the ether is substantially more robust in vivo.",
+    "use": "The way to keep an oxime's geometry and non-basic nitrogen while removing its instability. Cefuroxime's methoxyimino group also sterically protects the beta-lactam from beta-lactamases, which is a second, structural reason for it.",
+    "watch": "E and Z isomers can differ markedly in potency and must be controlled - for the cephalosporins the Z (syn) isomer is the active one and isomerisation loses activity.",
+    "seen_in": "Second- and third-generation cephalosporins (cefuroxime, ceftriaxone), SSRIs (fluvoxamine), and macrolide derivatives (roxithromycin)."
+  },
   "example": {
     "name": "Fluvoxamine",
     "smiles": "COCCCC/C(=N\\OCCN)/C1=CC=C(C=C1)C(F)(F)F",

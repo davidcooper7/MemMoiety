@@ -13,6 +13,14 @@
   "what_it_is": "A saturated five-membered ring with one ring oxygen: the fully reduced form of furan, i.e. cyclopentane with one CH2 replaced by O.",
   "disambiguation": "vs tetrahydropyran: 5-membered vs 6-membered. vs furan: THF is saturated, puckered and non-aromatic, furan is flat and aromatic. vs pyrrolidine: ring O (non-basic) vs ring N (basic). vs 1,3-dioxolane: one ring O vs two. A 3-substituted tetrahydrofuran carries a stereocentre.",
   "med_chem_notes": "Non-basic H-bond-acceptor oxygen; lowers lipophilicity and adds sp3 / 3D character and (when substituted) stereochemistry. Alpha C-H positions are metabolic soft spots (CYP oxidation, e.g. to a lactone or ring-opened products).",
+  "med_chem": {
+    "physical": "Non-basic, with a good acceptor oxygen; it lowers logP relative to cyclopentane and adds sp3 character. The ring puckers rather than sitting in a defined chair.",
+    "binding": "One well-placed acceptor on a three-dimensional ring; when substituted it carries stereochemistry, and the bis-THF of darunavir makes two hydrogen bonds to the protease backbone that are central to its resistance profile.",
+    "metabolism": "The alpha C-H positions next to oxygen are CYP soft spots, oxidising to the lactone or opening the ring.",
+    "use": "A polar, sp3-rich replacement for cyclopentane or phenyl that adds an acceptor without adding charge. The ribose of every nucleoside is a substituted THF.",
+    "watch": "Alpha-oxidation is predictable and can dominate clearance; blocking or substituting those positions is the usual fix.",
+    "seen_in": "HIV protease inhibitors (darunavir), nucleoside analogues (cytarabine, gemcitabine), and the sugars of countless natural products."
+  },
   "example": {
     "name": "Darunavir",
     "smiles": "CC(C)CN(C[C@@H](O)[C@H](Cc1ccccc1)NC(=O)O[C@H]1CO[C@H]2OCC[C@H]21)S(=O)(=O)c1ccc(N)cc1",

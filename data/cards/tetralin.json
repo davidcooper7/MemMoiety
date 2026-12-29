@@ -13,6 +13,14 @@
   "what_it_is": "A benzene ring fused to a saturated six-membered carbocycle (half-hydrogenated naphthalene).",
   "disambiguation": "vs indane: tetralin's saturated ring is six-membered, indane's is five. vs decalin: decalin is fully saturated (no aromatic ring); tetralin keeps one aromatic ring. vs tetrahydroquinoline/tetrahydroisoquinoline: those are the N-containing analogs; tetralin is all-carbon.",
   "med_chem_notes": "Rigid lipophilic bicyclic giving a conformationally constrained arylethyl/arylpropyl; benzylic positions are metabolic soft spots (CYP oxidation). Core of sertraline and of several aminotetralin dopaminergic/serotonergic ligands.",
+  "med_chem": {
+    "physical": "A rigid lipophilic bicycle - a benzene fused to a cyclohexane - that is neutral and fairly greasy, with a defined half-chair in the saturated ring.",
+    "binding": "A flat aromatic face plus a saturated ring that projects substituents out of plane; it constrains what would otherwise be a floppy arylpropyl chain into one conformation.",
+    "metabolism": "The benzylic positions are the CYP soft spots, giving hydroxytetralin metabolites.",
+    "use": "A conformationally locked arylalkyl group. Sertraline's tetralin fixes the amine at a defined distance and angle from the dichlorophenyl ring, and the aminotetralins are a staple of dopaminergic and serotonergic design.",
+    "watch": "High lipophilicity and benzylic oxidation are the two costs; and the ring-fusion stereocentres mean cis and trans isomers with different pharmacology.",
+    "seen_in": "SSRIs (sertraline), dopamine agonists (rotigotine), and the aminotetralin ligand family."
+  },
   "example": {
     "name": "Sertraline",
     "smiles": "CN[C@H]1CC[C@H](C2=CC=CC=C12)C3=CC(=C(C=C3)Cl)Cl",

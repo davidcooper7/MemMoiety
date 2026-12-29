@@ -13,6 +13,14 @@
   "what_it_is": "A pentavalent phosphorus(V) centre with one P=O bond and three P-C bonds (R3P=O).",
   "disambiguation": "Defined by three P-C bonds and no P-O or P-N: contrast with a phosphonate (one P-C, two P-O), a phosphate ester (no P-C, three P-O) and a phosphoramidate (P-N). The P=O is a strong, NEUTRAL H-bond acceptor - unlike phosphonic/phosphoric acids it has no acidic OH, so it is non-ionizable and not a phosphatase substrate.",
   "med_chem_notes": "Neutral, highly polar, strong H-bond acceptor used to raise solubility/potency without adding formal charge; metabolically robust (no hydrolysable ester bond). The dimethylphosphine oxide (DMPO) group is an established example used as a polar handle in kinase inhibitors. Generally low intrinsic tox liability.",
+  "med_chem": {
+    "physical": "Neutral, tetrahedral and extremely polar - the P=O is one of the strongest neutral hydrogen-bond acceptors available, stronger than a sulfone or a carbonyl.",
+    "binding": "A powerful acceptor with no charge and no donor. That combination is rare and is why the dimethylphosphine oxide group has become a favoured polar handle.",
+    "metabolism": "Metabolically robust, because there is no hydrolysable ester bond - unlike a phosphate or phosphonate ester.",
+    "use": "Add strong hydrogen-bond acceptance and solubility without adding formal charge or an ionisable group. Brigatinib's DMPO is the marketed proof that the group is viable.",
+    "watch": "Very polar, so it costs permeability; and its unfamiliarity means fewer building blocks and less precedent than a sulfone.",
+    "seen_in": "ALK inhibitors (brigatinib) and an increasing number of kinase programmes."
+  },
   "example": {
     "name": "Brigatinib",
     "smiles": "CN1CCN(CC1)C2CCN(CC2)C3=CC(=C(C=C3)NC4=NC=C(C(=N4)NC5=CC=CC=C5P(=O)(C)C)Cl)OC",

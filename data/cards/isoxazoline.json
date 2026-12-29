@@ -14,6 +14,14 @@
   "what_it_is": "The 4,5-dihydro (partially saturated) form of isoxazole: adjacent O1-N2, a C3=N2 imine, and saturated C4/C5; formally a cyclic oxime ether and the product of a nitrile-oxide [3+2] cycloaddition.",
   "disambiguation": "vs isoxazole = fully aromatic (both ring double bonds). vs oxazoline (4,5-dihydro-1,3-oxazole) = its O and N are 1,3 (separated by a carbon), not adjacent. vs isoxazolidine = fully saturated, no C=N. Key: isoxazoline keeps the weak O-N bond ADJACENT (1,2) plus a C3=N2, whereas oxazoline has O-C-N (1,3) with the C=N at that O-C-N carbon.",
   "med_chem_notes": "The N-O bond is a reductive/metabolic liability (cleavable). Defines the isoxazoline ectoparasiticides - afoxolaner and fluralaner are marketed VETERINARY antiparasitics (GABA/GluCl channel blockers), not human medicines, and there is no human drug built on this ring. C5 is a stereocenter; the C=N is mildly electrophilic.",
+  "med_chem": {
+    "physical": "Partly saturated, so C5 is an sp3 stereocentre and the ring is non-planar. The C=N is mildly electrophilic and the N-O bond is weak.",
+    "binding": "A rigid three-dimensional scaffold holding two aryl groups at a fixed angle - the geometry is what gives the ectoparasiticides their potency at the insect GABA-gated chloride channel.",
+    "metabolism": "The N-O bond is reductively cleavable; these compounds are otherwise notably persistent, with half-lives of weeks to months in treated animals.",
+    "use": "The isoxazoline ectoparasiticides, which block arthropod GABA and glutamate-gated chloride channels with high selectivity over the mammalian equivalents.",
+    "watch": "These are marketed VETERINARY antiparasitics (afoxolaner, fluralaner), not human medicines, and there is no human drug built on this ring. Neurological adverse effects in treated animals are a recognised label warning.",
+    "seen_in": "Veterinary flea and tick treatments (fluralaner, afoxolaner, sarolaner)."
+  },
   "example": {
     "name": "Afoxolaner",
     "smiles": "C1C(=NOC1(C2=CC(=CC(=C2)Cl)C(F)(F)F)C(F)(F)F)C3=CC=C(C4=CC=CC=C43)C(=O)NCC(=O)NCC(F)(F)F",

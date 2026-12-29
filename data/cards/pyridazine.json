@@ -13,6 +13,14 @@
   "what_it_is": "An aromatic six-membered ring with two adjacent nitrogens (N-N at the 1,2 positions).",
   "disambiguation": "The diazine with adjacent (1,2) nitrogens - the N-N bond is its signature. vs pyrimidine: 1,3 (meta). vs pyrazine: 1,4 (para). pi-deficient. Both N lone pairs point the same way, giving pyridazine the largest dipole of the diazines (~4 D).",
   "med_chem_notes": "Weakly basic, pKaH ~2.3. The two adjacent lone pairs make a strong, directional di-acceptor and a large dipole, useful for potency and solubility, and the ring lowers lipophilicity vs benzene. SNAr-reactive at C3/C6.",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~2.3) and markedly less lipophilic than benzene. The two adjacent nitrogens give it the largest dipole of the diazines, around 4 debye.",
+    "binding": "Two adjacent lone pairs make a strong, directional di-acceptor edge - distinctive enough that pyridazine often gains potency where pyridine cannot. The big dipole also helps solubility.",
+    "metabolism": "Electron-poor and stable; SNAr-reactive at C3 and C6, which is a synthetic handle rather than a liability.",
+    "use": "A benzene or pyridine replacement chosen specifically to lower logP and add a strong directional acceptor pair - increasingly popular as medicinal chemists chase lower lipophilicity.",
+    "watch": "The N-N bond makes it synthetically less accessible than pyrimidine or pyrazine, and the high polarity can cost permeability.",
+    "seen_in": "TYK2 inhibitors (deucravacitinib), PARP inhibitors (olaparib), and vasodilators (hydralazine)."
+  },
   "example": {
     "name": "Deucravacitinib",
     "smiles": "[2H]C([2H])([2H])NC(=O)c1nnc(NC(=O)C2CC2)cc1Nc1cccc(-c2ncn(C)n2)c1OC",

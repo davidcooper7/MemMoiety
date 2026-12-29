@@ -13,6 +13,14 @@
   "what_it_is": "An oxygen-linked difluoromethyl group, R-O-CHF2, keeping one C-H on the fluorinated carbon.",
   "disambiguation": "Differs from trifluoromethoxy (OCF3) by one fluorine: OCHF2 keeps a C-H, so it is less lipophilic and less electron-withdrawing than OCF3, and that C-H (flanked by two F) is a weak H-bond donor. It is more lipophilic and more metabolically robust than methoxy (OCH3), which it often replaces to block O-dealkylation.",
   "med_chem_notes": "Lipophilicity sits between OCH3 and OCF3; the CHF2 acts as a weak H-bond donor; resists oxidative O-dealkylation better than OCH3. Found in roflumilast and pantoprazole.",
+  "med_chem": {
+    "physical": "Lipophilicity sits between OCH3 and OCF3. The CHF2 hydrogen is weakly acidic and acts as a genuine, if weak, hydrogen-bond donor - unusual for a carbon-bound hydrogen.",
+    "binding": "An acceptor at the ether oxygen plus that weak CHF2 donor, so it can make contacts a methoxy cannot.",
+    "metabolism": "Resists the oxidative O-dealkylation that clears a methoxy group, because the C-F bonds block hydrogen abstraction at that carbon. This is usually the reason for choosing it.",
+    "use": "A methoxy replacement that keeps roughly the same size and shape, blocks O-dealkylation, and adds a weak donor. Pantoprazole and roflumilast both use it this way.",
+    "watch": "It is bulkier and more lipophilic than methoxy, so it is not a silent swap; and the weak donor can help or hinder depending on the pocket.",
+    "seen_in": "PDE4 inhibitors (roflumilast) and proton-pump inhibitors (pantoprazole)."
+  },
   "example": {
     "name": "Roflumilast",
     "smiles": "C1CC1COC2=C(C=CC(=C2)C(=O)NC3=C(C=NC=C3Cl)Cl)OC(F)F",

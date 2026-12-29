@@ -13,6 +13,14 @@
   "what_it_is": "R2C=N-OH: the condensation product of an aldehyde or ketone with hydroxylamine - a C=N double bond bearing an -OH on nitrogen, with E/Z isomerism.",
   "disambiguation": "An imine/Schiff base is C=N-R with no N-OH. Unlike a HYDROXAMIC acid, an oxime has NO carbonyl (it is C=N, not a C=O next to an N-OH). An amidoxime adds a second N on the carbon (N-C(=N-OH)). O-alkylation gives an oxime ether, the form most drugs carry. Weakly acidic O-H (pKa ~11-12) and a weakly basic N.",
   "med_chem_notes": "Metabolically labile - hydrolyzes back to the parent carbonyl, so it can serve as a carbonyl prodrug or be a metabolic soft spot. In marketed drugs the oxime is usually O-alkylated as the more stable oxime ether (fluvoxamine, the methoxyimino group of cefuroxime). E/Z isomerism complicates characterization. Weak H-bond donor and acceptor; O-H pKa ~11-12.",
+  "med_chem": {
+    "physical": "Weakly acidic at O-H (pKa ~11-12) and weakly basic at nitrogen; planar, with both a donor and an acceptor on a small motif.",
+    "binding": "Donor and acceptor together, and the oxime oxygen is a good nucleophile - pralidoxime uses exactly this to attack the phosphorus of an organophosphate-inhibited acetylcholinesterase and reactivate the enzyme.",
+    "metabolism": "Hydrolyses back to the parent carbonyl, and is also a substrate for conjugation, so a free oxime is usually a metabolic soft spot.",
+    "use": "As a deliberate carbonyl prodrug, as a nucleophilic reactivator, or as a building block toward amines and nitriles. In marketed drugs it is usually capped as the oxime ether instead.",
+    "watch": "E/Z isomerism complicates both synthesis and characterisation, and hydrolytic lability limits plasma stability. Some oximes are also flagged for reactive-metabolite potential.",
+    "seen_in": "Organophosphate antidotes (pralidoxime, obidoxime); otherwise mostly present as the more stable O-alkyl oxime."
+  },
   "example": {
     "name": "Fluvoxamine",
     "smiles": "COCCCC/C(=N\\OCCN)c1ccc(C(F)(F)F)cc1",

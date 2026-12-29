@@ -13,6 +13,14 @@
   "what_it_is": "A sulfur bearing two S=O oxygens and flanked by two carbons: C-S(=O)2-C.",
   "disambiguation": "Count the oxygens on sulfur: sulfone has two, a sulfoxide has one, a thioether/sulfide has none. If an N replaces one of the flanking carbons it is a sulfonamide (C-S(=O)2-N), and if an O replaces it a sulfonate ester. With two symmetric S=O bonds the sulfur is not stereogenic (unlike the one-oxygen sulfoxide). Despite the '-one' name there are two oxygens.",
   "med_chem_notes": "Highly polar yet neutral; not an H-bond donor and only a modest acceptor. Non-basic and metabolically a dead end (it is the oxidation terminus of sulfide/sulfoxide), so it improves metabolic stability. Often used to boost solubility and to lock conformation; e.g. the methylsulfone of etoricoxib, and dapsone.",
+  "med_chem": {
+    "physical": "Very polar yet completely neutral and non-basic, with a large dipole. No donor at all and only a modest acceptor, despite the two oxygens. Tetrahedral, so it breaks planarity.",
+    "binding": "A geometric and polarity element more than an H-bonding one. Its two oxygens point at a fixed angle and lock the conformation of the groups on either side.",
+    "metabolism": "The terminus of the sulfide-sulfoxide-sulfone oxidation ladder, so it cannot be oxidised further. That makes it a metabolic dead end and a way to block a soft spot permanently.",
+    "use": "Add polarity and solubility without adding charge or a donor, and shut down sulfur oxidation at the same time. Etoricoxib's methylsulfone and bicalutamide's sulfone are both doing this.",
+    "watch": "It adds substantial polar surface area, which can cost permeability; and it is bulky, so it is not a quiet substitution.",
+    "seen_in": "COX-2 inhibitors (etoricoxib), antiandrogens (bicalutamide), antileprotics (dapsone), and sulfone-containing kinase inhibitors."
+  },
   "example": {
     "name": "Dapsone",
     "smiles": "Nc1ccc(S(=O)(=O)c2ccc(N)cc2)cc1",

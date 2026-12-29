@@ -14,6 +14,14 @@
   "what_it_is": "A carbonyl flanked by an ester oxygen on one side and an amide nitrogen on the other: -O-C(=O)-N<.",
   "disambiguation": "It is the O/N hybrid: an ester is O-C(=O)-C (no N), an amide is N-C(=O)-C (no O), a urea is N-C(=O)-N (two N), and a carbonate is O-C(=O)-O (two O). So read the two atoms flanking the carbonyl: one O + one N = carbamate. The N lone pair is delocalized into the carbonyl, so unlike an amine the carbamate N is not basic.",
   "med_chem_notes": "More hydrolytically stable than an ester but can still be cleaved by esterases; a tunable amide bioisostere with good membrane permeability. NH is an H-bond donor, the C=O and O acceptors; non-basic N. Ubiquitous as the Boc/Cbz amine-protecting groups. Shows restricted (syn/anti) rotamers like an amide.",
+  "med_chem": {
+    "physical": "Neutral; the nitrogen is NOT basic, because its lone pair is delocalised into the carbonyl. Polar, with one donor N-H and two acceptors, and it shows amide-like restricted rotation into syn and anti rotamers.",
+    "binding": "The N-H donates and the carbonyl accepts, in the same planar geometry as an amide - which is why it is a workable amide replacement that keeps the H-bonding and changes the metabolism.",
+    "metabolism": "Sits between ester and amide: more stable to esterases than an ester, far less inert than an amide, and the balance is tunable by substitution (aryl carbamates cleave fastest). An N-H carbamate is markedly more labile than an N,N-disubstituted one.",
+    "use": "The tunable-stability amide bioisostere, and the standard way to buy permeability without the plasma instability of an ester. Also the universal amine-protecting group (Boc, Cbz).",
+    "watch": "Carbamates that carbamoylate acetylcholinesterase are cholinergic toxins as well as drugs - the same chemistry underlies rivastigmine and carbamate insecticides.",
+    "seen_in": "Cholinesterase inhibitors (rivastigmine), muscle relaxants and antiepileptics (methocarbamol, felbamate), and protease-inhibitor backbones."
+  },
   "example": {
     "name": "Rivastigmine",
     "smiles": "CCN(C)C(=O)Oc1cccc([C@H](C)N(C)C)c1",

@@ -13,6 +13,14 @@
   "what_it_is": "A five-membered ring with oxygen and nitrogen in a 1,3 arrangement and a single C=N double bond at C2; the 4,5-positions are saturated (CH2-CH2).",
   "disambiguation": "vs oxazole (fully aromatic, two ring double bonds) - the oxazoline has only the C2=N and is non-aromatic. vs thiazoline (sulfur instead of the ring oxygen), vs imidazoline (second N instead of O), vs oxazolidine (no C=N, fully saturated) and oxazolidinone (C2 is a carbonyl, C=O). The isolated C2=N makes it a cyclic imino-ether / masked amino alcohol.",
   "med_chem_notes": "Acts as a masked beta-amino alcohol and a carboxylic-acid surrogate/protecting group; a workhorse chiral auxiliary and ligand (bis-oxazoline BOX ligands). Ring-opens under aqueous acid. Rare as a drug pharmacophore: the example shown, the anorectic aminorex, was marketed only briefly and was withdrawn in 1968 after being linked to pulmonary arterial hypertension; the related arylimidazolines (oxymetazoline, naphazoline) keep a second nitrogen in place of the ring oxygen and are the forms still on the market.",
+  "med_chem": {
+    "physical": "A cyclic imino ether. The C=N nitrogen is moderately basic and the ring is non-aromatic, with C4 and C5 sp3.",
+    "binding": "A rigid acceptor at nitrogen, and in the bis-oxazoline ligands a defined bidentate chelation geometry for a metal.",
+    "metabolism": "Ring-opens under aqueous acid to the beta-amino alcohol ester, so it is not stable to stomach acid.",
+    "use": "Overwhelmingly a synthetic tool: a masked beta-amino alcohol, a carboxylic-acid protecting group, and - as the bis-oxazoline BOX ligands - one of the most used chiral ligand families in asymmetric catalysis.",
+    "watch": "Rare and cautionary as a pharmacophore. Aminorex, the example shown, was an anorectic marketed only briefly and withdrawn in 1968 after being linked to pulmonary arterial hypertension; the surviving marketed relatives are the imidazolines, which have a second nitrogen in place of the ring oxygen.",
+    "seen_in": "Asymmetric catalysis and synthesis; historically the withdrawn anorectic aminorex."
+  },
   "example": {
     "name": "Aminorex",
     "smiles": "C1C(OC(=N1)N)C2=CC=CC=C2",

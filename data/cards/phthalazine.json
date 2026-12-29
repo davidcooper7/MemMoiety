@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring fused to a pyridazine so the two ring nitrogens are adjacent (positions 2,3) and sit symmetrically across the diazine ring from the benzo fusion.",
   "disambiguation": "One of the benzodiazines, told apart by nitrogen placement: cinnoline = 1,2-diaza (adjacent N, but one N sits right next to the ring-fusion carbon), phthalazine = 2,3-diaza (adjacent N, both at the two positions farthest from the fusion - symmetric), quinazoline = 1,3-diaza (meta N), quinoxaline = 1,4-diaza (para N). Phthalazine vs cinnoline is the key mix-up: both have an adjacent N pair, but phthalazine's is symmetric/distal while cinnoline's is offset toward the fusion.",
   "med_chem_notes": "Core of hydralazine (antihypertensive, a phthalazinyl hydrazine) and azelastine; the adjacent 2,3-N pair are H-bond acceptors and a potential bidentate/chelation site; pi-deficient like the other diazines; weakly basic.",
+  "med_chem": {
+    "physical": "Pi-deficient and weakly basic, with the two nitrogens adjacent at 2,3 - the same N-N destabilisation as cinnoline but positioned away from the ring fusion.",
+    "binding": "Two adjacent acceptors offering a potential bidentate site, on a flat lipophilic bicycle.",
+    "metabolism": "Hydralazine is N-acetylated, and the rate is polymorphic - slow acetylators are the ones who develop drug-induced lupus, which makes this a textbook pharmacogenetic example.",
+    "use": "A rigid planar diazine with a distinctive N-N edge; in hydralazine the attached hydrazine is the pharmacophore and the ring is the carrier.",
+    "watch": "The hydrazine of hydralazine, not the ring, drives the lupus-like syndrome; and acetylator status changes exposure substantially.",
+    "seen_in": "Vasodilator antihypertensives (hydralazine), antihistamines (azelastine), and VEGFR kinase inhibitors (vatalanib-type scaffolds)."
+  },
   "example": {
     "name": "Hydralazine",
     "smiles": "NNc1nncc2ccccc12",

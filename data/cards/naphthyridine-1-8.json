@@ -12,6 +12,14 @@
   "what_it_is": "A naphthalene framework with ring nitrogens at the 1 and 8 (peri) positions, so both N flank the same ring-fusion carbon and point into the bay region.",
   "disambiguation": "vs the other naphthyridine isomers (1,5-, 1,6-, 1,7-, 2,6-, 2,7-), which place the two N elsewhere; only 1,8 sits both N peri to the C8a bridgehead, giving a preorganized bidentate N,N chelating pocket (a rigid, planar bipyridine-like jaw). vs quinazoline (1,3-N) and quinoxaline (1,4-N), which carry BOTH nitrogens in the SAME ring, whereas naphthyridines split one N into each fused ring. vs quinoline/isoquinoline: only one ring N.",
   "med_chem_notes": "The 1,8-N,N geometry chelates divalent metal ions and is exploited in metal-dependent targets (HIV integrase, bacterial gyrase/topoisomerase); nalidixic acid is a 1,8-naphthyridin-4-one-3-carboxylic acid (the original quinolone antibiotic). pi-deficient ring with two H-bond-accepting nitrogens.",
+  "med_chem": {
+    "physical": "Pi-deficient with two weakly basic nitrogens. The 1,8 arrangement puts both lone pairs on the same edge of the molecule, pointing the same way.",
+    "binding": "That geometry is the point: the two nitrogens chelate a divalent metal bidentately, which is why 1,8-naphthyridines recur in metal-dependent targets. In the quinolone antibacterials the adjacent 4-oxo and 3-carboxylate chelate the magnesium ion that bridges to DNA.",
+    "metabolism": "Robust; the quinolone-type members are cleared largely unchanged renally or by glucuronidation of the carboxylate.",
+    "use": "Choose it when you need a rigid bidentate metal chelator built into an aromatic scaffold - gyrase, topoisomerase and HIV integrase all have catalytic metals.",
+    "watch": "Metal chelation is intrinsically unselective: the same motif binds magnesium, zinc and iron, and quinolone chelation of dietary cations is a real absorption interaction.",
+    "seen_in": "Quinolone and naphthyridone antibacterials (nalidixic acid, enoxacin, gemifloxacin) and HIV integrase inhibitors."
+  },
   "example": {
     "name": "Nalidixic acid",
     "smiles": "CCn1cc(C(=O)O)c(=O)c2ccc(C)nc21",

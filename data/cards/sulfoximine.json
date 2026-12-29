@@ -12,6 +12,14 @@
   "what_it_is": "A tetrahedral S(VI) centre bearing one S=O and one S=NR, plus two carbon substituents; the mono-aza analog of a sulfone.",
   "disambiguation": "Replace one =O of a SULFONE (R-S(=O)2-R) with =NR and you get a sulfoximine. Different from a SULFONAMIDE, where the nitrogen is single-bonded and the sulfur keeps both =O (C-SO2-N). The sulfur is stereogenic (chiral), unlike the sulfone. The N-H is only weakly basic and can be acylated or alkylated.",
   "med_chem_notes": "Polar, metabolically robust and solubilizing; the S=O is an H-bond acceptor and the N-H a weak donor. Used as a sulfone or sulfonamide replacement that adds a growth vector off nitrogen and often improves solubility. The sulfur is a stereocentre, so single enantiomers matter. Still rare in marketed drugs - mostly clinical-stage compounds.",
+  "med_chem": {
+    "physical": "Polar, tetrahedral and metabolically robust. The S=O is a strong acceptor and the N-H a weak donor; the sulfur is a stereocentre.",
+    "binding": "Sulfone-like polarity plus a donor and an extra substitution vector off nitrogen - a combination no sulfone or sulfonamide offers.",
+    "metabolism": "Notably stable; part of the attraction is that it does not oxidise further the way a sulfide or sulfoxide does.",
+    "use": "A sulfone or sulfonamide replacement that adds a growth vector and usually improves solubility. It has reached the clinic in oncology, which distinguishes it from the still-experimental sulfonimidamide.",
+    "watch": "The sulfur stereocentre must be set and maintained. Still rare in marketed drugs, so this card ships without an example structure.",
+    "seen_in": "Clinical-stage CDK and ATR inhibitors in oncology; an increasingly used motif in discovery."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

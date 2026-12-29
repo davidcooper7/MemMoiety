@@ -12,6 +12,14 @@
   "what_it_is": "A four-membered saturated ring with one nitrogen (a secondary amine in a strained ring).",
   "disambiguation": "vs aziridine: aziridine is the 3-membered N ring, strained and electrophilic with a much weaker base (pKaH ~8) - azetidine is a normal, strong base (pKaH ~11). vs pyrrolidine: 5-membered N ring. vs oxetane: 4-membered O ring. vs azetidin-2-one (beta-lactam): that has a ring C=O.",
   "med_chem_notes": "Basic secondary amine, pKaH ~11 (comparable to pyrrolidine/piperidine, and far more basic than aziridine ~8). sp3-rich, conformationally restricted scaffold that lowers lipophilicity and projects substituents at a defined angle.",
+  "med_chem": {
+    "physical": "A basic secondary amine, pKaH ~11, essentially as basic as pyrrolidine and piperidine, and far more basic than the strained aziridine (~8). Compact and sp3-rich.",
+    "binding": "A cationic donor on a small, nearly planar four-membered ring. The ring compresses the C-N-C angle, which projects substituents at an angle no five- or six-ring can reproduce.",
+    "metabolism": "The small ring resists the alpha-oxidation that clears larger saturated amines, making it relatively robust.",
+    "use": "A piperidine or pyrrolidine replacement that cuts molecular weight and lipophilicity while adding a distinctive vector - a now-standard move in kinase chemistry. Baricitinib and cobimetinib both use it.",
+    "watch": "The four-membered ring is strained enough to need care in synthesis, though not enough to be electrophilic. A free N-H azetidine is an N-nitrosamine risk like any secondary amine.",
+    "seen_in": "JAK inhibitors (baricitinib), MEK inhibitors (cobimetinib), and widely in modern saturated-ring design."
+  },
   "example": {
     "name": "Baricitinib",
     "smiles": "CCS(=O)(=O)N1CC(CC#N)(n2cc(-c3ncnc4[nH]ccc34)cn2)C1",

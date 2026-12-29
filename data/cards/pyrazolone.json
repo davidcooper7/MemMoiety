@@ -14,6 +14,14 @@
   "what_it_is": "A pyrazole-derived 5-membered ring (two adjacent N) bearing a carbonyl at the 5- (or 3-) position; a CH-acidic, tautomerizing N-N azolone.",
   "disambiguation": "vs pyrazole = fully aromatic azole, no C=O. vs isoxazolone = ring heteroatoms are O-N (1,2) instead of N-N. vs hydantoin = imidazolidine-2,4-dione (N-C-N with TWO carbonyls). vs pyrazolidinone = fully saturated. Key: adjacent N-N (pyrazole-like) + ONE ring carbonyl, with a CH-acidic C4 that drives keto/enol/NH tautomerism.",
   "med_chem_notes": "C4 is CH-acidic and a good radical scavenger/antioxidant (edaravone) and metal chelator (enol-O/N). Tautomerizes (keto<->enol<->NH). Antipyrine (phenazone), aminopyrine and metamizole (dipyrone) are true pyrazol-5-ones; phenylbutazone is the closely related pyrazolidine-3,5-dione (fully saturated N-N ring, two carbonyls) and is grouped with them clinically rather than structurally. Agranulocytosis is a historical class tox flag for the amino/alkyl pyrazolones.",
+  "med_chem": {
+    "physical": "Tautomeric between keto, enol and N-H forms, and the C4-H is acidic. The enol form is a chelator; which tautomer dominates depends on substitution and solvent.",
+    "binding": "The enol oxygen plus the adjacent ring nitrogen chelate metals, and the C4 position donates a hydrogen atom readily - this is radical scavenging, not classical H-bonding.",
+    "metabolism": "Metamizole is a prodrug: it hydrolyses non-enzymatically in the gut to the active 4-methylaminoantipyrine, then undergoes N-demethylation and acetylation.",
+    "use": "Chosen where the C4-H's hydrogen-atom-donating ability is the mechanism - edaravone scavenges peroxyl radicals in ALS and stroke - or for the long-established analgesic/antipyretic pharmacology.",
+    "watch": "Agranulocytosis is the historic class liability of the amino- and alkyl-pyrazolones and is why metamizole is banned in several countries while still used in others. Not a scaffold to adopt casually.",
+    "seen_in": "Free-radical scavengers (edaravone) and the classical analgesic-antipyretics (metamizole, phenazone)."
+  },
   "example": {
     "name": "Edaravone",
     "smiles": "CC1=NN(C(=O)C1)C2=CC=CC=C2",

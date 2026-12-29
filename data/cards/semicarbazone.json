@@ -10,6 +10,14 @@
   "what_it_is": "The condensation product of an aldehyde or ketone with semicarbazide: R2C=N-NH-C(=O)-NH2, an imine terminating in a urea-like carbamoyl group.",
   "disambiguation": "A hydrazone whose terminal nitrogen carries a -C(=O)NH2 (contributed by semicarbazide); plain hydrazones (R2C=N-NHR) lack that carbamoyl cap. Replacing the C=O with C=S gives a thiosemicarbazone. Unlike an oxime (=N-OH), the atom beyond the C=N here is nitrogen, not oxygen.",
   "med_chem_notes": "More hydrolytically stable than a simple imine; the N-N-C(=O)-N array H-bonds and can chelate metals; anticonvulsant semicarbazones are known. As a hydrazine-derived C=N motif it warrants a genotoxicity / structural-alert check.",
+  "med_chem": {
+    "physical": "Planar and conjugated, noticeably more hydrolytically stable than a simple imine because the urea nitrogen donates into the C=N. Neutral and strongly H-bonding.",
+    "binding": "A long N-N-C(=O)-N array of alternating donors and acceptors, which can also chelate a metal through the imine nitrogen and the carbonyl oxygen.",
+    "metabolism": "Hydrolysis to the carbonyl and semicarbazide is the main chemical route, and reduction of the C=N is possible. In the nitrofurans the nitro group, not the semicarbazone, is reduced to the active species.",
+    "use": "A stable condensation product used to carry a carbonyl, and the structural basis of the nitrofuran antimicrobials and of some anticonvulsant series.",
+    "watch": "It is hydrazine-derived, so a genotoxicity check is expected; semicarbazide itself is a regulated food contaminant. The nitrofurans carry their own nitroreduction alert on top.",
+    "seen_in": "Nitrofuran antimicrobials (nitrofural, furazolidone) and anticonvulsant semicarbazone series."
+  },
   "example": {
     "name": "Nitrofural",
     "smiles": "C1=C(OC(=C1)[N+](=O)[O-])/C=N/NC(=O)N",

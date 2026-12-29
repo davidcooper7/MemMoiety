@@ -13,6 +13,14 @@
   "what_it_is": "R-C#N: a carbon triple-bonded to nitrogen, linear (sp carbon) with the nitrogen lone pair pointing along the molecular axis.",
   "disambiguation": "Attached through carbon (R-C#N). An ISONITRILE/isocyanide is R-N#C (attached through N, foul-smelling, different chemistry). Do not confuse the NAME with NITRO (R-NO2, nitrogen bonded to two oxygens) - an unrelated group. Also distinct from cyanate (O-C#N). The nitrile N is a weak H-bond acceptor and essentially non-basic.",
   "med_chem_notes": "Compact, strongly polar, and a weak H-bond acceptor - useful in small polar pockets and as a carbonyl or halide bioisostere. The electrophilic nitrile carbon can act as a reversible covalent warhead trapping an active-site Ser or Cys (DPP-4 inhibitors vildagliptin and saxagliptin; cathepsin inhibitors). Generally metabolically stable, though some nitriles can liberate cyanide on alpha-oxidation, so it is worth checking.",
+  "med_chem": {
+    "physical": "Compact, linear and strongly polar, with a large dipole but only weak H-bond acceptance. It adds polarity for very little molecular volume - one of the best polarity-per-atom ratios available.",
+    "binding": "A weak acceptor that fits small polar subpockets no other group reaches. The carbon is also mildly electrophilic, enough to be attacked by an active-site serine or cysteine to form a reversible covalent imidate or thioimidate.",
+    "metabolism": "Generally stable. The exception worth checking is alpha-oxidation adjacent to the nitrile, which can release cyanide.",
+    "use": "Two distinct uses: a compact polar bioisostere for a carbonyl or halide, and a mild reversible covalent warhead - the gliptins and the cathepsin inhibitors both rely on nitrile-serine and nitrile-cysteine adducts.",
+    "watch": "Cyanide release from alpha-oxidation is rare but real and should be excluded. Reversible covalent nitriles also show time-dependent potency, so assay incubation time changes the measured IC50.",
+    "seen_in": "DPP-4 inhibitors (vildagliptin, saxagliptin), SSRIs (citalopram), aromatase inhibitors (letrozole), and cathepsin K inhibitors."
+  },
   "example": {
     "name": "Citalopram",
     "smiles": "CN(C)CCCC1(c2ccc(F)cc2)OCc2cc(C#N)ccc21",

@@ -14,6 +14,14 @@
   "what_it_is": "A pyrimidine bearing two ring carbonyls at C2 and C4 (a cyclic 2,4-dioxopyrimidine); the RNA nucleobase.",
   "disambiguation": "vs thymine = 5-methyluracil (extra C5-CH3). vs cytosine = 4-amino-2-oxo, i.e. only ONE ring carbonyl plus an exocyclic NH2. vs pyrimidinone = only one ring C=O (uracil has two, at C2 and C4). vs barbiturate (pyrimidine-2,4,6-trione) = a THIRD carbonyl at C6 and no ring C5=C6 double bond; uracil keeps the C5=C6. vs hydantoin = 5-membered, not a 6-membered pyrimidine.",
   "med_chem_notes": "N3-H is weakly acidic (free uracil pKa ~9.4-9.5); presents one H-bond donor (N3-H) and two acceptors (both C=O) as a flat Watson-Crick recognition face. Very polar, low logP. Antimetabolite scaffold (5-fluorouracil is 5-F-uracil).",
+  "med_chem": {
+    "physical": "N3-H is weakly acidic (pKa ~9.4-9.5), so it is essentially neutral at pH 7.4. Very polar and planar, with a low logP.",
+    "binding": "One donor (N3-H) and two acceptors (both carbonyls) on a flat Watson-Crick face that pairs with adenine through two hydrogen bonds.",
+    "metabolism": "Dihydropyrimidine dehydrogenase (DPD) is the key enzyme: it catabolises uracil and also 5-fluorouracil, and DPD deficiency causes life-threatening fluorouracil toxicity. This is a tested pharmacogenetic interaction.",
+    "use": "The antimetabolite scaffold. 5-Fluorouracil is simply uracil with fluorine at C5, and that single substitution converts a nucleobase into a thymidylate synthase inhibitor.",
+    "watch": "DPD deficiency affects a few percent of people and turns a standard fluorouracil dose into a fatal one - genotyping or phenotyping is now recommended before treatment.",
+    "seen_in": "Antimetabolite cytotoxics (fluorouracil, tegafur, capecitabine) and antiviral nucleosides (zidovudine, idoxuridine)."
+  },
   "example": {
     "name": "Fluorouracil",
     "smiles": "C1=C(C(=O)NC(=O)N1)F",

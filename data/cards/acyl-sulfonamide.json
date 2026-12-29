@@ -12,6 +12,14 @@
   "what_it_is": "A sulfonamide whose nitrogen is acylated: R-C(=O)-NH-SO2-R'; the single N-H is flanked by a carbonyl on one side and a sulfonyl on the other.",
   "disambiguation": "Unlike a plain primary sulfonamide (R-SO2-NH2, pKa ~10), the flanking C=O makes the N-H markedly acidic: acyl-sulfonamide pKa ~3.5-5, close to a carboxylic acid (~4.5). That acidity is the whole point - it is a COOH bioisostere. Distinguish from a sulfonylurea (N-C(=O)-N-SO2) and from a simple amide (C(=O)-N, no sulfonyl).",
   "med_chem_notes": "Workhorse carboxylic-acid bioisostere: ionized at physiological pH (pKa ~3.5-5), so it keeps the anionic charge of a COOH while adding surface area and tunable lipophilicity. Acts as an H-bond donor plus several acceptors. Can still carry acid-like liabilities (low passive permeability when charged, acyl glucuronidation).",
+  "med_chem": {
+    "physical": "Acidic, pKa ~3.5-5, so fully ionised at pH 7.4 - it reproduces a carboxylic acid's charge while spreading it over a much larger, more lipophilic surface.",
+    "binding": "An N-H donor plus several S=O and C=O acceptors around a delocalised anion. The larger footprint often picks up contacts the parent carboxylate could not reach.",
+    "metabolism": "More robust than a carboxylic acid in one important way: it is far less prone to forming the reactive acyl glucuronides that make carboxylic-acid drugs an idiosyncratic-toxicity concern.",
+    "use": "The workhorse carboxylic-acid bioisostere when you must keep the anion but want to tune lipophilicity and escape acyl glucuronidation. Venetoclax and the HCV protease inhibitors rely on it.",
+    "watch": "It is still an anion, so passive permeability and CNS penetration remain poor, and high plasma protein binding is typical.",
+    "seen_in": "BCL-2 inhibitors (venetoclax), leukotriene antagonists (zafirlukast), and HCV protease inhibitors (glecaprevir)."
+  },
   "example": {
     "name": "Zafirlukast",
     "smiles": "COc1cc(C(=O)NS(=O)(=O)c2ccccc2C)ccc1Cc1cn(C)c2ccc(NC(=O)OC3CCCC3)cc12",

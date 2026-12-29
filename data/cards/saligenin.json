@@ -14,6 +14,14 @@
   "what_it_is": "A benzene ring carrying a phenolic OH and, ortho to it, a -CH2OH (hydroxymethyl) group; 2-(hydroxymethyl)phenol.",
   "disambiguation": "Unlike catechol (two phenolic OH directly on the ring), saligenin has one phenol plus one BENZYLIC CH2OH set one carbon off the ring. Differs from salicylic acid (ortho -CO2H) and salicylaldehyde (ortho -CHO) by the oxidation state of that one-carbon substituent (alcohol, not acid or aldehyde).",
   "med_chem_notes": "The salbutamol/albuterol ring: a COMT-resistant catechol bioisostere - the hydroxymethyl + phenol pair mimics the catechol H-bond donor/acceptor pattern at beta2 but is not O-methylated, giving longer duration than the catecholamines; phenol pKa ~9-10.",
+  "med_chem": {
+    "physical": "A phenol (pKa ~9-10) with an ortho hydroxymethyl group: polar, with two donors, and neutral at physiological pH.",
+    "binding": "The hydroxymethyl and phenol pair reproduces the catechol's donor/acceptor pattern at the beta-2 receptor closely enough to retain full agonist potency - a precisely engineered mimicry.",
+    "metabolism": "The point of the design: the hydroxymethyl is not a COMT substrate, so the rapid O-methylation that clears catecholamines within minutes does not happen. Salbutamol is instead cleared by sulfation.",
+    "use": "The catechol bioisostere that made the modern beta-2 agonists possible. Salbutamol and salmeterol both depend on it for their duration of action.",
+    "watch": "Sulfation is still fast on oral dosing, which is why these drugs are given by inhalation; and the benzylic alcohol can be oxidised.",
+    "seen_in": "Short- and long-acting beta-2 agonists (salbutamol, salmeterol)."
+  },
   "example": {
     "name": "Salbutamol",
     "smiles": "CC(C)(C)NCC(O)c1ccc(O)c(CO)c1",

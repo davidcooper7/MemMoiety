@@ -13,6 +13,14 @@
   "what_it_is": "An oxygen-linked trifluoromethyl group (R-O-CF3), i.e. a trifluoromethyl ether, used as a lipophilic, metabolically robust substituent.",
   "disambiguation": "Two closest look-alikes. Versus OCH3 (methoxy): same O-linkage but opposite electronics - OMe is a resonance DONOR/activator (sigma-p ~-0.27, lies coplanar with the ring), while OCF3 is net electron-WITHDRAWING (sigma-p ~0.36) and a poor pi-donor because its O-CF3 sits in an orthogonal conformation (CF3 twisted out of the aryl plane). Versus CF3 (trifluoromethyl): carbon-attached with no oxygen linker, and more strongly withdrawing than OCF3. A signature of OCF3 is that sigma-m (~0.39) slightly exceeds sigma-p (~0.36), marking a weak pi-donor with a dominant field effect. Do not treat OCF3 like OMe.",
   "med_chem_notes": "Highly lipophilic (Hansch pi ~1.0) - used to push membrane permeability. Metabolically robust: the C-F bonds resist the oxidative O-dealkylation that clears OMe. Net electron-withdrawing by field/inductive effect despite the ether oxygen; the orthogonal (out-of-plane) conformation suppresses resonance donation. The sigma-m > sigma-p ordering is diagnostic.",
+  "med_chem": {
+    "physical": "Highly lipophilic (pi ~1.0) and net electron-withdrawing by field and induction despite the ether oxygen, because the orthogonal out-of-plane conformation suppresses resonance donation. The resulting sigma-m greater than sigma-p ordering is diagnostic of the group.",
+    "binding": "Almost no hydrogen bonding - the fluorines deactivate the oxygen as an acceptor. It contributes lipophilicity, bulk and electronics.",
+    "metabolism": "Robust: the C-F bonds resist the oxidative O-dealkylation that clears a methoxy group, so OCF3 is a permanent block at that position.",
+    "use": "A methoxy replacement when you want membrane permeability and metabolic stability, and are willing to pay in logP. Common in CNS and antimycobacterial agents.",
+    "watch": "It pushes logP up substantially, so solubility must be bought back elsewhere; and the conformational preference means it is not sterically equivalent to a methoxy.",
+    "seen_in": "ALS therapy (riluzole) and antituberculars (pretomanid, delamanid)."
+  },
   "example": {
     "name": "Pretomanid",
     "smiles": "O=[N+]([O-])c1cn2c(n1)OC[C@@H](OCc1ccc(OC(F)(F)F)cc1)C2",

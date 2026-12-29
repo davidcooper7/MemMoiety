@@ -14,6 +14,14 @@
   "what_it_is": "A benzylic beta-aminoalcohol: a phenyl ring bearing a -CH(OH)-CH2-NH- chain (2-amino-1-phenylethanol); the beta-hydroxy-phenethylamine backbone of adrenergic agonists.",
   "disambiguation": "Differs from phenethylamine by the benzylic beta-OH. Key contrast with aryloxypropanolamine (beta-blocker core): the agonist has the aminoalcohol attached DIRECTLY to the ring (Ar-CH(OH)-CH2-NH, an aminoethanol), whereas the blocker inserts an -O-CH2- spacer (Ar-O-CH2-CH(OH)-CH2-NH, an aminopropanol); that extra oxygen+carbon flips agonist pharmacology toward antagonism. Unlike plain ethanolamine it carries the aryl ring.",
   "med_chem_notes": "Benzylic OH is a stereocenter (R absolute config is the active enantiomer for catecholamines) and H-bonds to the beta-adrenergic receptor; amine is basic (pKaH ~9-10), cationic at physiological pH; when the ring is a catechol the molecule is a COMT/MAO substrate (short duration) - saligenin or resorcinol ring replacements are used to block that metabolism.",
+  "med_chem": {
+    "physical": "The amine is basic (pKaH ~9-10) and cationic at pH 7.4; the benzylic hydroxyl is a stereocentre, and for the catecholamines R is the active configuration.",
+    "binding": "The adrenergic pharmacophore itself: the protonated amine salt-bridges to the conserved Asp113, the benzylic OH hydrogen bonds to a serine, and the ring substituents hydrogen bond deeper in the pocket. Remove any one and potency collapses.",
+    "metabolism": "When the ring is a catechol, COMT methylation and MAO deamination clear it within minutes - which is why adrenaline cannot be given orally. Replacing the catechol with a saligenin (salbutamol) or resorcinol (terbutaline) ring blocks COMT and is what made oral and inhaled beta-2 agonists possible.",
+    "use": "The core of every direct-acting adrenergic agonist. N-substituent size selects between alpha and beta receptors, and lipophilic N-substituents give the long-acting agents.",
+    "watch": "The catechol version has essentially no oral bioavailability and a duration of minutes; check which ring is present before assuming a duration of action. The benzylic alcohol is also prone to oxidation.",
+    "seen_in": "Beta-2 agonists (salbutamol, salmeterol), the endogenous catecholamines, and alpha agonists."
+  },
   "example": {
     "name": "Salmeterol",
     "smiles": "OCc1cc(C(O)CNCCCCCCOCCCCc2ccccc2)ccc1O",

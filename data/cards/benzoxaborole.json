@@ -14,6 +14,14 @@
   "what_it_is": "A benzofused 5-membered ring containing boron and oxygen - a cyclic hemiester of an arylboronic acid (B bears an -OH and is tied into the ring through an O-CH2); the aromatic boron 'warhead' scaffold.",
   "disambiguation": "vs boronic acid = acyclic R-B(OH)2 with two free hydroxyls. vs boronate/boronic ester = B bonded to two O-alkyl (e.g. pinacol). Benzoxaborole locks one B-O bond into a strained 5-ring, which LOWERS the boron pKa (~7.2-7.4 vs ~8.8 for a typical arylboronic acid), so the tetrahedral boronate is appreciably populated at pH 7.4.",
   "med_chem_notes": "Because pKa ~7.2-7.4, a meaningful fraction is the anionic tetrahedral boronate at physiological pH - the bioactive species (tavaborole traps the leucyl-tRNA synthetase editing site; crisaborole inhibits PDE4). Boron acts as a reversible Lewis-acid/covalent warhead binding diols and active-site Ser/Thr; good oral and topical drug-likeness.",
+  "med_chem": {
+    "physical": "The boron has pKa ~7.2-7.4, so a substantial fraction exists as the anionic tetrahedral boronate at physiological pH - and that tetrahedral form is the bioactive one. Unusually drug-like for a boron compound, with good oral and topical properties.",
+    "binding": "Boron is a reversible covalent Lewis-acid warhead. It switches from trigonal to tetrahedral on attacking a diol or an active-site serine or threonine - tavaborole traps the cis-diol of tRNA in the leucyl-tRNA synthetase editing site, and crisaborole engages the PDE4 active site.",
+    "metabolism": "Metabolically robust; the fused ring constrains the boron and prevents the rapid oxidation that plagues simple boronic acids.",
+    "use": "A reversible covalent warhead for any target with an accessible diol, serine or threonine. The benzoxaborole ring lowers the boron pKa into the useful range, which free boronic acids rarely achieve.",
+    "watch": "Reversibility makes potency time-dependent; and boron chemistry is unfamiliar enough that selectivity against other diol-containing targets needs explicit testing.",
+    "seen_in": "Topical antifungals (tavaborole), topical PDE4 inhibitors for eczema (crisaborole), and antiparasitic programmes."
+  },
   "example": {
     "name": "Tavaborole",
     "smiles": "B1(C2=C(CO1)C=C(C=C2)F)O",

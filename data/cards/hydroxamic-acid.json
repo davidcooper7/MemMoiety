@@ -13,6 +13,14 @@
   "what_it_is": "R-C(=O)-NH-OH: an amide whose nitrogen carries a hydroxyl, placing a carbonyl O and an N-O-H in a 1,2 arrangement ideal for bidentate metal chelation.",
   "disambiguation": "Keeps the carbonyl, unlike an OXIME (C=N-OH, a C=N double bond with no C=O). It is an amide bearing an extra N-OH (a plain amide has N-H only). Distinct from an amidoxime (an N-hydroxy amidine, which has a second N on the carbon). The adjacent C=O and N-O-H chelate a metal through two oxygens; O-H pKa ~8.5-9.",
   "med_chem_notes": "Premier Zn(II) chelator: HDAC inhibitors (vorinostat, belinostat) and metalloproteinase inhibitors bind the catalytic zinc through the carbonyl O and the N-O(H) oxygen. Acidic (pKa ~8.5-9), so partly ionized at physiological pH. Liabilities: hydrolysis or reduction back to the amide/amine, glucuronidation and sulfation, and Lossen-type rearrangement; treat as a structural alert needing a genotoxicity check.",
+  "med_chem": {
+    "physical": "Acidic, pKa ~8.5-9, so partly ionised at pH 7.4. Polar, with donors and acceptors crowded onto a small motif.",
+    "binding": "The premier zinc-binding group in medicinal chemistry: the carbonyl oxygen and the N-O(H) oxygen chelate catalytic Zn(II) bidentately, with near-ideal bite angle. This single motif defines the HDAC and metalloproteinase inhibitor classes.",
+    "metabolism": "Several liabilities at once - hydrolysis back to the carboxylic acid, reduction to the amide, and rapid glucuronidation and sulfation of the N-OH. Oral exposure is usually poor.",
+    "use": "Use it when you must chelate a catalytic zinc and nothing weaker will do. Expect to fight the pharmacokinetics.",
+    "watch": "A structural alert. Lossen rearrangement generates isocyanates, and the class carries a genotoxicity question that regulators will ask. Zinc binding is also inherently unselective across metalloenzymes.",
+    "seen_in": "HDAC inhibitors (vorinostat, belinostat, panobinostat) and matrix-metalloproteinase inhibitors."
+  },
   "example": {
     "name": "Vorinostat",
     "smiles": "O=C(CCCCCCC(=O)Nc1ccccc1)NO",

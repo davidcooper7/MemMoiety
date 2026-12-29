@@ -14,6 +14,14 @@
   "what_it_is": "A pentavalent phosphoryl centre (P=O) in which at least one of the three single-bonded substituents is nitrogen (a P–N bond) rather than oxygen, with the remaining positions as O-esters or OH.",
   "disambiguation": "A phosphate ester has all three single-bonded substituents on O; a phosphoramidate swaps one (or more) of those O's for N. Distinct from phosphonate (one substituent is carbon, P–C) and from phosphoramidite, which is trivalent P(III) with no P=O. If both a P–C and a P–N are present it is a phosphonamidate.",
   "med_chem_notes": "Cornerstone of the ProTide prodrug strategy: an aryloxy phosphoramidate masks a charged phosphate/phosphonate as a neutral, membrane-permeable group that is unmasked intracellularly by esterases/phosphoramidases (sofosbuvir, remdesivir). The oxazaphosphorines cyclophosphamide and ifosfamide are phosphorodiamidates - two P-N bonds - and are activated by CYP rather than esterases. Note that tenofovir alafenamide, often called a phosphoramidate, is strictly a phosphonAMIDATE: it keeps the P-C bond of the parent phosphonate. The P centre is a stereocentre (diastereomers often resolved); the P-N bond is acid- and enzyme-labile by design.",
+  "med_chem": {
+    "physical": "Neutral when fully esterified, which is the point - it masks the charge of the underlying phosphate or phosphonate. The phosphorus is a stereocentre and the diastereomers are usually separated.",
+    "binding": "Not a binding group; it is a delivery device that is designed to be dismantled.",
+    "metabolism": "The ProTide cascade: an esterase cleaves the amino-acid ester, the carboxylate cyclises and displaces the aryloxide, and a phosphoramidase releases the monophosphate inside the cell. This bypasses the rate-limiting first phosphorylation entirely.",
+    "use": "The cornerstone prodrug strategy for nucleotide antivirals - sofosbuvir and remdesivir both depend on it, and both would be inactive without it.",
+    "watch": "Two naming traps. The oxazaphosphorines cyclophosphamide and ifosfamide are phosphorodiamidates with two P-N bonds, activated by CYP rather than esterases. And tenofovir alafenamide, routinely called a phosphoramidate, is strictly a phosphonAMIDATE - it keeps the P-C bond of the parent phosphonate.",
+    "seen_in": "Nucleotide antivirals (sofosbuvir, remdesivir) and oxazaphosphorine alkylating agents (cyclophosphamide)."
+  },
   "example": {
     "name": "Sofosbuvir",
     "smiles": "C[C@@H](C(=O)OC(C)C)N[P@](=O)(OC[C@@H]1[C@H]([C@@]([C@@H](O1)N2C=CC(=O)NC2=O)(C)F)O)OC3=CC=CC=C3",

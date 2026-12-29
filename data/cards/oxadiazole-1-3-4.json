@@ -12,6 +12,14 @@
   "what_it_is": "Aromatic 5-membered ring with one oxygen between the two carbons and the two nitrogens adjacent (ring sequence O-C-N-N-C).",
   "disambiguation": "1,3,4 keeps the two N's TOGETHER, O between the carbons (O-C-N-N-C). 1,2,4-oxadiazole spreads them (O-N-C-N-C). Both serve as ester/amide bioisosteres.",
   "med_chem_notes": "Hydrolytically stable amide/ester bioisostere like its 1,2,4 cousin; flat and electron-poor, a weak H-bond acceptor.",
+  "med_chem": {
+    "physical": "Flat and electron-poor, with two adjacent nitrogens giving a large dipole. Non-basic and a weak acceptor; more polar and less lipophilic than the 1,3,4-thiadiazole analogue.",
+    "binding": "A small planar acceptor pair with a strong dipole - good for polar pockets where an amide would be hydrolysed.",
+    "metabolism": "Hydrolytically and metabolically stable.",
+    "use": "The other standard amide and ester bioisostere. Choosing between the 1,2,4 and 1,3,4 isomers is mostly a question of dipole direction and vector angle.",
+    "watch": "The adjacent N-N can be reduced under forcing conditions, and the ring's high polarity can cost permeability relative to the amide it replaces.",
+    "seen_in": "HIV integrase inhibitors (raltegravir) and endothelin antagonists (zibotentan)."
+  },
   "example": {
     "name": "Raltegravir",
     "smiles": "Cc1nnc(o1)C(=O)NC(C)(C)c1nc(C(=O)NCc2ccc(F)cc2)c(O)c(=O)n1C",

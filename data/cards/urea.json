@@ -13,6 +13,14 @@
   "what_it_is": "A carbonyl flanked by two nitrogens: R2N-C(=O)-NR2.",
   "disambiguation": "Two N's on the carbonyl distinguishes it from a carbamate (one O, one N) and an amide (one N). The critical contrast is guanidine, which looks similar but has C=N in place of C=O: urea is essentially non-basic, whereas guanidine is strongly basic (guanidinium pKaH ~13.6). Thiourea is the C=S analog.",
   "med_chem_notes": "Planar, non-basic, and a strong bidentate H-bond module: two donor NH's plus an acceptor C=O. Metabolically stable. Common in kinase inhibitors for DFG/hinge hydrogen bonding (e.g. the diaryl urea of sorafenib). Can raise melting point/crystallinity and depress aqueous solubility.",
+  "med_chem": {
+    "physical": "Planar, neutral and non-basic - both nitrogen lone pairs are delocalised into the carbonyl. Strongly H-bonding, which raises crystallinity and melting point and often hurts aqueous solubility.",
+    "binding": "The best bidentate donor module in common use: two N-H pointing the same way, plus an acceptor carbonyl. The diaryl urea of sorafenib reaches into the DFG-out back pocket of the kinase and makes exactly this pair of hydrogen bonds.",
+    "metabolism": "Metabolically stable; ureas are not amidase substrates and clearance normally happens on the flanking aryl groups.",
+    "use": "The standard rigid, metabolically robust, strongly donating linker between two aryl groups - the defining motif of the type-II kinase inhibitors.",
+    "watch": "High melting point, poor solubility and a tendency to crystallise are the practical costs; N,N'-diaryl ureas in particular are notorious bricks.",
+    "seen_in": "Type-II kinase inhibitors (sorafenib, regorafenib, lenvatinib) and soluble epoxide hydrolase inhibitors."
+  },
   "example": {
     "name": "Sorafenib",
     "smiles": "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1",

@@ -13,6 +13,14 @@
   "what_it_is": "An N-O single bond carrying an N-OH (R-NH-OH and N,O-substituted variants).",
   "disambiguation": "vs oxime (R2C=N-OH): an oxime's nitrogen is part of a C=N, hydroxylamine has no C=N. vs hydroxamic acid (R-C(=O)-NH-OH): a hydroxamic acid adds a carbonyl, hydroxylamine has none. vs amine (N-C only, no N-O) and nitroso (R-N=O). Hydroxylamine is the saturated N-O single-bond unit.",
   "med_chem_notes": "N nucleophile with an alpha-effect; weakly basic (parent conjugate-acid pKa ~6.0). This card ships without an example structure because a free, non-acylated N-OH is essentially never carried by a marketed drug: when nitrogen bears an OH in a drug it is almost always acylated, which makes it a hydroxamic acid (vorinostat, deferoxamine) or an N-hydroxyurea (hydroxycarbamide) - see the hydroxamic-acid card. Where free hydroxylamines matter is in metabolism: N-hydroxylation of arylamines and arylamides gives hydroxylamines that are bioactivated to electrophilic nitrenium ions (genotoxicity alert). Building block for oximes, hydroxamic acids and isoxazoles.",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~6.0) and strongly nucleophilic through the alpha-effect - far more reactive toward carbonyls than its basicity would predict.",
+    "binding": "Donor and acceptor, but free hydroxylamines are too reactive to serve as binding elements.",
+    "metabolism": "This is where the group actually matters. CYP N-hydroxylation of arylamines and arylamides generates hydroxylamines, which are conjugated and then ionise to electrophilic nitrenium ions that alkylate DNA. This is the activation pathway behind arylamine carcinogenicity.",
+    "use": "A building block rather than a pharmacophore: it makes oximes, hydroxamic acids and isoxazoles. A free, non-acylated N-OH is essentially never carried by a marketed drug, so this card ships without an example structure.",
+    "watch": "N-Hydroxylation is a central genotoxicity alert. When a nitrogen in a drug does bear OH it is almost always acylated, making it a hydroxamic acid or N-hydroxyurea instead.",
+    "seen_in": "Not as a drug feature. It appears as the bioactivated metabolite of arylamines and as a synthetic intermediate."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

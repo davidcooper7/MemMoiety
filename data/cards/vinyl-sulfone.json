@@ -14,6 +14,14 @@
   "what_it_is": "A sulfone (S(=O)2) conjugated directly to a carbon–carbon double bond, giving an electron-poor alkene.",
   "disambiguation": "Unlike a plain sulfone (saturated, not electrophilic), the conjugated C=C makes a vinyl sulfone a Michael acceptor. Its electron-withdrawing group is the sulfonyl, whereas in an acrylamide warhead it is an amide carbonyl; replacing the vinyl carbon chain with N–C gives a vinyl sulfonamide. Addition occurs β to sulfur.",
   "med_chem_notes": "Covalent (typically irreversible) warhead that undergoes thia-Michael addition with cysteine thiols - classically used in cysteine-protease inhibitors (the cruzain/falcipain series, e.g. K777) and in bioconjugation. Intrinsic reactivity is tunable by substitution; unmasked/over-reactive versions carry a glutathione/off-target thiol tox liability. No marketed drug uses a vinyl sulfone warhead - acrylamide is the electrophile that actually got approved - so this card ships without an example structure.",
+  "med_chem": {
+    "physical": "Neutral and planar at the alkene, which the sulfonyl group strongly polarises - this is a well-activated Michael acceptor.",
+    "binding": "A covalent, typically irreversible warhead: a cysteine thiolate adds across the alkene in a thia-Michael reaction, with no leaving group and no reversibility.",
+    "metabolism": "Glutathione conjugation is the competing reaction and the main determinant of how much warhead survives to reach the target.",
+    "use": "The classic cysteine-protease warhead - the cruzain and falcipain inhibitors such as K777 are built on it - and a bioconjugation reagent. Reactivity is tuned by substitution on the alkene.",
+    "watch": "Over-reactive versions are consumed by glutathione and modify off-target thiols. No marketed drug uses a vinyl sulfone warhead; acrylamide is the electrophile that actually reached approval, so this card ships without an example structure.",
+    "seen_in": "Cysteine-protease chemical probes and antiparasitic candidates; bioconjugation chemistry."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

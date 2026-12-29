@@ -13,6 +13,14 @@
   "what_it_is": "A linear tricyclic aromatic: two benzene rings fused onto a central pyridine (nitrogen at the 10-position) - the aza analog of anthracene.",
   "disambiguation": "vs anthracene (all-carbon, no ring nitrogen) - acridine carries a basic pyridine-type N in the central ring. vs phenanthridine (angular dibenzopyridine) and phenazine (two ring nitrogens). Linear and planar; the central-ring N is weakly basic (pKaH ~5.6, close to pyridine).",
   "med_chem_notes": "Flat polycyclic aromatic, so a classic DNA intercalator (aminoacridine dyes, antimalarials, topoisomerase-targeting anticancer agents). Planarity plus intercalation bring frameshift-mutagenicity and phototoxicity flags; often treated as a structural-alert scaffold.",
+  "med_chem": {
+    "physical": "Large, flat and lipophilic; the central-ring nitrogen is weakly basic (pKaH ~5.6), so it is mostly neutral at pH 7.4, though 9-aminoacridines are far more basic and fully cationic.",
+    "binding": "Planarity is the binding mode. The tricycle slides between DNA base pairs and stacks, and a cationic 9-amino group adds an electrostatic anchor to the phosphate backbone. There is no classical pocket binding here.",
+    "metabolism": "Arene-oxide formation on the carbocyclic rings, plus N-oxidation; the aminoacridines are also substrates for hepatic conjugation.",
+    "use": "Chosen when DNA intercalation is the mechanism - topoisomerase poisons and the historic antimalarial and antiseptic dyes.",
+    "watch": "A structural-alert scaffold. Intercalation causes frameshift mutagenicity, the flat polycycle brings phototoxicity, and selectivity over host DNA is intrinsically hard. Do not adopt it for a non-DNA target.",
+    "seen_in": "Topoisomerase-targeting anticancer agents (amsacrine), antimalarials and antiseptic dyes (quinacrine, proflavine)."
+  },
   "example": {
     "name": "Amsacrine",
     "smiles": "COC1=C(C=CC(=C1)NS(=O)(=O)C)NC2=C3C=CC=CC3=NC4=CC=CC=C42",

@@ -13,6 +13,14 @@
   "what_it_is": "A carbon-nitrogen double bond (C=N), typically formed by condensing a carbonyl with a primary amine (R2C=NR').",
   "disambiguation": "A bare C=N with H/alkyl/aryl on N and no second heteroatom on either sp2 atom. vs enamine: N-C=C (N single-bonded to a vinylic carbon) — its tautomer. vs amidine: N-C=N (a second N on the sp2 carbon), basic. vs oxime: C=N-OH. vs hydrazone: C=N-NR2.",
   "med_chem_notes": "Hydrolytically labile — reverts to amine + carbonyl — so a non-cyclic imine is usually a stability/tox flag; aldimines are especially fragile. Stabilized when aromatic (in a ring) or conjugated. The N is weakly basic and an H-bond acceptor.",
+  "med_chem": {
+    "physical": "Weakly basic and planar. Hydrolytically labile, reverting to the amine and carbonyl; aldimines are the most fragile and the equilibrium favours hydrolysis in water.",
+    "binding": "A weak acceptor at nitrogen. Its biological importance is reactive rather than static - imine formation with a lysine is how PLP cofactors work and how aldehyde drugs modify protein.",
+    "metabolism": "Hydrolysis dominates; where the imine is held in a ring, as in the benzodiazepines, it survives.",
+    "use": "Rarely designed in acyclically. It matters as the C=N inside a ring - the 1,4-benzodiazepines carry their imine in the seven-membered ring, where it is stable and essential to the pharmacophore.",
+    "watch": "An acyclic imine in a proposed structure is usually a stability problem rather than a feature; check whether it is conjugated or ring-constrained before believing it will survive.",
+    "seen_in": "Benzodiazepines (diazepam, clonazepam) and PLP-dependent enzyme chemistry."
+  },
   "example": {
     "name": "Clonazepam",
     "smiles": "O=C1CN=C(c2ccccc2Cl)c2cc([N+](=O)[O-])ccc2N1",

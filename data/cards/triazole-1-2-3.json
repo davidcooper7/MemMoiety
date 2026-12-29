@@ -13,6 +13,14 @@
   "what_it_is": "Aromatic five-membered ring with three contiguous nitrogens (N1-N2-N3) and two adjacent carbons (C4-C5).",
   "disambiguation": "Diagnostic: three nitrogens in a row. 1,2,4-triazole has only two adjacent N's (1,2) plus a lone N at 4 separated by carbons. Tetrazole adds a fourth N (four in a row). Versus the diazoles: pyrazole has an N-N pair (1,2) and imidazole has 1,3-N's, each with one fewer nitrogen. The 1,4-disubstituted 1,2,3-triazole is the CuAAC 'click' product.",
   "med_chem_notes": "Aromatic, robust, and metabolically stable; weakly basic (pKaH ~1.2) with a large dipole (~5 D). N2/N3 are H-bond acceptors and the NH (pKa ~9) a donor. Widely used as an amide bioisostere and as a rigid, non-cleavable linker from click chemistry.",
+  "med_chem": {
+    "physical": "Aromatic and very robust, weakly basic (pKaH ~1.2), with a large dipole of about 5 debye. The N-H form has pKa ~9; the 1,4-disubstituted click product has no N-H at all.",
+    "binding": "Two acceptor nitrogens and a big dipole on a small flat ring, mimicking the geometry and electronics of a trans-amide bond remarkably well, including the distance between substituents.",
+    "metabolism": "Essentially inert - it resists hydrolysis, oxidation and reduction, which is precisely why it works as a non-cleavable linker.",
+    "use": "Two roles: a hydrolytically stable amide bioisostere, and the product of click chemistry, making it the default rigid non-cleavable linker in bioconjugation, PROTACs and probe design.",
+    "watch": "It is an amide mimic in geometry, not in hydrogen bonding - there is no donor unless the N-H form is used, so a donor-dependent interaction will be lost in the swap.",
+    "seen_in": "Anticonvulsants (rufinamide), beta-lactamase inhibitors (tazobactam), cephalosporins, and click-derived conjugates throughout chemical biology."
+  },
   "example": {
     "name": "Rufinamide",
     "smiles": "NC(=O)c1cn(Cc2c(F)cccc2F)nn1",

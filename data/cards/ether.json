@@ -13,6 +13,14 @@
   "what_it_is": "An oxygen single-bonded to two carbon substituents (C-O-C).",
   "disambiguation": "A plain O bridging two carbons, no carbonyl and no O-H. vs ester: one side is a carbonyl, C(=O)-O-C. vs alcohol: an O-H with only one carbon. vs acetal: one carbon bears two O's. vs enol ether: the O is on an sp2 vinylic carbon (C=C-O-C).",
   "med_chem_notes": "Weak H-bond acceptor (lone pairs), chemically fairly inert. Main liability is CYP-mediated O-dealkylation (methyl ethers -> phenol/alcohol + formaldehyde). Modestly improves solubility relative to a CH2.",
+  "med_chem": {
+    "physical": "A weak acceptor with no donor, chemically inert, and only modestly polar - it lowers logP a little relative to a CH2.",
+    "binding": "Two lone pairs make a weak acceptor; more often the ether oxygen is there to position substituents and add a little flexibility and polarity.",
+    "metabolism": "The main liability is CYP O-dealkylation. A methyl ether is cleaved to the phenol or alcohol plus formaldehyde, and for codeine this is the activation step - CYP2D6 O-demethylates it to morphine.",
+    "use": "A cheap, chemically robust linker that adds a little polarity and a rotatable bond.",
+    "watch": "O-Dealkylation can be the dominant clearance route and can also be an activation step, so the metabolite matters. CYP2D6 polymorphism makes codeine useless in poor metabolisers and dangerous in ultrarapid ones.",
+    "seen_in": "Opioids (codeine), antidepressants (venlafaxine), beta-blockers (metoprolol), and very widely as a linker."
+  },
   "example": {
     "name": "Venlafaxine",
     "smiles": "COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1",

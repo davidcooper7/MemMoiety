@@ -13,6 +13,14 @@
   "what_it_is": "A purine bearing carbonyls at C2 and C6 (purine-2,6-dione); the scaffold of caffeine (1,3,7-trimethylxanthine), theophylline and theobromine.",
   "disambiguation": "vs purine (xanthine is the dioxo/lactam form -- two C=O and extra N-H's, so it is H-bond-rich and only weakly basic, unlike the parent); vs hypoxanthine (6-oxopurine, only one carbonyl); vs uric acid (2,6,8-trioxopurine, an added C8 carbonyl).",
   "med_chem_notes": "Methylxanthines are adenosine-receptor antagonists and PDE inhibitors (caffeine, theophylline). The imidazole N-H is weakly acidic (pKa ~8); the N-methylation pattern tunes activity. Xanthine is also the substrate oxidized by xanthine oxidase to uric acid.",
+  "med_chem": {
+    "physical": "A purine-2,6-dione. The imidazole N-H is weakly acidic (pKa ~8), and the methylxanthines are neutral, modestly polar and well absorbed.",
+    "binding": "The methylation pattern selects the pharmacology: caffeine and theophylline antagonise adenosine A1 and A2A receptors at therapeutic concentrations and inhibit phosphodiesterases at higher ones. The purine face is what the adenosine receptor reads.",
+    "metabolism": "CYP1A2 is the main route for caffeine and theophylline, which is why smoking (a CYP1A2 inducer) markedly lowers theophylline levels. Xanthine itself is the substrate oxidised by xanthine oxidase to uric acid.",
+    "use": "Adenosine-receptor antagonism for respiratory and CNS stimulation; the scaffold is also the starting point for the xanthine-derived DPP-4 inhibitors such as linagliptin.",
+    "watch": "Theophylline has a famously narrow therapeutic index with arrhythmia and seizures above range, and its CYP1A2 clearance varies widely with smoking, age and co-medication - it needs therapeutic drug monitoring.",
+    "seen_in": "Bronchodilators (theophylline), CNS stimulants (caffeine), haemorheologics (pentoxifylline), and DPP-4 inhibitors (linagliptin)."
+  },
   "example": {
     "name": "Caffeine",
     "smiles": "Cn1c(=O)c2c(ncn2C)n(C)c1=O",

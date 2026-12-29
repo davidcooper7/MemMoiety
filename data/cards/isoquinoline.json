@@ -13,6 +13,14 @@
   "what_it_is": "Naphthalene with a ring CH replaced by N at the 2-position; the N is one atom away from the ring-fusion carbon (benzo[c]pyridine).",
   "disambiguation": "vs quinoline, which is identical except the N is at the 1-position (adjacent to the fusion carbon); isoquinoline's N is at 2 (beta). Both are benzopyridines, so the ONLY difference is where the single N sits. The saturated, strongly basic version is tetrahydroisoquinoline (THIQ).",
   "med_chem_notes": "Basic N (pKaH ~5.4, slightly more basic than quinoline) and H-bond acceptor; pi-deficient six-membered N. A privileged alkaloid scaffold: papaverine keeps the aromatic ring, and the Rho-kinase inhibitor fasudil is a modern example. Many isoquinoline drugs are in fact the saturated tetrahydroisoquinoline (THIQ), which is a strong aliphatic base - check the oxidation state.",
+  "med_chem": {
+    "physical": "Basic nitrogen, pKaH ~5.4, marginally more basic than quinoline because the nitrogen sits further from the ring fusion. Flat, lipophilic and pi-deficient.",
+    "binding": "A single well-exposed acceptor nitrogen on a large flat surface. In fasudil it is the hinge-binding element of a Rho-kinase inhibitor.",
+    "metabolism": "Aromatic hydroxylation and N-oxidation; reasonably robust. Papaverine is extensively O-demethylated on its methoxy groups rather than on the ring.",
+    "use": "A rigid planar base with its nitrogen at the 2-position - a different exit-vector set from quinoline for the same size and lipophilicity.",
+    "watch": "Check the oxidation state before reasoning about basicity: many so-called isoquinoline drugs are actually tetrahydroisoquinolines, where the nitrogen is a strong aliphatic base (pKaH ~9) and fully cationic at pH 7.4.",
+    "seen_in": "Rho-kinase inhibitors (fasudil), vasodilators (papaverine), and the vast isoquinoline alkaloid family."
+  },
   "example": {
     "name": "Papaverine",
     "smiles": "COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC",

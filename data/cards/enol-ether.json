@@ -13,6 +13,14 @@
   "what_it_is": "An ether whose oxygen is attached to an sp2 (vinylic) carbon of a C=C: O-C=C.",
   "disambiguation": "Versus an ordinary ether the oxygen sits on a double-bond carbon (O-C=C), making the beta-carbon electron-rich and the group acid-hydrolyzable. Versus a free enol (O-H on the alkene carbon) the OH has been capped as OR, so it no longer tautomerizes to the carbonyl. Versus an acetal (sp3 carbon, two OR) the enol ether has one OR on an sp2 carbon and is the acid-equilibrium partner of the acetal. Versus an enamine the heteroatom is O, not N, so it is less nucleophilic.",
   "med_chem_notes": "Acid-labile: hydrolyzes to a carbonyl + alcohol. The electron-rich, nucleophilic alkene is a soft spot for acid and for oxidative (epoxidation) metabolism. Epoprostenol (prostacyclin) is the textbook case - its enol ether is why the drug hydrolyses in minutes and must be infused; zanamivir's dihydropyran is a more stable cyclic enol ether. H-bond acceptor only.",
+  "med_chem": {
+    "physical": "Electron-rich and nucleophilic at the beta-carbon, acceptor-only at oxygen, and distinctly acid-labile.",
+    "binding": "A weak acceptor; it is almost never the binding element. Its geometry, holding a double bond adjacent to an oxygen, is what matters.",
+    "metabolism": "Two routes, both fast: acid-catalysed hydrolysis to the carbonyl and alcohol, and CYP epoxidation of the electron-rich alkene.",
+    "use": "Rarely installed deliberately. Where it appears it is usually structural - zanamivir's dihydropyran holds the sialic-acid mimic in the right half-chair, and is a comparatively stable cyclic enol ether.",
+    "watch": "Epoprostenol is the cautionary case: its enol ether hydrolyses within minutes at physiological pH, so the drug must be given by continuous infusion. Check the acid stability before relying on an enol ether in an oral molecule.",
+    "seen_in": "Prostacyclin analogues (epoprostenol) and neuraminidase inhibitors (zanamivir)."
+  },
   "example": {
     "name": "Epoprostenol",
     "smiles": "CCCCC[C@H](O)/C=C/[C@@H]1[C@H]2C/C(=C/CCCC(=O)O)O[C@H]2C[C@H]1O",

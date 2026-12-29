@@ -13,6 +13,14 @@
   "what_it_is": "Aromatic five-membered ring with one oxygen that donates a lone pair into the aromatic sextet; the oxygen's second lone pair sits in an in-plane sp2 orbital.",
   "disambiguation": "Oxygen analog of pyrrole (N-H) and thiophene (S). Aromaticity runs thiophene > pyrrole > furan, so furan is the LEAST aromatic and most diene-like of the trio (readily undergoes Diels-Alder). It is electron-rich (pi-excessive) relative to benzene, yet a poor H-bond acceptor because the donating O lone pair is tied up in the ring. Do not confuse with tetrahydrofuran (saturated, non-aromatic).",
   "med_chem_notes": "pi-excessive (electron-rich) aromatic and only a weak H-bond acceptor. Recognized structural alert: CYP epoxidation can open the ring to reactive species that bind protein covalently, linked to hepatotoxicity. Common in older drugs; usually substituted or replaced in modern design.",
+  "med_chem": {
+    "physical": "Pi-excessive and electron-rich, planar, lipophilic, and only a very weak acceptor at oxygen. Not basic at all.",
+    "binding": "A small flat lipophilic ring that contributes shape more than contacts - often used simply to fill space with a defined geometry.",
+    "metabolism": "The defining liability. CYP epoxidises the electron-rich ring, and the epoxide opens to a reactive cis-enedial that crosslinks protein. This is well-characterised, not speculative.",
+    "use": "A compact aromatic with a distinctive 1,3-vector set; common in older drugs, and still useful where the ring is substituted enough to resist oxidation.",
+    "watch": "A standard structural alert, usually designed out. Substituting both alpha-positions reduces but does not eliminate the epoxidation risk, and furan-containing drugs carry real hepatotoxicity precedent.",
+    "seen_in": "Loop diuretics (furosemide), H2 antagonists (ranitidine), and nitrofuran antimicrobials."
+  },
   "example": {
     "name": "Furosemide",
     "smiles": "NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl",

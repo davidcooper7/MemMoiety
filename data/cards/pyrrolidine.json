@@ -13,6 +13,14 @@
   "what_it_is": "A fully saturated five-membered ring with one N-H; i.e. a cyclic secondary aliphatic amine (reduced pyrrole).",
   "disambiguation": "vs pyrrole (flat, aromatic, non-basic N-H donor) - pyrrolidine is saturated, puckered, and a strong aliphatic base (pKaH ~11.3). vs piperidine (the six-membered saturated amine), azetidine (four-membered), aziridine (three-membered). Proline is pyrrolidine-2-carboxylic acid.",
   "med_chem_notes": "Strong aliphatic base when the nitrogen is free (pKaH ~11.3), cationic at physiological pH; adds sp3/3D character and defined exit vectors via ring pucker; N is an H-bond donor/acceptor. Basic + lipophilic analogs carry the usual hERG and clearance risks. Acylating the nitrogen removes the basicity entirely, which is why the proline-derived pyrrolidines of captopril and enalapril are neutral amides.",
+  "med_chem": {
+    "physical": "A strong aliphatic base when the nitrogen is free (pKaH ~11.3) and cationic at pH 7.4. The ring puckers between envelope conformers rather than sitting in one chair.",
+    "binding": "A cationic donor with distinctive pseudo-axial and pseudo-equatorial exit vectors from ring pucker - more three-dimensional than piperidine for its size, which is why it is a favourite for raising Fsp3.",
+    "metabolism": "Alpha-to-nitrogen oxidation and N-dealkylation. Nicotine's pyrrolidine is oxidised by CYP2A6 to cotinine, and that polymorphism affects smoking behaviour.",
+    "use": "A compact sp3-rich basic ring. Acylating the nitrogen removes the basicity entirely - the proline-derived pyrrolidines of captopril and enalapril are neutral amides, and that is deliberate.",
+    "watch": "Check whether the nitrogen is free or acylated before reasoning about charge; the two cases behave completely differently. A free N-H pyrrolidine is also an N-nitrosamine risk.",
+    "seen_in": "ACE inhibitors (captopril, enalapril), nootropics (piracetam), and alkaloids (nicotine)."
+  },
   "example": {
     "name": "Nicotine",
     "smiles": "CN1CCC[C@H]1c1cccnc1",

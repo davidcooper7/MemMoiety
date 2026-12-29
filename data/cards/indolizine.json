@@ -12,6 +12,14 @@
   "what_it_is": "A 5-6 fused bicyclic aromatic in which the single nitrogen sits at the ring fusion (bridgehead), shared by both rings; a 10-pi-electron system.",
   "disambiguation": "The nitrogen is at the bridgehead and has no N-H - the key contrast with indole, whose pyrrole-type N-H lies in the five-ring away from the fusion. The fully saturated analog is indolizidine (e.g. swainsonine). Indolizine is pi-excessive (electron-rich) and undergoes electrophilic substitution at C3/C1, unlike pi-deficient fused azines such as quinoline.",
   "med_chem_notes": "Electron-rich (pi-excessive) aromatic with a non-basic bridgehead nitrogen (not protonated like pyridine); like imidazo[1,2-a]pyridine it is a bridgehead-N fused heteroaromatic. The electron-rich ring can be a site of oxidative metabolism; explored in anti-inflammatory and kinase programs but not yet present in a marketed drug, so this card ships without an example structure.",
+  "med_chem": {
+    "physical": "Pi-excessive and electron-rich, with a bridgehead nitrogen that is not basic and cannot be protonated at nitrogen - protonation happens on carbon instead.",
+    "binding": "A flat electron-rich surface for stacking, with no basic centre and no donor; a genuinely unusual electronic profile among fused bicycles.",
+    "metabolism": "The electron-rich ring is a likely site of oxidative metabolism, which is part of why it has not progressed far.",
+    "use": "Explored as a rigid electron-rich bioisostere in anti-inflammatory and kinase programmes. It has not reached the market, so this card ships without an example structure.",
+    "watch": "Electron-rich aromatics oxidise readily, and the absence of marketed precedent means there is no accumulated safety experience.",
+    "seen_in": "Research scaffolds and fluorescent probes; no marketed drug."
+  },
   "example": null,
   "example_drugs": [],
   "related_groups": [

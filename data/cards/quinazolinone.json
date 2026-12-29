@@ -14,6 +14,14 @@
   "what_it_is": "A quinazoline (benzene fused to a pyrimidine, N at 1 and 3) bearing a 4-oxo group, present as the lactam tautomer with an N3-H amide.",
   "disambiguation": "Has TWO ring nitrogens (1 and 3) plus a C4 carbonyl. vs quinolone (4-quinolone): only ONE ring N (at position 1) — the rest is carbocyclic. vs quinazoline: fully aromatic, no carbonyl. vs quinoxaline: N at 1,4 and no carbonyl. The pair of N's plus the 4-one is the tell.",
   "med_chem_notes": "The 4-one sits as a lactam: N3-H is an H-bond donor and weakly acidic; C4=O is an acceptor. Privileged, metabolically stable aromatic scaffold (e.g. methaqualone, raltitrexed/other folate and kinase cores). N3 and C2 are the main diversification points.",
+  "med_chem": {
+    "physical": "Planar and neutral; N3-H is a weakly acidic donor and the C4 carbonyl a good acceptor. The ring behaves as an aromatic lactam.",
+    "binding": "A flat donor/acceptor pair on a large aromatic face - a reliable hinge binder and a good mimic of the pteridine edge that folate-dependent enzymes read.",
+    "metabolism": "Metabolically stable; the ring is rarely the soft spot.",
+    "use": "A privileged scaffold diversified at N3 and C2. It carries PI3K-delta inhibitors, thymidylate synthase inhibitors and, historically, the sedative methaqualone.",
+    "watch": "Idelalisib carries boxed warnings for hepatotoxicity, colitis and pneumonitis - class effects of PI3K-delta inhibition rather than of the ring.",
+    "seen_in": "PI3K inhibitors (idelalisib), antifolates (raltitrexed), and alpha-1 blockers and sedatives historically."
+  },
   "example": {
     "name": "Idelalisib",
     "smiles": "CC[C@H](Nc1ncnc2nc[nH]c12)c1nc2cccc(F)c2c(=O)n1-c1ccccc1",

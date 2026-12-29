@@ -13,6 +13,14 @@
   "what_it_is": "A rigid bicyclo[2.2.2]octane cage with a bridgehead nitrogen - a caged, conformationally locked tertiary amine.",
   "disambiguation": "vs DABCO (1,4-diazabicyclo[2.2.2]octane): DABCO has nitrogen at BOTH bridgeheads; quinuclidine has only one. vs tropane/granatane: larger azabicyclic cages with an N in a bridge, not a true bridgehead N. vs piperidine: quinuclidine's N is caged, exposing an unhindered lone pair. The bridgehead tertiary amine is unusually strong and nucleophilic (pKaH ~11), more basic than most acyclic tertiary amines.",
   "med_chem_notes": "Strongly basic, unhindered, nucleophilic tertiary amine (pKaH ~11); rigid 3D vector-defining scaffold. Core of solifenacin, aclidinium, mequitazine, and the quinine/cinchona alkaloids. Also a potent nucleophilic Lewis-base organocatalyst (like DABCO).",
+  "med_chem": {
+    "physical": "A strongly basic (pKaH ~11), completely rigid bicyclic tertiary amine. Unusually unhindered for a tertiary amine, because the three bridges are tied back.",
+    "binding": "A cation on a fixed three-dimensional frame with no conformational freedom at all - the nitrogen lone pair points along a single defined axis, which makes it an exceptionally well-defined pharmacophore element for muscarinic receptors.",
+    "metabolism": "N-oxidation is the main route; the rigid cage resists the ring oxidation that clears piperidines.",
+    "use": "A rigid, strongly basic amine that fixes geometry absolutely. It is also a potent nucleophilic Lewis-base organocatalyst, like DABCO, for exactly the same steric reason.",
+    "watch": "The strong, unhindered basicity means permanent cationic character and poor CNS penetration - which for the antimuscarinics (aclidinium, solifenacin) is a deliberate advantage, keeping central side effects down.",
+    "seen_in": "Muscarinic antagonists (solifenacin, aclidinium), antimalarials (quinine) and the cinchona alkaloids."
+  },
   "example": {
     "name": "Solifenacin",
     "smiles": "O=C(O[C@H]1CN2CCC1CC2)N1CCc2ccccc2[C@@H]1c1ccccc1",

@@ -13,6 +13,14 @@
   "what_it_is": "An aromatic six-membered ring with two nitrogens at the 1,3 positions (one carbon between them).",
   "disambiguation": "The diazine with meta (1,3) nitrogens. vs pyridazine: 1,2 (adjacent N-N). vs pyrazine: 1,4 (para). vs pyridine: one N. pi-deficient (electron-poor); both N's flank C2, so C2/C4/C6 are the electrophilic/SNAr positions. This is the cytosine/thymine/uracil nucleobase ring.",
   "med_chem_notes": "Weakly basic, pKaH ~1.3 (well below pyridine ~5.2 - the second ring N withdraws). Two ring-N H-bond acceptors. Privileged kinase hinge-binder (2-aminopyrimidine). Electron-poor ring is readily functionalized by SNAr at C2/C4.",
+  "med_chem": {
+    "physical": "Weakly basic (pKaH ~1.3), well below pyridine's ~5.2, because the second nitrogen withdraws. Electron-poor, flat and more polar than benzene.",
+    "binding": "Two acceptors at 1,3. The 2-aminopyrimidine arrangement - acceptor nitrogen plus donor NH2 on adjacent atoms - is the single most used kinase hinge-binding motif in the pharmacopoeia, and it is what imatinib and hundreds of successors use.",
+    "metabolism": "Electron-poor and stable; clearance normally happens on substituents.",
+    "use": "The default kinase hinge scaffold, and readily functionalised by SNAr at C2 and C4, which makes library synthesis straightforward.",
+    "watch": "Because so many kinase inhibitors share this hinge binder, selectivity has to come from elsewhere in the molecule - the pyrimidine itself is intrinsically promiscuous across the kinome.",
+    "seen_in": "Kinase inhibitors (imatinib, nilotinib, osimertinib), antifolates (trimethoprim), statins (rosuvastatin), and the nucleobases."
+  },
   "example": {
     "name": "Trimethoprim",
     "smiles": "COc1cc(Cc2cnc(N)nc2N)cc(OC)c1OC",
